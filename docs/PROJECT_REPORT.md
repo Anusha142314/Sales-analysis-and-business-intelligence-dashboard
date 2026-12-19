@@ -1,5 +1,5 @@
 # Sales Analysis and Business Intelligence Dashboard
-## Final-Year Project Report
+## Project Report
 
 ### Abstract
 Sales transactions contain useful signals about revenue, profitability, product demand, customer segments and regional performance, but raw tables are difficult to interpret quickly. This project develops a reproducible sales analytics workflow and interactive BI dashboard using Python, Pandas, Plotly and Streamlit. A 1,800-row synthetic dataset is validated, summarized and explored through KPIs and interactive charts. SQL analysis queries, a Jupyter EDA notebook and Power BI integration instructions demonstrate complementary BI approaches. The data is generated for education and is not real company data.
