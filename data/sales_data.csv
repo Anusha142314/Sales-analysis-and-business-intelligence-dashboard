@@ -1,1 +1,1801 @@
-Order_ID,Order_Date,Customer_ID,Segment,Region,Category,Product,Quantity,Sales,Discount,Profit\nORD-00001,2024-01-03,CUST-0001,Consumer,South,Technology,Laptop,1,61750,0.05,12350\nORD-00002,2024-01-06,CUST-0002,Corporate,West,Furniture,Chair,2,16150,0.05,3230\nORD-00003,2024-01-12,CUST-0003,Consumer,North,Office Supplies,Notebook,4,456,0.05,137\nORD-00004,2024-02-02,CUST-0004,Small Business,East,Technology,Phone,2,53200,0.05,10640\nORD-00005,2024-02-14,CUST-0005,Consumer,Central,Furniture,Desk,1,11400,0.05,2280\nORD-00006,2024-02-18,CUST-0001,Corporate,South,Office Supplies,Paper,5,1662.5,0.05,499\nORD-00007,2024-03-04,CUST-0006,Consumer,West,Technology,Monitor,1,14250,0.05,2850\nORD-00008,2024-03-09,CUST-0007,Small Business,North,Furniture,Lamp,3,6270,0.05,1254\nORD-00009,2024-03-20,CUST-0008,Consumer,East,Office Supplies,Pen Set,2,475,0.05,143\nORD-00010,2024-04-01,CUST-0009,Corporate,Central,Technology,Headphones,2,6080,0.05,1216\nORD-00011,2024-04-10,CUST-0010,Consumer,South,Furniture,Sofa,1,30400,0.05,6080\nORD-00012,2024-04-21,CUST-0002,Corporate,West,Office Supplies,Folder,5,427.5,0.05,128\nORD-00013,2024-05-02,CUST-0011,Consumer,North,Technology,Keyboard,3,5130,0.05,1026\nORD-00014,2024-05-17,CUST-0012,Small Business,East,Furniture,Bookcase,1,9025,0.05,1805\nORD-00015,2024-06-08,CUST-0013,Consumer,Central,Office Supplies,Stapler,2,760,0.05,228\nORD-00016,2024-07-11,CUST-0014,Corporate,South,Technology,Laptop,1,65000,0,13000\nORD-00017,2024-08-19,CUST-0015,Consumer,West,Furniture,Chair,4,32300,0.05,6460\nORD-00018,2024-09-22,CUST-0016,Consumer,North,Office Supplies,Notebook,5,570,0.05,171\nORD-00019,2024-10-06,CUST-0017,Small Business,East,Technology,Phone,1,26600,0.05,5320\nORD-00020,2024-11-28,CUST-0018,Corporate,Central,Furniture,Desk,2,22800,0.05,4560\n
+Order_ID,Order_Date,Customer_ID,Segment,Region,Category,Product,Quantity,Sales,Discount,Profit
+ORD-00001,2024-01-19,CUST-0179,Consumer,Central,Technology,Laptop,3,185250.00,0.05,60397.45
+ORD-00002,2025-03-11,CUST-0037,Consumer,Central,Office Supplies,Stapler,3,1020.00,0.15,169.03
+ORD-00003,2024-07-08,CUST-0378,Corporate,North,Office Supplies,Stapler,3,1200.00,0,322.17
+ORD-00004,2025-08-28,CUST-0339,Corporate,South,Office Supplies,Folder,1,90.00,0,24.54
+ORD-00005,2024-11-24,CUST-0040,Consumer,East,Furniture,Lamp,4,7480.00,0.15,921.57
+ORD-00006,2024-06-06,CUST-0109,Consumer,South,Technology,Keyboard,3,4320.00,0.2,1388.86
+ORD-00007,2025-03-01,CUST-0135,Consumer,North,Furniture,Sofa,5,160000.00,0,25995.31
+ORD-00008,2025-06-02,CUST-0123,Consumer,East,Office Supplies,Notebook,5,480.00,0.2,147.42
+ORD-00009,2024-06-02,CUST-0091,Corporate,Central,Technology,Phone,4,95200.00,0.15,27424.80
+ORD-00010,2024-04-02,CUST-0216,Corporate,Central,Office Supplies,Paper,5,1575.00,0.1,629.15
+ORD-00011,2025-08-25,CUST-0392,Corporate,North,Furniture,Lamp,3,6600.00,0,2801.74
+ORD-00012,2024-05-24,CUST-0127,Corporate,South,Furniture,Desk,3,28800.00,0.2,4275.55
+ORD-00013,2024-07-05,CUST-0238,Corporate,East,Furniture,Chair,4,32300.00,0.05,9478.32
+ORD-00014,2024-06-20,CUST-0369,Small Business,East,Furniture,Desk,2,21600.00,0.1,3048.24
+ORD-00015,2025-11-26,CUST-0392,Corporate,Central,Office Supplies,Notebook,2,216.00,0.1,61.40
+ORD-00016,2024-12-01,CUST-0307,Small Business,North,Technology,Monitor,4,60000.00,0,20282.67
+ORD-00017,2024-07-04,CUST-0289,Corporate,North,Furniture,Desk,4,40800.00,0.15,12061.90
+ORD-00018,2025-12-28,CUST-0394,Corporate,West,Office Supplies,Paper,5,1487.50,0.15,405.81
+ORD-00019,2024-01-18,CUST-0377,Consumer,South,Technology,Monitor,4,57000.00,0.05,11594.53
+ORD-00020,2024-02-20,CUST-0057,Consumer,South,Furniture,Bookcase,1,8550.00,0.1,2183.99
+ORD-00021,2025-03-12,CUST-0145,Corporate,South,Technology,Monitor,3,36000.00,0.2,8257.27
+ORD-00022,2025-03-06,CUST-0111,Consumer,South,Office Supplies,Stapler,3,1020.00,0.15,207.05
+ORD-00023,2025-08-26,CUST-0117,Corporate,East,Technology,Phone,3,71400.00,0.15,16953.73
+ORD-00024,2024-07-18,CUST-0322,Small Business,West,Furniture,Lamp,3,5610.00,0.15,1257.35
+ORD-00025,2024-01-07,CUST-0175,Consumer,Central,Office Supplies,Notebook,3,324.00,0.1,71.21
+ORD-00026,2024-03-27,CUST-0200,Corporate,Central,Technology,Phone,5,119000.00,0.15,29784.21
+ORD-00027,2024-03-27,CUST-0090,Corporate,Central,Technology,Laptop,5,260000.00,0.2,51184.64
+ORD-00028,2025-03-29,CUST-0231,Small Business,West,Office Supplies,Stapler,1,340.00,0.15,48.60
+ORD-00029,2025-03-10,CUST-0097,Consumer,East,Office Supplies,Folder,4,342.00,0.05,97.51
+ORD-00030,2024-03-07,CUST-0327,Small Business,South,Technology,Keyboard,4,6840.00,0.05,2558.12
+ORD-00031,2024-11-23,CUST-0238,Consumer,West,Furniture,Chair,1,6800.00,0.2,2480.60
+ORD-00032,2025-09-21,CUST-0074,Consumer,South,Technology,Phone,5,119000.00,0.15,51593.45
+ORD-00033,2024-11-14,CUST-0358,Consumer,West,Office Supplies,Stapler,3,1200.00,0,229.39
+ORD-00034,2025-05-23,CUST-0025,Corporate,North,Technology,Keyboard,2,3420.00,0.05,568.55
+ORD-00035,2025-07-08,CUST-0178,Corporate,West,Technology,Keyboard,1,1710.00,0.05,215.59
+ORD-00036,2024-06-20,CUST-0154,Small Business,East,Technology,Laptop,3,165750.00,0.15,20246.28
+ORD-00037,2025-12-30,CUST-0139,Consumer,West,Technology,Headphones,5,13600.00,0.15,3211.81
+ORD-00038,2025-04-15,CUST-0308,Consumer,West,Furniture,Chair,1,7225.00,0.15,1174.42
+ORD-00039,2024-06-09,CUST-0017,Consumer,West,Technology,Laptop,2,117000.00,0.1,42125.23
+ORD-00040,2025-02-01,CUST-0350,Consumer,East,Furniture,Bookcase,3,22800.00,0.2,7307.79
+ORD-00041,2025-12-26,CUST-0167,Corporate,Central,Technology,Monitor,2,27000.00,0.1,9777.48
+ORD-00042,2025-03-04,CUST-0090,Corporate,South,Furniture,Sofa,2,60800.00,0.05,9422.64
+ORD-00043,2025-12-23,CUST-0223,Corporate,North,Office Supplies,Pen Set,1,212.50,0.15,39.72
+ORD-00044,2025-05-13,CUST-0118,Corporate,North,Office Supplies,Folder,2,144.00,0.2,24.45
+ORD-00045,2024-12-14,CUST-0259,Corporate,North,Technology,Laptop,4,260000.00,0,48418.29
+ORD-00046,2024-10-06,CUST-0398,Consumer,West,Technology,Monitor,4,48000.00,0.2,16301.91
+ORD-00047,2025-09-30,CUST-0315,Consumer,West,Technology,Headphones,2,6080.00,0.05,2159.55
+ORD-00048,2024-11-29,CUST-0362,Consumer,Central,Furniture,Chair,1,6800.00,0.2,1885.35
+ORD-00049,2024-08-07,CUST-0399,Consumer,East,Technology,Monitor,3,45000.00,0,6900.48
+ORD-00050,2025-06-12,CUST-0259,Consumer,South,Technology,Laptop,4,260000.00,0,40988.86
+ORD-00051,2024-02-21,CUST-0224,Corporate,South,Technology,Phone,4,100800.00,0.1,39768.66
+ORD-00052,2025-10-08,CUST-0310,Consumer,East,Technology,Headphones,1,2560.00,0.2,547.23
+ORD-00053,2024-05-26,CUST-0245,Corporate,Central,Technology,Monitor,4,51000.00,0.15,15219.98
+ORD-00054,2025-10-05,CUST-0248,Corporate,South,Office Supplies,Pen Set,1,225.00,0.1,37.48
+ORD-00055,2024-11-26,CUST-0280,Consumer,South,Office Supplies,Stapler,4,1360.00,0.15,458.57
+ORD-00056,2024-09-12,CUST-0221,Small Business,South,Technology,Headphones,3,9120.00,0.05,2900.85
+ORD-00057,2024-04-15,CUST-0090,Corporate,Central,Furniture,Desk,4,45600.00,0.05,12979.71
+ORD-00058,2025-03-18,CUST-0161,Corporate,East,Technology,Keyboard,5,7650.00,0.15,2418.07
+ORD-00059,2024-03-23,CUST-0292,Consumer,West,Technology,Monitor,5,75000.00,0,17775.85
+ORD-00060,2024-06-14,CUST-0052,Corporate,East,Office Supplies,Pen Set,5,1187.50,0.05,178.45
+ORD-00061,2025-06-24,CUST-0365,Small Business,South,Furniture,Chair,5,42500.00,0,14490.93
+ORD-00062,2024-11-01,CUST-0217,Consumer,East,Office Supplies,Folder,4,288.00,0.2,37.43
+ORD-00063,2024-03-09,CUST-0258,Small Business,East,Technology,Headphones,1,2720.00,0.15,554.90
+ORD-00064,2025-11-05,CUST-0334,Consumer,Central,Office Supplies,Folder,3,243.00,0.1,91.16
+ORD-00065,2025-07-25,CUST-0106,Consumer,Central,Office Supplies,Paper,3,945.00,0.1,312.18
+ORD-00066,2025-09-06,CUST-0049,Consumer,North,Technology,Phone,4,100800.00,0.1,27566.30
+ORD-00067,2025-01-20,CUST-0180,Consumer,West,Furniture,Bookcase,3,24225.00,0.15,6997.95
+ORD-00068,2024-11-05,CUST-0357,Small Business,West,Furniture,Lamp,3,6270.00,0.05,1588.95
+ORD-00069,2024-07-28,CUST-0076,Consumer,North,Furniture,Chair,1,7225.00,0.15,2651.74
+ORD-00070,2024-08-11,CUST-0283,Small Business,East,Furniture,Desk,1,9600.00,0.2,2717.03
+ORD-00071,2025-04-10,CUST-0132,Corporate,South,Office Supplies,Folder,5,382.50,0.15,49.78
+ORD-00072,2025-06-27,CUST-0128,Consumer,Central,Furniture,Desk,3,36000.00,0,11745.62
+ORD-00073,2025-02-12,CUST-0365,Corporate,Central,Technology,Keyboard,4,6840.00,0.05,2592.03
+ORD-00074,2025-07-14,CUST-0374,Corporate,East,Office Supplies,Pen Set,3,750.00,0,263.93
+ORD-00075,2024-07-26,CUST-0233,Consumer,West,Office Supplies,Notebook,5,600.00,0,104.15
+ORD-00076,2025-12-09,CUST-0214,Small Business,East,Furniture,Chair,1,8500.00,0,2772.30
+ORD-00077,2024-05-02,CUST-0356,Small Business,West,Technology,Keyboard,1,1440.00,0.2,315.64
+ORD-00078,2024-07-28,CUST-0086,Small Business,North,Furniture,Bookcase,2,18050.00,0.05,2425.36
+ORD-00079,2024-01-31,CUST-0289,Consumer,West,Office Supplies,Notebook,5,570.00,0.05,143.27
+ORD-00080,2025-05-31,CUST-0098,Consumer,North,Furniture,Lamp,3,5610.00,0.15,2324.68
+ORD-00081,2025-09-06,CUST-0280,Corporate,West,Technology,Headphones,1,3040.00,0.05,599.26
+ORD-00082,2024-03-22,CUST-0095,Small Business,Central,Technology,Keyboard,2,2880.00,0.2,912.47
+ORD-00083,2025-12-16,CUST-0160,Corporate,South,Furniture,Bookcase,1,7600.00,0.2,1030.51
+ORD-00084,2024-04-14,CUST-0201,Corporate,West,Technology,Phone,2,56000.00,0,13068.78
+ORD-00085,2025-05-19,CUST-0057,Corporate,North,Technology,Monitor,1,13500.00,0.1,2270.29
+ORD-00086,2025-12-20,CUST-0096,Consumer,North,Office Supplies,Pen Set,5,1187.50,0.05,490.67
+ORD-00087,2025-03-24,CUST-0001,Small Business,South,Office Supplies,Notebook,1,114.00,0.05,37.50
+ORD-00088,2024-02-24,CUST-0376,Consumer,Central,Office Supplies,Folder,1,85.50,0.05,34.98
+ORD-00089,2024-07-08,CUST-0030,Corporate,West,Furniture,Lamp,1,1760.00,0.2,331.16
+ORD-00090,2025-06-25,CUST-0102,Consumer,South,Office Supplies,Notebook,1,102.00,0.15,35.53
+ORD-00091,2025-06-19,CUST-0041,Consumer,West,Technology,Keyboard,3,5130.00,0.05,1445.28
+ORD-00092,2025-02-12,CUST-0220,Consumer,East,Technology,Headphones,5,12800.00,0.2,2135.15
+ORD-00093,2024-08-03,CUST-0296,Small Business,East,Furniture,Bookcase,1,8550.00,0.1,3213.56
+ORD-00094,2024-11-06,CUST-0301,Consumer,East,Technology,Laptop,5,276250.00,0.15,121991.10
+ORD-00095,2024-02-04,CUST-0048,Consumer,South,Furniture,Lamp,2,3520.00,0.2,1349.09
+ORD-00096,2024-02-21,CUST-0234,Small Business,South,Furniture,Bookcase,5,38000.00,0.2,5702.94
+ORD-00097,2024-07-14,CUST-0253,Consumer,North,Furniture,Bookcase,3,22800.00,0.2,4212.66
+ORD-00098,2024-11-28,CUST-0173,Corporate,South,Office Supplies,Folder,4,342.00,0.05,88.71
+ORD-00099,2025-09-26,CUST-0348,Consumer,South,Technology,Keyboard,4,7200.00,0,950.06
+ORD-00100,2024-08-11,CUST-0155,Corporate,East,Furniture,Chair,3,22950.00,0.1,7156.20
+ORD-00101,2024-01-06,CUST-0051,Corporate,South,Furniture,Sofa,3,86400.00,0.1,14934.75
+ORD-00102,2025-03-22,CUST-0026,Consumer,South,Furniture,Bookcase,3,24225.00,0.15,8567.90
+ORD-00103,2024-07-18,CUST-0345,Corporate,Central,Furniture,Sofa,1,27200.00,0.15,8614.90
+ORD-00104,2024-01-28,CUST-0101,Consumer,Central,Office Supplies,Notebook,3,324.00,0.1,49.27
+ORD-00105,2024-01-06,CUST-0167,Consumer,South,Technology,Phone,4,100800.00,0.1,36914.95
+ORD-00106,2025-09-07,CUST-0253,Consumer,East,Office Supplies,Pen Set,2,400.00,0.2,104.31
+ORD-00107,2024-11-16,CUST-0197,Consumer,South,Technology,Keyboard,1,1440.00,0.2,186.47
+ORD-00108,2025-04-06,CUST-0256,Small Business,West,Technology,Monitor,2,24000.00,0.2,5904.31
+ORD-00109,2024-06-15,CUST-0202,Consumer,West,Furniture,Bookcase,5,42750.00,0.1,5143.91
+ORD-00110,2024-05-05,CUST-0073,Consumer,West,Office Supplies,Pen Set,5,1250.00,0,301.94
+ORD-00111,2024-04-07,CUST-0215,Small Business,West,Office Supplies,Pen Set,3,600.00,0.2,105.64
+ORD-00112,2024-04-26,CUST-0116,Consumer,South,Office Supplies,Stapler,2,760.00,0.05,222.11
+ORD-00113,2024-12-27,CUST-0114,Consumer,South,Furniture,Chair,4,30600.00,0.1,10401.59
+ORD-00114,2024-06-05,CUST-0056,Small Business,West,Technology,Monitor,4,48000.00,0.2,14552.45
+ORD-00115,2025-01-26,CUST-0226,Corporate,East,Technology,Laptop,4,221000.00,0.15,35439.79
+ORD-00116,2024-05-23,CUST-0054,Consumer,Central,Office Supplies,Stapler,4,1440.00,0.1,546.92
+ORD-00117,2025-08-11,CUST-0384,Consumer,East,Furniture,Sofa,3,96000.00,0,24595.17
+ORD-00118,2024-02-17,CUST-0390,Corporate,North,Office Supplies,Paper,5,1662.50,0.05,312.89
+ORD-00119,2025-09-15,CUST-0073,Consumer,East,Furniture,Lamp,1,1870.00,0.15,737.00
+ORD-00120,2025-06-27,CUST-0398,Consumer,West,Furniture,Bookcase,4,34200.00,0.1,7145.73
+ORD-00121,2024-03-25,CUST-0129,Consumer,South,Technology,Headphones,3,8160.00,0.15,2834.03
+ORD-00122,2025-03-03,CUST-0197,Consumer,Central,Furniture,Lamp,5,10450.00,0.05,3196.83
+ORD-00123,2024-11-15,CUST-0092,Corporate,Central,Office Supplies,Folder,4,306.00,0.15,110.85
+ORD-00124,2025-10-08,CUST-0192,Corporate,West,Technology,Headphones,1,2880.00,0.1,457.38
+ORD-00125,2024-11-25,CUST-0267,Consumer,Central,Furniture,Lamp,3,5940.00,0.1,806.67
+ORD-00126,2024-09-06,CUST-0058,Corporate,Central,Office Supplies,Paper,4,1400.00,0,276.13
+ORD-00127,2024-09-04,CUST-0138,Corporate,North,Office Supplies,Pen Set,1,225.00,0.1,81.18
+ORD-00128,2024-02-20,CUST-0241,Corporate,East,Technology,Laptop,5,260000.00,0.2,109886.68
+ORD-00129,2024-11-03,CUST-0134,Consumer,North,Office Supplies,Paper,2,560.00,0.2,170.32
+ORD-00130,2025-06-10,CUST-0043,Consumer,East,Office Supplies,Pen Set,5,1062.50,0.15,300.27
+ORD-00131,2025-01-30,CUST-0200,Consumer,Central,Office Supplies,Notebook,4,432.00,0.1,113.51
+ORD-00132,2024-05-15,CUST-0388,Consumer,South,Technology,Laptop,4,234000.00,0.1,67418.05
+ORD-00133,2024-11-16,CUST-0069,Consumer,South,Technology,Keyboard,4,6120.00,0.15,2061.36
+ORD-00134,2025-12-16,CUST-0012,Corporate,West,Office Supplies,Folder,2,153.00,0.15,53.47
+ORD-00135,2024-07-17,CUST-0175,Corporate,East,Technology,Laptop,3,156000.00,0.2,42684.76
+ORD-00136,2025-07-28,CUST-0244,Corporate,North,Office Supplies,Stapler,2,800.00,0,174.91
+ORD-00137,2024-07-09,CUST-0161,Consumer,North,Office Supplies,Folder,5,360.00,0.2,109.87
+ORD-00138,2024-07-03,CUST-0291,Consumer,West,Technology,Phone,1,23800.00,0.15,8657.75
+ORD-00139,2024-04-10,CUST-0050,Corporate,East,Office Supplies,Pen Set,5,1187.50,0.05,245.88
+ORD-00140,2024-04-04,CUST-0316,Consumer,Central,Furniture,Lamp,2,4400.00,0,1753.02
+ORD-00141,2025-04-13,CUST-0282,Corporate,Central,Office Supplies,Folder,3,270.00,0,40.14
+ORD-00142,2025-07-21,CUST-0079,Small Business,West,Furniture,Bookcase,4,38000.00,0,7470.57
+ORD-00143,2024-01-22,CUST-0254,Consumer,East,Office Supplies,Stapler,3,1140.00,0.05,373.35
+ORD-00144,2025-10-20,CUST-0150,Consumer,Central,Furniture,Sofa,1,27200.00,0.15,5756.66
+ORD-00145,2024-05-31,CUST-0191,Consumer,North,Technology,Monitor,2,24000.00,0.2,6798.70
+ORD-00146,2025-09-13,CUST-0279,Consumer,East,Office Supplies,Pen Set,5,1000.00,0.2,386.22
+ORD-00147,2025-12-11,CUST-0020,Consumer,South,Office Supplies,Paper,3,945.00,0.1,118.06
+ORD-00148,2025-08-02,CUST-0223,Corporate,West,Furniture,Bookcase,3,27075.00,0.05,10940.55
+ORD-00149,2025-09-20,CUST-0232,Small Business,Central,Furniture,Desk,4,48000.00,0,17099.11
+ORD-00150,2024-08-08,CUST-0345,Consumer,Central,Office Supplies,Paper,4,1330.00,0.05,480.40
+ORD-00151,2024-10-31,CUST-0142,Corporate,North,Office Supplies,Stapler,3,1200.00,0,256.75
+ORD-00152,2024-08-03,CUST-0025,Consumer,East,Furniture,Lamp,3,5610.00,0.15,1975.89
+ORD-00153,2024-08-06,CUST-0028,Corporate,West,Furniture,Desk,3,30600.00,0.15,4365.06
+ORD-00154,2024-11-30,CUST-0004,Small Business,North,Technology,Monitor,5,67500.00,0.1,24934.87
+ORD-00155,2025-04-08,CUST-0157,Consumer,Central,Furniture,Lamp,4,7920.00,0.1,2036.28
+ORD-00156,2024-09-20,CUST-0055,Consumer,Central,Technology,Phone,2,53200.00,0.05,14525.89
+ORD-00157,2024-12-16,CUST-0264,Consumer,Central,Office Supplies,Folder,3,243.00,0.1,55.38
+ORD-00158,2025-10-30,CUST-0049,Consumer,East,Technology,Keyboard,4,6840.00,0.05,2766.07
+ORD-00159,2024-05-28,CUST-0116,Small Business,South,Furniture,Bookcase,4,30400.00,0.2,7590.36
+ORD-00160,2025-08-28,CUST-0354,Corporate,Central,Furniture,Lamp,2,3960.00,0.1,1208.29
+ORD-00161,2024-03-15,CUST-0392,Consumer,Central,Furniture,Sofa,5,160000.00,0,58692.48
+ORD-00162,2025-03-08,CUST-0085,Consumer,South,Furniture,Desk,2,19200.00,0.2,4388.84
+ORD-00163,2025-07-06,CUST-0011,Corporate,West,Office Supplies,Notebook,5,570.00,0.05,120.28
+ORD-00164,2025-07-02,CUST-0327,Consumer,South,Furniture,Desk,4,45600.00,0.05,8597.80
+ORD-00165,2024-11-12,CUST-0340,Consumer,East,Technology,Phone,1,23800.00,0.15,6144.75
+ORD-00166,2025-09-14,CUST-0397,Consumer,North,Office Supplies,Notebook,5,480.00,0.2,105.46
+ORD-00167,2024-12-15,CUST-0397,Consumer,West,Office Supplies,Pen Set,4,850.00,0.15,148.31
+ORD-00168,2024-01-01,CUST-0262,Consumer,West,Furniture,Chair,1,8500.00,0,1866.53
+ORD-00169,2024-02-24,CUST-0039,Corporate,East,Furniture,Desk,1,12000.00,0,1569.06
+ORD-00170,2025-05-30,CUST-0038,Consumer,North,Furniture,Lamp,1,1870.00,0.15,701.03
+ORD-00171,2024-01-15,CUST-0281,Consumer,East,Technology,Headphones,1,2720.00,0.15,832.35
+ORD-00172,2025-08-16,CUST-0299,Consumer,East,Technology,Laptop,2,110500.00,0.15,48933.81
+ORD-00173,2024-12-07,CUST-0281,Consumer,South,Office Supplies,Pen Set,3,600.00,0.2,260.64
+ORD-00174,2024-09-16,CUST-0103,Small Business,West,Technology,Headphones,2,5760.00,0.1,1924.53
+ORD-00175,2025-08-17,CUST-0019,Corporate,North,Furniture,Lamp,2,3960.00,0.1,945.00
+ORD-00176,2024-04-27,CUST-0262,Consumer,South,Office Supplies,Stapler,1,320.00,0.2,77.23
+ORD-00177,2024-06-30,CUST-0104,Consumer,North,Furniture,Bookcase,5,40375.00,0.15,7159.81
+ORD-00178,2025-03-18,CUST-0080,Small Business,South,Office Supplies,Stapler,4,1280.00,0.2,297.23
+ORD-00179,2025-12-14,CUST-0293,Consumer,Central,Office Supplies,Stapler,2,680.00,0.15,175.28
+ORD-00180,2024-02-20,CUST-0295,Corporate,West,Furniture,Lamp,2,3520.00,0.2,1417.41
+ORD-00181,2025-06-28,CUST-0018,Consumer,East,Office Supplies,Paper,4,1400.00,0,417.30
+ORD-00182,2025-10-13,CUST-0057,Small Business,West,Furniture,Sofa,5,160000.00,0,20161.75
+ORD-00183,2024-07-01,CUST-0313,Corporate,West,Office Supplies,Notebook,1,114.00,0.05,33.01
+ORD-00184,2024-08-07,CUST-0331,Corporate,East,Technology,Phone,5,112000.00,0.2,46654.03
+ORD-00185,2024-06-17,CUST-0073,Consumer,South,Office Supplies,Paper,4,1190.00,0.15,271.73
+ORD-00186,2025-11-25,CUST-0059,Consumer,East,Technology,Monitor,5,67500.00,0.1,18975.33
+ORD-00187,2025-05-20,CUST-0102,Consumer,South,Technology,Headphones,3,9600.00,0,1461.43
+ORD-00188,2024-01-24,CUST-0129,Consumer,North,Furniture,Bookcase,1,8075.00,0.15,1427.00
+ORD-00189,2025-06-19,CUST-0277,Corporate,West,Office Supplies,Pen Set,4,1000.00,0,140.38
+ORD-00190,2024-10-27,CUST-0315,Consumer,West,Furniture,Chair,2,15300.00,0.1,3516.16
+ORD-00191,2024-02-25,CUST-0224,Corporate,South,Furniture,Chair,2,17000.00,0,2683.25
+ORD-00192,2024-10-18,CUST-0103,Corporate,South,Technology,Keyboard,1,1530.00,0.15,501.49
+ORD-00193,2024-12-29,CUST-0174,Consumer,West,Furniture,Chair,5,36125.00,0.15,6132.10
+ORD-00194,2025-07-29,CUST-0308,Consumer,East,Furniture,Lamp,4,7040.00,0.2,2600.63
+ORD-00195,2024-05-11,CUST-0012,Small Business,South,Office Supplies,Stapler,3,1080.00,0.1,441.62
+ORD-00196,2024-03-04,CUST-0074,Consumer,North,Furniture,Chair,2,13600.00,0.2,4961.83
+ORD-00197,2024-11-03,CUST-0082,Consumer,North,Technology,Laptop,1,58500.00,0.1,21193.62
+ORD-00198,2025-05-12,CUST-0217,Consumer,West,Furniture,Chair,5,42500.00,0,9251.60
+ORD-00199,2024-11-19,CUST-0244,Corporate,Central,Technology,Monitor,5,71250.00,0.05,25139.09
+ORD-00200,2024-08-23,CUST-0393,Small Business,West,Furniture,Sofa,5,128000.00,0.2,56517.76
+ORD-00201,2024-01-21,CUST-0201,Small Business,South,Furniture,Chair,5,36125.00,0.15,14137.19
+ORD-00202,2024-05-04,CUST-0020,Consumer,South,Furniture,Bookcase,3,27075.00,0.05,6220.78
+ORD-00203,2025-05-07,CUST-0334,Consumer,South,Technology,Headphones,5,14400.00,0.1,5809.47
+ORD-00204,2025-11-06,CUST-0340,Corporate,Central,Furniture,Lamp,2,4400.00,0,964.69
+ORD-00205,2025-09-09,CUST-0294,Corporate,South,Furniture,Desk,4,40800.00,0.15,13005.45
+ORD-00206,2025-05-11,CUST-0028,Small Business,South,Technology,Headphones,1,3200.00,0,441.55
+ORD-00207,2025-07-21,CUST-0182,Consumer,South,Office Supplies,Folder,5,360.00,0.2,153.83
+ORD-00208,2024-08-11,CUST-0049,Consumer,West,Furniture,Bookcase,5,40375.00,0.15,8803.99
+ORD-00209,2024-06-11,CUST-0356,Corporate,West,Technology,Headphones,4,12800.00,0,3722.38
+ORD-00210,2025-08-30,CUST-0359,Corporate,North,Technology,Monitor,1,15000.00,0,3362.01
+ORD-00211,2025-05-20,CUST-0157,Corporate,Central,Technology,Keyboard,1,1710.00,0.05,632.07
+ORD-00212,2025-02-05,CUST-0288,Corporate,Central,Furniture,Lamp,5,10450.00,0.05,1646.14
+ORD-00213,2025-11-11,CUST-0361,Corporate,East,Office Supplies,Pen Set,1,212.50,0.15,58.99
+ORD-00214,2024-02-04,CUST-0103,Small Business,West,Technology,Headphones,1,3200.00,0,962.08
+ORD-00215,2024-01-04,CUST-0346,Consumer,North,Office Supplies,Pen Set,3,750.00,0,218.85
+ORD-00216,2025-12-16,CUST-0118,Corporate,North,Technology,Monitor,3,45000.00,0,10915.85
+ORD-00217,2024-04-22,CUST-0116,Corporate,West,Technology,Keyboard,1,1440.00,0.2,319.89
+ORD-00218,2025-11-01,CUST-0283,Corporate,South,Office Supplies,Notebook,1,96.00,0.2,32.17
+ORD-00219,2025-11-05,CUST-0350,Corporate,South,Furniture,Bookcase,4,36100.00,0.05,11222.47
+ORD-00220,2025-09-03,CUST-0165,Consumer,East,Office Supplies,Notebook,1,120.00,0,45.30
+ORD-00221,2025-04-08,CUST-0303,Small Business,West,Technology,Keyboard,3,5130.00,0.05,1141.52
+ORD-00222,2025-03-18,CUST-0379,Corporate,North,Office Supplies,Folder,5,360.00,0.2,107.80
+ORD-00223,2025-03-10,CUST-0161,Consumer,North,Office Supplies,Paper,1,297.50,0.15,55.94
+ORD-00224,2025-12-07,CUST-0147,Consumer,North,Furniture,Sofa,4,128000.00,0,16486.80
+ORD-00225,2024-04-01,CUST-0335,Consumer,South,Furniture,Desk,2,19200.00,0.2,5537.81
+ORD-00226,2025-07-31,CUST-0300,Consumer,Central,Technology,Phone,5,119000.00,0.15,44495.23
+ORD-00227,2025-11-09,CUST-0391,Corporate,West,Office Supplies,Paper,1,332.50,0.05,70.11
+ORD-00228,2025-04-29,CUST-0163,Consumer,West,Office Supplies,Paper,2,665.00,0.05,129.12
+ORD-00229,2024-10-27,CUST-0320,Consumer,East,Technology,Keyboard,4,6840.00,0.05,824.71
+ORD-00230,2025-11-16,CUST-0192,Corporate,East,Furniture,Desk,4,40800.00,0.15,9837.01
+ORD-00231,2024-11-02,CUST-0205,Consumer,South,Technology,Laptop,3,185250.00,0.05,57797.15
+ORD-00232,2024-01-31,CUST-0206,Small Business,Central,Furniture,Sofa,2,64000.00,0,28421.57
+ORD-00233,2025-01-24,CUST-0154,Consumer,Central,Office Supplies,Paper,5,1662.50,0.05,447.22
+ORD-00234,2025-10-10,CUST-0148,Consumer,West,Office Supplies,Folder,3,256.50,0.05,106.65
+ORD-00235,2025-04-16,CUST-0211,Consumer,South,Office Supplies,Paper,3,840.00,0.2,187.95
+ORD-00236,2025-03-14,CUST-0004,Consumer,West,Technology,Monitor,2,25500.00,0.15,10405.59
+ORD-00237,2025-12-25,CUST-0023,Consumer,South,Office Supplies,Folder,3,229.50,0.15,76.67
+ORD-00238,2024-01-27,CUST-0019,Consumer,North,Technology,Keyboard,4,6120.00,0.15,1354.08
+ORD-00239,2024-10-24,CUST-0070,Corporate,East,Technology,Monitor,2,24000.00,0.2,9989.43
+ORD-00240,2025-09-12,CUST-0236,Consumer,East,Furniture,Chair,2,17000.00,0,6910.60
+ORD-00241,2024-02-11,CUST-0353,Consumer,West,Furniture,Chair,5,38250.00,0.1,13427.17
+ORD-00242,2025-04-14,CUST-0395,Small Business,North,Technology,Keyboard,1,1530.00,0.15,216.75
+ORD-00243,2025-06-03,CUST-0275,Consumer,East,Technology,Laptop,4,260000.00,0,47755.54
+ORD-00244,2024-04-25,CUST-0252,Small Business,East,Furniture,Sofa,5,128000.00,0.2,16135.16
+ORD-00245,2024-12-07,CUST-0089,Corporate,Central,Technology,Headphones,3,9120.00,0.05,1795.18
+ORD-00246,2025-12-28,CUST-0343,Corporate,Central,Office Supplies,Paper,4,1330.00,0.05,475.31
+ORD-00247,2024-01-26,CUST-0058,Small Business,South,Office Supplies,Paper,1,297.50,0.15,113.49
+ORD-00248,2024-05-19,CUST-0320,Consumer,West,Technology,Phone,5,140000.00,0,36937.40
+ORD-00249,2024-04-15,CUST-0318,Consumer,Central,Technology,Headphones,5,16000.00,0,5686.38
+ORD-00250,2024-12-15,CUST-0375,Consumer,South,Furniture,Chair,4,30600.00,0.1,11843.07
+ORD-00251,2025-03-15,CUST-0283,Corporate,South,Furniture,Sofa,5,136000.00,0.15,56251.94
+ORD-00252,2025-03-17,CUST-0145,Consumer,Central,Office Supplies,Folder,2,144.00,0.2,35.08
+ORD-00253,2025-05-20,CUST-0347,Consumer,West,Technology,Headphones,5,16000.00,0,5835.22
+ORD-00254,2025-08-01,CUST-0045,Consumer,South,Office Supplies,Folder,3,256.50,0.05,99.65
+ORD-00255,2025-03-17,CUST-0284,Consumer,West,Office Supplies,Paper,1,350.00,0,153.25
+ORD-00256,2025-09-24,CUST-0279,Small Business,North,Office Supplies,Stapler,5,2000.00,0,868.81
+ORD-00257,2025-08-25,CUST-0235,Small Business,East,Furniture,Chair,1,7225.00,0.15,3085.01
+ORD-00258,2025-09-12,CUST-0033,Corporate,East,Office Supplies,Notebook,5,570.00,0.05,169.66
+ORD-00259,2025-02-23,CUST-0092,Consumer,West,Office Supplies,Notebook,2,192.00,0.2,39.11
+ORD-00260,2024-09-10,CUST-0359,Consumer,West,Office Supplies,Notebook,4,432.00,0.1,168.13
+ORD-00261,2025-12-26,CUST-0284,Corporate,East,Office Supplies,Folder,4,288.00,0.2,103.85
+ORD-00262,2024-03-20,CUST-0320,Corporate,West,Office Supplies,Notebook,1,108.00,0.1,17.48
+ORD-00263,2024-09-21,CUST-0023,Small Business,North,Technology,Monitor,3,42750.00,0.05,16038.84
+ORD-00264,2024-03-04,CUST-0201,Consumer,Central,Technology,Monitor,3,40500.00,0.1,15380.69
+ORD-00265,2025-08-27,CUST-0109,Consumer,South,Furniture,Lamp,5,11000.00,0,2413.35
+ORD-00266,2024-09-18,CUST-0112,Small Business,Central,Furniture,Lamp,4,8800.00,0,2834.45
+ORD-00267,2024-11-09,CUST-0070,Corporate,Central,Furniture,Bookcase,1,9025.00,0.05,2064.23
+ORD-00268,2025-09-19,CUST-0290,Consumer,North,Technology,Headphones,5,14400.00,0.1,3170.51
+ORD-00269,2024-05-26,CUST-0373,Corporate,East,Office Supplies,Stapler,1,340.00,0.15,76.10
+ORD-00270,2024-06-14,CUST-0119,Corporate,East,Furniture,Sofa,5,128000.00,0.2,44316.46
+ORD-00271,2024-10-19,CUST-0068,Small Business,West,Furniture,Desk,2,19200.00,0.2,7351.58
+ORD-00272,2024-11-17,CUST-0282,Corporate,West,Furniture,Chair,4,32300.00,0.05,5793.19
+ORD-00273,2024-01-08,CUST-0010,Consumer,South,Furniture,Sofa,4,102400.00,0.2,20882.19
+ORD-00274,2025-11-04,CUST-0251,Corporate,West,Technology,Keyboard,3,4320.00,0.2,653.31
+ORD-00275,2024-03-01,CUST-0071,Consumer,North,Furniture,Bookcase,3,25650.00,0.1,8345.82
+ORD-00276,2024-05-24,CUST-0266,Consumer,West,Furniture,Desk,4,43200.00,0.1,5233.64
+ORD-00277,2025-12-17,CUST-0235,Consumer,South,Technology,Phone,3,75600.00,0.1,24483.06
+ORD-00278,2025-12-17,CUST-0316,Consumer,South,Technology,Keyboard,1,1440.00,0.2,579.82
+ORD-00279,2024-10-17,CUST-0120,Consumer,West,Furniture,Bookcase,1,9025.00,0.05,1978.54
+ORD-00280,2024-11-09,CUST-0002,Consumer,West,Technology,Phone,4,89600.00,0.2,16744.73
+ORD-00281,2024-03-16,CUST-0343,Corporate,East,Office Supplies,Pen Set,3,750.00,0,114.78
+ORD-00282,2024-01-15,CUST-0217,Corporate,East,Office Supplies,Stapler,5,1800.00,0.1,331.99
+ORD-00283,2025-11-23,CUST-0235,Small Business,East,Furniture,Bookcase,4,36100.00,0.05,7884.52
+ORD-00284,2024-02-09,CUST-0281,Small Business,West,Office Supplies,Paper,1,280.00,0.2,87.82
+ORD-00285,2024-12-23,CUST-0019,Consumer,West,Office Supplies,Notebook,3,288.00,0.2,94.58
+ORD-00286,2025-07-25,CUST-0198,Consumer,Central,Furniture,Desk,1,10200.00,0.15,4195.55
+ORD-00287,2024-04-18,CUST-0003,Small Business,South,Technology,Headphones,5,16000.00,0,5436.29
+ORD-00288,2025-02-16,CUST-0223,Consumer,South,Technology,Laptop,1,55250.00,0.15,23134.54
+ORD-00289,2025-07-16,CUST-0141,Corporate,West,Furniture,Sofa,1,32000.00,0,13060.77
+ORD-00290,2025-12-16,CUST-0258,Corporate,North,Technology,Laptop,3,156000.00,0.2,39448.49
+ORD-00291,2024-04-12,CUST-0015,Consumer,North,Office Supplies,Folder,5,450.00,0,101.94
+ORD-00292,2024-10-10,CUST-0056,Corporate,East,Office Supplies,Pen Set,3,750.00,0,268.50
+ORD-00293,2024-08-30,CUST-0209,Consumer,East,Furniture,Bookcase,4,34200.00,0.1,10121.45
+ORD-00294,2025-05-20,CUST-0282,Corporate,West,Technology,Phone,4,100800.00,0.1,15713.91
+ORD-00295,2025-11-09,CUST-0299,Consumer,West,Office Supplies,Notebook,1,96.00,0.2,35.08
+ORD-00296,2024-01-18,CUST-0208,Corporate,West,Furniture,Chair,5,36125.00,0.15,12069.91
+ORD-00297,2025-12-14,CUST-0184,Consumer,West,Technology,Phone,4,106400.00,0.05,34233.74
+ORD-00298,2024-09-13,CUST-0184,Corporate,North,Furniture,Lamp,1,1760.00,0.2,386.29
+ORD-00299,2024-12-13,CUST-0226,Corporate,Central,Furniture,Lamp,3,6270.00,0.05,1865.11
+ORD-00300,2025-03-28,CUST-0025,Consumer,North,Office Supplies,Notebook,4,432.00,0.1,158.52
+ORD-00301,2025-09-08,CUST-0257,Corporate,North,Office Supplies,Pen Set,2,450.00,0.1,118.11
+ORD-00302,2025-02-17,CUST-0255,Corporate,South,Technology,Monitor,3,42750.00,0.05,17715.36
+ORD-00303,2025-04-21,CUST-0014,Consumer,North,Technology,Monitor,5,75000.00,0,12726.99
+ORD-00304,2025-09-26,CUST-0375,Corporate,Central,Furniture,Bookcase,1,9500.00,0,3108.81
+ORD-00305,2025-05-01,CUST-0146,Consumer,Central,Technology,Phone,1,22400.00,0.2,3225.45
+ORD-00306,2024-08-19,CUST-0367,Small Business,Central,Office Supplies,Notebook,4,432.00,0.1,63.05
+ORD-00307,2024-08-10,CUST-0122,Corporate,North,Furniture,Chair,5,42500.00,0,14558.18
+ORD-00308,2024-09-28,CUST-0042,Consumer,Central,Technology,Monitor,1,12000.00,0.2,3613.90
+ORD-00309,2025-05-07,CUST-0038,Consumer,North,Furniture,Sofa,5,144000.00,0.1,43605.59
+ORD-00310,2024-07-09,CUST-0045,Consumer,North,Furniture,Desk,1,12000.00,0,2246.04
+ORD-00311,2025-09-15,CUST-0063,Consumer,North,Furniture,Sofa,4,115200.00,0.1,32887.86
+ORD-00312,2025-09-02,CUST-0362,Consumer,North,Technology,Phone,3,79800.00,0.05,24834.86
+ORD-00313,2025-07-08,CUST-0163,Consumer,East,Technology,Keyboard,5,8100.00,0.1,3350.31
+ORD-00314,2024-05-20,CUST-0271,Small Business,North,Office Supplies,Pen Set,4,950.00,0.05,338.67
+ORD-00315,2024-04-12,CUST-0299,Consumer,East,Office Supplies,Stapler,5,2000.00,0,441.05
+ORD-00316,2025-08-02,CUST-0218,Corporate,West,Furniture,Bookcase,1,8075.00,0.15,2557.29
+ORD-00317,2025-05-16,CUST-0133,Consumer,Central,Technology,Laptop,2,110500.00,0.15,44889.62
+ORD-00318,2025-10-19,CUST-0006,Consumer,Central,Furniture,Chair,1,7650.00,0.1,3225.09
+ORD-00319,2024-12-14,CUST-0187,Corporate,West,Technology,Keyboard,2,3600.00,0,1119.84
+ORD-00320,2025-05-08,CUST-0032,Corporate,East,Furniture,Chair,3,21675.00,0.15,7453.85
+ORD-00321,2024-12-02,CUST-0026,Corporate,East,Office Supplies,Folder,2,153.00,0.15,26.50
+ORD-00322,2025-12-03,CUST-0109,Corporate,South,Technology,Headphones,1,3200.00,0,1307.51
+ORD-00323,2024-03-16,CUST-0215,Small Business,North,Technology,Headphones,5,16000.00,0,5774.06
+ORD-00324,2024-11-13,CUST-0284,Corporate,South,Furniture,Bookcase,3,28500.00,0,5250.31
+ORD-00325,2024-05-05,CUST-0139,Consumer,Central,Office Supplies,Paper,4,1260.00,0.1,209.66
+ORD-00326,2024-05-31,CUST-0240,Small Business,South,Furniture,Bookcase,3,27075.00,0.05,10116.22
+ORD-00327,2024-12-19,CUST-0092,Consumer,West,Technology,Keyboard,5,7650.00,0.15,2031.66
+ORD-00328,2024-02-16,CUST-0190,Consumer,Central,Furniture,Bookcase,1,8075.00,0.15,2629.32
+ORD-00329,2025-10-01,CUST-0005,Corporate,East,Furniture,Chair,5,42500.00,0,11852.69
+ORD-00330,2025-10-19,CUST-0019,Consumer,East,Furniture,Lamp,2,4400.00,0,1190.17
+ORD-00331,2024-05-17,CUST-0348,Consumer,Central,Office Supplies,Pen Set,1,212.50,0.15,82.12
+ORD-00332,2025-05-13,CUST-0270,Consumer,West,Furniture,Lamp,1,1760.00,0.2,739.56
+ORD-00333,2024-09-30,CUST-0195,Consumer,West,Technology,Laptop,1,52000.00,0.2,13815.84
+ORD-00334,2025-10-12,CUST-0234,Small Business,West,Furniture,Bookcase,1,9500.00,0,1296.72
+ORD-00335,2024-07-11,CUST-0005,Consumer,South,Furniture,Desk,3,28800.00,0.2,7886.52
+ORD-00336,2024-02-20,CUST-0235,Consumer,North,Technology,Keyboard,1,1530.00,0.15,640.73
+ORD-00337,2025-11-18,CUST-0088,Small Business,West,Furniture,Desk,3,36000.00,0,9156.18
+ORD-00338,2024-06-25,CUST-0368,Corporate,North,Office Supplies,Folder,3,256.50,0.05,104.05
+ORD-00339,2024-09-01,CUST-0163,Corporate,Central,Technology,Keyboard,3,5400.00,0,1918.93
+ORD-00340,2025-07-14,CUST-0123,Consumer,North,Technology,Monitor,4,57000.00,0.05,10254.60
+ORD-00341,2024-08-31,CUST-0144,Consumer,South,Furniture,Chair,3,25500.00,0,3672.30
+ORD-00342,2024-03-22,CUST-0031,Small Business,South,Technology,Monitor,5,71250.00,0.05,30340.63
+ORD-00343,2025-09-24,CUST-0271,Corporate,North,Technology,Monitor,1,14250.00,0.05,3285.38
+ORD-00344,2024-05-19,CUST-0327,Consumer,East,Furniture,Sofa,3,91200.00,0.05,19088.60
+ORD-00345,2025-05-07,CUST-0055,Consumer,West,Office Supplies,Notebook,3,306.00,0.15,73.21
+ORD-00346,2025-10-28,CUST-0382,Corporate,East,Furniture,Sofa,3,81600.00,0.15,35422.08
+ORD-00347,2024-08-11,CUST-0323,Consumer,South,Furniture,Lamp,3,6270.00,0.05,2085.37
+ORD-00348,2024-08-24,CUST-0232,Small Business,South,Furniture,Sofa,4,128000.00,0,20775.59
+ORD-00349,2024-01-19,CUST-0313,Corporate,North,Office Supplies,Stapler,2,720.00,0.1,310.93
+ORD-00350,2025-12-22,CUST-0116,Corporate,West,Office Supplies,Paper,3,840.00,0.2,236.95
+ORD-00351,2024-01-31,CUST-0361,Small Business,West,Technology,Keyboard,2,2880.00,0.2,1249.59
+ORD-00352,2025-11-25,CUST-0093,Consumer,Central,Office Supplies,Notebook,4,456.00,0.05,109.44
+ORD-00353,2025-06-12,CUST-0370,Small Business,South,Office Supplies,Pen Set,3,675.00,0.1,298.40
+ORD-00354,2024-09-06,CUST-0299,Corporate,West,Office Supplies,Stapler,2,640.00,0.2,211.53
+ORD-00355,2024-10-14,CUST-0307,Corporate,East,Furniture,Chair,3,24225.00,0.05,6554.92
+ORD-00356,2025-01-14,CUST-0099,Consumer,West,Technology,Keyboard,3,5400.00,0,1603.18
+ORD-00357,2025-08-30,CUST-0322,Corporate,South,Furniture,Lamp,2,4180.00,0.05,1035.57
+ORD-00358,2024-05-14,CUST-0037,Small Business,East,Office Supplies,Paper,4,1120.00,0.2,313.11
+ORD-00359,2024-03-07,CUST-0113,Consumer,South,Technology,Keyboard,5,7650.00,0.15,1670.74
+ORD-00360,2024-02-10,CUST-0241,Corporate,South,Furniture,Chair,4,28900.00,0.15,8835.32
+ORD-00361,2024-06-28,CUST-0302,Corporate,North,Technology,Phone,3,79800.00,0.05,32498.05
+ORD-00362,2024-08-12,CUST-0250,Small Business,East,Office Supplies,Folder,5,427.50,0.05,85.24
+ORD-00363,2025-11-04,CUST-0263,Corporate,South,Office Supplies,Stapler,5,2000.00,0,398.82
+ORD-00364,2025-06-29,CUST-0317,Corporate,Central,Technology,Laptop,5,292500.00,0.1,38682.79
+ORD-00365,2024-08-21,CUST-0312,Consumer,North,Furniture,Sofa,3,76800.00,0.2,19214.10
+ORD-00366,2025-02-04,CUST-0144,Small Business,East,Office Supplies,Paper,3,1050.00,0,370.10
+ORD-00367,2025-01-27,CUST-0393,Consumer,North,Office Supplies,Stapler,2,640.00,0.2,126.33
+ORD-00368,2024-03-22,CUST-0313,Consumer,North,Office Supplies,Notebook,1,96.00,0.2,11.57
+ORD-00369,2024-02-24,CUST-0068,Corporate,West,Furniture,Bookcase,5,42750.00,0.1,17384.74
+ORD-00370,2025-09-29,CUST-0258,Corporate,Central,Office Supplies,Notebook,2,192.00,0.2,53.17
+ORD-00371,2025-02-24,CUST-0285,Consumer,Central,Technology,Phone,4,89600.00,0.2,35509.85
+ORD-00372,2025-09-25,CUST-0282,Consumer,Central,Technology,Phone,4,100800.00,0.1,27889.47
+ORD-00373,2024-08-18,CUST-0205,Small Business,East,Office Supplies,Pen Set,3,750.00,0,167.85
+ORD-00374,2025-08-23,CUST-0058,Consumer,West,Furniture,Chair,4,28900.00,0.15,4559.50
+ORD-00375,2025-03-16,CUST-0385,Consumer,Central,Office Supplies,Stapler,2,680.00,0.15,132.31
+ORD-00376,2025-10-27,CUST-0157,Consumer,East,Technology,Keyboard,1,1800.00,0,677.88
+ORD-00377,2024-06-17,CUST-0204,Corporate,Central,Technology,Headphones,4,11520.00,0.1,3866.69
+ORD-00378,2024-09-23,CUST-0174,Consumer,West,Office Supplies,Folder,4,342.00,0.05,58.09
+ORD-00379,2025-01-21,CUST-0313,Consumer,East,Office Supplies,Pen Set,5,1125.00,0.1,241.41
+ORD-00380,2024-01-27,CUST-0030,Corporate,East,Technology,Laptop,4,260000.00,0,70340.00
+ORD-00381,2024-08-22,CUST-0187,Small Business,North,Office Supplies,Stapler,3,1080.00,0.1,475.19
+ORD-00382,2024-10-19,CUST-0257,Consumer,South,Office Supplies,Pen Set,4,800.00,0.2,259.91
+ORD-00383,2024-12-27,CUST-0304,Consumer,East,Technology,Headphones,5,15200.00,0.05,1903.09
+ORD-00384,2024-07-25,CUST-0323,Small Business,Central,Furniture,Chair,5,40375.00,0.05,9491.98
+ORD-00385,2025-06-06,CUST-0159,Consumer,South,Technology,Keyboard,5,7650.00,0.15,3084.79
+ORD-00386,2024-11-09,CUST-0324,Corporate,Central,Office Supplies,Stapler,2,720.00,0.1,216.75
+ORD-00387,2024-10-15,CUST-0258,Consumer,North,Office Supplies,Paper,3,997.50,0.05,191.34
+ORD-00388,2024-02-21,CUST-0192,Consumer,West,Office Supplies,Paper,5,1575.00,0.1,237.08
+ORD-00389,2024-06-06,CUST-0013,Small Business,Central,Office Supplies,Folder,5,427.50,0.05,82.04
+ORD-00390,2024-05-06,CUST-0398,Consumer,North,Office Supplies,Stapler,2,720.00,0.1,217.73
+ORD-00391,2025-01-13,CUST-0333,Consumer,West,Furniture,Lamp,4,7040.00,0.2,1382.93
+ORD-00392,2024-12-23,CUST-0185,Corporate,East,Office Supplies,Folder,2,144.00,0.2,22.88
+ORD-00393,2025-04-10,CUST-0113,Corporate,Central,Technology,Headphones,5,14400.00,0.1,4562.42
+ORD-00394,2024-04-09,CUST-0093,Consumer,North,Office Supplies,Notebook,5,570.00,0.05,160.84
+ORD-00395,2025-12-22,CUST-0354,Corporate,Central,Furniture,Lamp,4,7040.00,0.2,1249.98
+ORD-00396,2024-10-16,CUST-0088,Consumer,South,Furniture,Chair,4,34000.00,0,14478.87
+ORD-00397,2024-07-27,CUST-0339,Corporate,East,Furniture,Sofa,1,25600.00,0.2,11104.38
+ORD-00398,2024-10-21,CUST-0356,Consumer,South,Technology,Phone,2,56000.00,0,21923.56
+ORD-00399,2025-12-17,CUST-0187,Consumer,East,Furniture,Desk,5,51000.00,0.15,21789.46
+ORD-00400,2024-06-01,CUST-0194,Consumer,South,Furniture,Chair,4,27200.00,0.2,5087.64
+ORD-00401,2025-04-11,CUST-0025,Small Business,North,Technology,Laptop,3,165750.00,0.15,43302.50
+ORD-00402,2024-04-24,CUST-0025,Corporate,Central,Technology,Monitor,5,71250.00,0.05,10906.91
+ORD-00403,2025-10-12,CUST-0134,Corporate,Central,Technology,Headphones,3,7680.00,0.2,3150.90
+ORD-00404,2025-01-30,CUST-0326,Consumer,West,Furniture,Chair,2,17000.00,0,2316.17
+ORD-00405,2025-02-14,CUST-0080,Small Business,West,Office Supplies,Pen Set,4,1000.00,0,294.65
+ORD-00406,2025-05-24,CUST-0391,Corporate,Central,Furniture,Lamp,1,2200.00,0,827.90
+ORD-00407,2025-11-11,CUST-0104,Corporate,North,Technology,Monitor,1,15000.00,0,2213.29
+ORD-00408,2024-02-14,CUST-0242,Corporate,West,Office Supplies,Stapler,4,1360.00,0.15,342.05
+ORD-00409,2025-04-16,CUST-0300,Corporate,South,Technology,Keyboard,2,3060.00,0.15,1138.76
+ORD-00410,2025-12-29,CUST-0255,Consumer,South,Office Supplies,Paper,2,595.00,0.15,117.89
+ORD-00411,2025-09-09,CUST-0028,Consumer,South,Office Supplies,Folder,5,427.50,0.05,112.78
+ORD-00412,2024-06-03,CUST-0349,Consumer,West,Furniture,Bookcase,2,15200.00,0.2,3828.60
+ORD-00413,2024-12-11,CUST-0190,Consumer,East,Office Supplies,Folder,1,81.00,0.1,27.26
+ORD-00414,2024-01-09,CUST-0039,Consumer,North,Office Supplies,Stapler,2,800.00,0,289.02
+ORD-00415,2025-05-24,CUST-0053,Consumer,South,Furniture,Chair,5,42500.00,0,18991.06
+ORD-00416,2025-05-29,CUST-0169,Consumer,West,Office Supplies,Notebook,5,600.00,0,135.13
+ORD-00417,2025-11-02,CUST-0083,Corporate,Central,Furniture,Lamp,1,1870.00,0.15,661.59
+ORD-00418,2024-08-10,CUST-0061,Consumer,North,Office Supplies,Stapler,2,720.00,0.1,237.13
+ORD-00419,2025-11-21,CUST-0393,Consumer,North,Furniture,Lamp,4,7920.00,0.1,2163.06
+ORD-00420,2025-10-21,CUST-0084,Consumer,Central,Technology,Monitor,1,12750.00,0.15,2615.46
+ORD-00421,2025-08-06,CUST-0275,Corporate,South,Technology,Laptop,3,175500.00,0.1,60877.87
+ORD-00422,2025-06-20,CUST-0128,Consumer,East,Office Supplies,Paper,1,280.00,0.2,51.83
+ORD-00423,2024-06-21,CUST-0377,Corporate,East,Office Supplies,Stapler,5,1700.00,0.15,564.59
+ORD-00424,2024-12-29,CUST-0379,Consumer,Central,Office Supplies,Notebook,4,384.00,0.2,139.18
+ORD-00425,2024-11-09,CUST-0381,Corporate,North,Office Supplies,Pen Set,2,500.00,0,115.64
+ORD-00426,2024-06-08,CUST-0146,Corporate,North,Technology,Phone,2,56000.00,0,19964.65
+ORD-00427,2025-04-17,CUST-0360,Consumer,East,Technology,Headphones,3,8640.00,0.1,1549.52
+ORD-00428,2024-03-19,CUST-0135,Corporate,South,Technology,Keyboard,1,1440.00,0.2,610.91
+ORD-00429,2025-12-01,CUST-0015,Consumer,South,Technology,Monitor,5,63750.00,0.15,15640.28
+ORD-00430,2025-09-02,CUST-0320,Corporate,South,Furniture,Lamp,5,9900.00,0.1,3781.12
+ORD-00431,2024-08-08,CUST-0252,Corporate,West,Furniture,Sofa,3,76800.00,0.2,9612.04
+ORD-00432,2025-06-07,CUST-0189,Consumer,West,Office Supplies,Notebook,1,96.00,0.2,14.48
+ORD-00433,2025-01-21,CUST-0004,Consumer,East,Office Supplies,Pen Set,5,1125.00,0.1,289.12
+ORD-00434,2025-08-08,CUST-0035,Corporate,East,Technology,Monitor,2,27000.00,0.1,4159.94
+ORD-00435,2025-03-08,CUST-0113,Small Business,Central,Technology,Keyboard,4,7200.00,0,1831.89
+ORD-00436,2024-02-08,CUST-0091,Consumer,West,Technology,Monitor,3,45000.00,0,13897.17
+ORD-00437,2025-03-07,CUST-0232,Consumer,North,Technology,Headphones,3,9600.00,0,1392.94
+ORD-00438,2024-02-14,CUST-0178,Consumer,South,Office Supplies,Paper,1,315.00,0.1,125.70
+ORD-00439,2024-11-08,CUST-0381,Corporate,North,Office Supplies,Paper,3,840.00,0.2,184.22
+ORD-00440,2024-09-04,CUST-0304,Consumer,West,Furniture,Sofa,5,136000.00,0.15,26576.48
+ORD-00441,2025-12-02,CUST-0339,Consumer,South,Office Supplies,Stapler,2,760.00,0.05,229.25
+ORD-00442,2025-01-17,CUST-0212,Corporate,East,Technology,Phone,5,112000.00,0.2,43115.46
+ORD-00443,2024-06-27,CUST-0187,Consumer,East,Furniture,Sofa,1,25600.00,0.2,7550.36
+ORD-00444,2024-01-16,CUST-0159,Small Business,North,Technology,Monitor,1,15000.00,0,3409.63
+ORD-00445,2024-11-26,CUST-0363,Corporate,South,Technology,Laptop,4,247000.00,0.05,56427.90
+ORD-00446,2024-05-31,CUST-0155,Small Business,Central,Technology,Headphones,1,2560.00,0.2,874.83
+ORD-00447,2025-06-03,CUST-0302,Corporate,North,Technology,Phone,2,53200.00,0.05,7739.98
+ORD-00448,2024-10-11,CUST-0213,Consumer,East,Furniture,Bookcase,1,8075.00,0.15,1650.31
+ORD-00449,2024-04-18,CUST-0142,Corporate,Central,Technology,Headphones,4,12800.00,0,4856.51
+ORD-00450,2025-08-13,CUST-0169,Consumer,Central,Office Supplies,Stapler,2,640.00,0.2,96.82
+ORD-00451,2024-08-31,CUST-0194,Consumer,North,Furniture,Sofa,2,60800.00,0.05,14915.96
+ORD-00452,2024-06-13,CUST-0127,Corporate,West,Office Supplies,Folder,1,90.00,0,24.86
+ORD-00453,2025-04-11,CUST-0374,Corporate,West,Office Supplies,Notebook,1,114.00,0.05,49.79
+ORD-00454,2024-11-26,CUST-0115,Consumer,North,Furniture,Lamp,3,5280.00,0.2,1609.68
+ORD-00455,2024-11-03,CUST-0327,Corporate,East,Office Supplies,Paper,1,297.50,0.15,76.66
+ORD-00456,2025-09-12,CUST-0110,Small Business,South,Furniture,Sofa,4,115200.00,0.1,38802.67
+ORD-00457,2025-08-27,CUST-0355,Consumer,East,Technology,Monitor,1,12750.00,0.15,4178.96
+ORD-00458,2025-04-20,CUST-0386,Consumer,West,Furniture,Bookcase,4,32300.00,0.15,4904.45
+ORD-00459,2024-03-24,CUST-0177,Consumer,South,Technology,Laptop,5,276250.00,0.15,38842.52
+ORD-00460,2024-07-01,CUST-0046,Corporate,Central,Furniture,Sofa,4,115200.00,0.1,48513.74
+ORD-00461,2024-03-16,CUST-0284,Corporate,East,Technology,Headphones,3,9600.00,0,2927.05
+ORD-00462,2025-06-24,CUST-0169,Consumer,Central,Furniture,Chair,2,13600.00,0.2,3554.96
+ORD-00463,2024-10-30,CUST-0110,Consumer,South,Office Supplies,Pen Set,4,950.00,0.05,406.33
+ORD-00464,2024-04-03,CUST-0145,Corporate,North,Furniture,Chair,3,20400.00,0.2,6168.96
+ORD-00465,2025-12-12,CUST-0156,Corporate,Central,Office Supplies,Folder,5,360.00,0.2,104.90
+ORD-00466,2024-07-27,CUST-0236,Small Business,West,Technology,Phone,3,84000.00,0,10637.99
+ORD-00467,2024-11-21,CUST-0183,Consumer,East,Office Supplies,Pen Set,3,750.00,0,268.74
+ORD-00468,2024-02-08,CUST-0245,Consumer,South,Furniture,Sofa,1,27200.00,0.15,10067.27
+ORD-00469,2024-12-27,CUST-0133,Consumer,North,Office Supplies,Notebook,1,108.00,0.1,28.06
+ORD-00470,2024-06-30,CUST-0245,Consumer,South,Furniture,Chair,5,38250.00,0.1,6798.04
+ORD-00471,2024-09-23,CUST-0227,Consumer,Central,Furniture,Lamp,4,7040.00,0.2,2601.39
+ORD-00472,2024-03-05,CUST-0196,Consumer,Central,Technology,Headphones,2,5440.00,0.15,939.31
+ORD-00473,2024-02-04,CUST-0225,Corporate,East,Office Supplies,Stapler,2,640.00,0.2,230.81
+ORD-00474,2025-11-04,CUST-0213,Corporate,North,Technology,Keyboard,5,8550.00,0.05,1352.03
+ORD-00475,2025-05-02,CUST-0062,Consumer,North,Office Supplies,Stapler,2,680.00,0.15,135.97
+ORD-00476,2025-01-20,CUST-0261,Corporate,Central,Office Supplies,Paper,4,1260.00,0.1,212.01
+ORD-00477,2024-08-17,CUST-0354,Consumer,East,Technology,Monitor,2,24000.00,0.2,10170.23
+ORD-00478,2025-10-14,CUST-0377,Consumer,North,Office Supplies,Paper,1,315.00,0.1,112.13
+ORD-00479,2025-08-05,CUST-0399,Corporate,West,Office Supplies,Notebook,4,480.00,0,130.87
+ORD-00480,2025-04-22,CUST-0163,Consumer,West,Technology,Monitor,3,45000.00,0,11903.07
+ORD-00481,2025-01-30,CUST-0039,Corporate,East,Technology,Keyboard,1,1530.00,0.15,542.21
+ORD-00482,2025-02-06,CUST-0085,Consumer,South,Furniture,Desk,3,34200.00,0.05,7503.86
+ORD-00483,2024-08-07,CUST-0299,Consumer,West,Technology,Phone,2,56000.00,0,23053.94
+ORD-00484,2025-04-07,CUST-0303,Consumer,West,Technology,Keyboard,1,1530.00,0.15,297.70
+ORD-00485,2024-09-27,CUST-0184,Corporate,West,Furniture,Desk,1,10200.00,0.15,2262.30
+ORD-00486,2025-10-31,CUST-0126,Small Business,South,Office Supplies,Pen Set,2,450.00,0.1,158.87
+ORD-00487,2025-11-24,CUST-0323,Corporate,West,Office Supplies,Paper,3,892.50,0.15,379.51
+ORD-00488,2025-12-02,CUST-0396,Corporate,Central,Furniture,Chair,3,24225.00,0.05,10303.93
+ORD-00489,2025-09-26,CUST-0391,Small Business,West,Technology,Laptop,3,175500.00,0.1,71446.59
+ORD-00490,2025-08-04,CUST-0174,Consumer,East,Furniture,Sofa,5,128000.00,0.2,35749.51
+ORD-00491,2025-02-12,CUST-0256,Consumer,East,Office Supplies,Pen Set,5,1125.00,0.1,455.08
+ORD-00492,2024-02-28,CUST-0035,Small Business,Central,Technology,Headphones,5,15200.00,0.05,3506.36
+ORD-00493,2025-02-12,CUST-0097,Consumer,North,Furniture,Bookcase,2,17100.00,0.1,7584.67
+ORD-00494,2025-01-21,CUST-0316,Corporate,North,Technology,Keyboard,2,3060.00,0.15,1336.30
+ORD-00495,2024-11-14,CUST-0336,Consumer,North,Office Supplies,Stapler,2,680.00,0.15,106.32
+ORD-00496,2024-02-26,CUST-0238,Consumer,South,Office Supplies,Notebook,1,102.00,0.15,37.76
+ORD-00497,2025-01-20,CUST-0338,Consumer,Central,Office Supplies,Paper,1,280.00,0.2,106.53
+ORD-00498,2025-09-11,CUST-0160,Corporate,Central,Office Supplies,Paper,5,1662.50,0.05,505.79
+ORD-00499,2025-05-04,CUST-0258,Corporate,East,Furniture,Desk,5,54000.00,0.1,21806.73
+ORD-00500,2025-03-03,CUST-0286,Consumer,East,Furniture,Lamp,5,9350.00,0.15,2256.10
+ORD-00501,2025-11-24,CUST-0260,Consumer,Central,Furniture,Chair,3,24225.00,0.05,4106.31
+ORD-00502,2025-03-23,CUST-0301,Corporate,North,Office Supplies,Stapler,5,2000.00,0,596.74
+ORD-00503,2025-06-12,CUST-0308,Consumer,Central,Furniture,Sofa,4,115200.00,0.1,44663.17
+ORD-00504,2024-07-31,CUST-0301,Corporate,North,Office Supplies,Stapler,4,1520.00,0.05,624.08
+ORD-00505,2025-03-15,CUST-0165,Corporate,North,Office Supplies,Pen Set,2,425.00,0.15,173.92
+ORD-00506,2024-11-17,CUST-0210,Corporate,East,Technology,Laptop,3,165750.00,0.15,26046.06
+ORD-00507,2024-01-07,CUST-0284,Small Business,Central,Furniture,Lamp,4,7040.00,0.2,1958.53
+ORD-00508,2025-05-15,CUST-0087,Small Business,Central,Furniture,Sofa,3,96000.00,0,21757.65
+ORD-00509,2024-05-17,CUST-0215,Consumer,Central,Technology,Headphones,3,9600.00,0,4239.41
+ORD-00510,2024-12-21,CUST-0360,Consumer,North,Furniture,Bookcase,2,15200.00,0.2,4604.30
+ORD-00511,2024-11-06,CUST-0351,Consumer,South,Furniture,Bookcase,5,45125.00,0.05,10137.15
+ORD-00512,2025-11-25,CUST-0063,Corporate,North,Office Supplies,Pen Set,3,712.50,0.05,189.22
+ORD-00513,2025-02-19,CUST-0385,Consumer,East,Furniture,Sofa,4,108800.00,0.15,29546.46
+ORD-00514,2025-10-22,CUST-0031,Consumer,South,Furniture,Lamp,2,3740.00,0.15,1432.64
+ORD-00515,2024-02-02,CUST-0100,Small Business,North,Furniture,Sofa,5,160000.00,0,52434.67
+ORD-00516,2024-03-25,CUST-0229,Small Business,Central,Office Supplies,Stapler,4,1280.00,0.2,175.03
+ORD-00517,2024-05-30,CUST-0185,Consumer,North,Furniture,Chair,3,25500.00,0,4034.31
+ORD-00518,2025-06-25,CUST-0012,Small Business,Central,Office Supplies,Notebook,1,96.00,0.2,31.23
+ORD-00519,2024-10-21,CUST-0158,Consumer,East,Furniture,Sofa,2,64000.00,0,8108.93
+ORD-00520,2025-10-04,CUST-0387,Corporate,South,Office Supplies,Stapler,3,1140.00,0.05,278.49
+ORD-00521,2024-10-30,CUST-0352,Corporate,Central,Office Supplies,Notebook,1,114.00,0.05,25.50
+ORD-00522,2024-07-25,CUST-0250,Corporate,North,Office Supplies,Folder,2,153.00,0.15,38.51
+ORD-00523,2024-03-16,CUST-0005,Corporate,East,Furniture,Lamp,1,1870.00,0.15,750.98
+ORD-00524,2025-06-28,CUST-0151,Consumer,West,Office Supplies,Stapler,2,760.00,0.05,134.94
+ORD-00525,2024-06-29,CUST-0009,Consumer,East,Technology,Monitor,1,13500.00,0.1,4906.77
+ORD-00526,2024-04-05,CUST-0255,Consumer,North,Furniture,Bookcase,5,45125.00,0.05,6041.69
+ORD-00527,2025-05-13,CUST-0166,Small Business,North,Technology,Monitor,3,36000.00,0.2,15744.54
+ORD-00528,2024-09-05,CUST-0176,Corporate,East,Technology,Headphones,1,2560.00,0.2,462.26
+ORD-00529,2024-02-22,CUST-0115,Corporate,Central,Technology,Phone,3,84000.00,0,27629.61
+ORD-00530,2024-12-29,CUST-0117,Corporate,South,Furniture,Sofa,2,57600.00,0.1,18259.43
+ORD-00531,2025-11-17,CUST-0211,Corporate,North,Office Supplies,Paper,3,840.00,0.2,264.75
+ORD-00532,2024-03-01,CUST-0145,Consumer,North,Furniture,Chair,1,7225.00,0.15,1365.39
+ORD-00533,2024-05-31,CUST-0096,Small Business,North,Office Supplies,Pen Set,5,1000.00,0.2,431.04
+ORD-00534,2025-01-16,CUST-0136,Consumer,North,Office Supplies,Folder,5,382.50,0.15,126.68
+ORD-00535,2024-05-15,CUST-0147,Consumer,South,Office Supplies,Paper,5,1487.50,0.15,332.05
+ORD-00536,2025-02-20,CUST-0337,Consumer,South,Office Supplies,Paper,3,892.50,0.15,365.43
+ORD-00537,2024-04-22,CUST-0277,Corporate,West,Furniture,Sofa,1,25600.00,0.2,6684.60
+ORD-00538,2025-03-04,CUST-0334,Corporate,East,Technology,Headphones,4,10240.00,0.2,2592.77
+ORD-00539,2024-03-27,CUST-0039,Consumer,Central,Furniture,Sofa,3,96000.00,0,23652.17
+ORD-00540,2024-09-04,CUST-0099,Small Business,Central,Technology,Laptop,5,308750.00,0.05,124992.12
+ORD-00541,2024-07-25,CUST-0007,Consumer,North,Office Supplies,Notebook,1,108.00,0.1,35.88
+ORD-00542,2025-11-04,CUST-0038,Corporate,Central,Technology,Phone,5,112000.00,0.2,24720.69
+ORD-00543,2024-07-12,CUST-0019,Consumer,South,Technology,Keyboard,1,1710.00,0.05,654.45
+ORD-00544,2025-10-03,CUST-0285,Corporate,North,Office Supplies,Pen Set,2,425.00,0.15,70.33
+ORD-00545,2024-01-19,CUST-0297,Consumer,East,Office Supplies,Stapler,2,640.00,0.2,155.16
+ORD-00546,2024-01-09,CUST-0209,Consumer,East,Office Supplies,Folder,4,306.00,0.15,66.78
+ORD-00547,2024-06-05,CUST-0149,Corporate,North,Technology,Headphones,4,10240.00,0.2,1242.57
+ORD-00548,2024-02-09,CUST-0350,Small Business,West,Office Supplies,Paper,4,1400.00,0,412.36
+ORD-00549,2025-11-13,CUST-0265,Consumer,West,Technology,Monitor,5,75000.00,0,30630.41
+ORD-00550,2025-02-06,CUST-0102,Corporate,West,Technology,Phone,1,28000.00,0,5357.80
+ORD-00551,2024-02-16,CUST-0083,Consumer,East,Furniture,Bookcase,5,38000.00,0.2,5087.92
+ORD-00552,2024-08-10,CUST-0165,Consumer,North,Office Supplies,Stapler,3,1080.00,0.1,359.59
+ORD-00553,2024-04-24,CUST-0006,Consumer,East,Technology,Monitor,1,13500.00,0.1,1964.35
+ORD-00554,2024-01-04,CUST-0337,Corporate,East,Office Supplies,Pen Set,3,600.00,0.2,80.22
+ORD-00555,2025-08-23,CUST-0188,Corporate,Central,Office Supplies,Notebook,1,102.00,0.15,30.57
+ORD-00556,2024-07-28,CUST-0271,Consumer,South,Furniture,Bookcase,5,40375.00,0.15,17637.27
+ORD-00557,2024-04-29,CUST-0185,Consumer,North,Office Supplies,Paper,3,945.00,0.1,281.54
+ORD-00558,2025-12-19,CUST-0164,Corporate,South,Office Supplies,Folder,1,76.50,0.15,28.17
+ORD-00559,2025-05-10,CUST-0289,Consumer,Central,Furniture,Sofa,1,25600.00,0.2,10542.69
+ORD-00560,2025-09-01,CUST-0397,Consumer,South,Furniture,Lamp,2,3960.00,0.1,1259.25
+ORD-00561,2025-08-18,CUST-0355,Consumer,East,Furniture,Sofa,4,108800.00,0.15,42433.95
+ORD-00562,2024-01-04,CUST-0400,Corporate,East,Office Supplies,Stapler,1,360.00,0.1,65.46
+ORD-00563,2024-10-03,CUST-0270,Consumer,West,Technology,Monitor,2,30000.00,0,7768.74
+ORD-00564,2024-09-27,CUST-0184,Small Business,South,Furniture,Lamp,1,1760.00,0.2,290.90
+ORD-00565,2024-03-10,CUST-0130,Consumer,South,Furniture,Sofa,2,54400.00,0.15,17262.93
+ORD-00566,2024-09-20,CUST-0022,Small Business,Central,Technology,Keyboard,1,1530.00,0.15,230.44
+ORD-00567,2024-04-09,CUST-0123,Small Business,Central,Technology,Headphones,2,6400.00,0,2017.93
+ORD-00568,2024-05-19,CUST-0148,Consumer,North,Technology,Monitor,2,30000.00,0,7875.53
+ORD-00569,2024-02-13,CUST-0180,Corporate,East,Furniture,Sofa,2,51200.00,0.2,17591.08
+ORD-00570,2024-04-12,CUST-0097,Corporate,West,Furniture,Desk,3,36000.00,0,7532.76
+ORD-00571,2025-08-04,CUST-0268,Consumer,North,Technology,Headphones,3,9600.00,0,2193.71
+ORD-00572,2024-06-09,CUST-0193,Corporate,West,Technology,Headphones,4,10880.00,0.15,2455.37
+ORD-00573,2025-10-07,CUST-0195,Small Business,South,Technology,Phone,4,112000.00,0,38857.63
+ORD-00574,2025-04-21,CUST-0029,Consumer,North,Furniture,Lamp,2,3740.00,0.15,1072.45
+ORD-00575,2024-05-19,CUST-0320,Corporate,East,Furniture,Lamp,4,8800.00,0,1169.53
+ORD-00576,2024-05-05,CUST-0335,Corporate,West,Furniture,Chair,4,30600.00,0.1,10712.24
+ORD-00577,2024-01-27,CUST-0198,Small Business,South,Office Supplies,Paper,1,350.00,0,58.46
+ORD-00578,2025-07-19,CUST-0002,Consumer,East,Office Supplies,Folder,1,81.00,0.1,28.16
+ORD-00579,2025-10-26,CUST-0151,Corporate,South,Furniture,Lamp,1,1760.00,0.2,286.54
+ORD-00580,2024-06-05,CUST-0343,Consumer,West,Office Supplies,Folder,3,216.00,0.2,46.51
+ORD-00581,2025-11-07,CUST-0115,Corporate,West,Furniture,Sofa,3,91200.00,0.05,16494.55
+ORD-00582,2025-12-21,CUST-0009,Consumer,East,Office Supplies,Pen Set,5,1250.00,0,281.69
+ORD-00583,2025-11-03,CUST-0005,Corporate,South,Furniture,Sofa,1,27200.00,0.15,10565.21
+ORD-00584,2025-02-16,CUST-0342,Small Business,North,Furniture,Chair,5,40375.00,0.05,7007.21
+ORD-00585,2025-03-23,CUST-0228,Consumer,West,Technology,Monitor,4,48000.00,0.2,7878.63
+ORD-00586,2024-03-27,CUST-0338,Consumer,South,Office Supplies,Notebook,4,432.00,0.1,91.38
+ORD-00587,2025-06-25,CUST-0126,Small Business,Central,Technology,Phone,5,112000.00,0.2,38530.05
+ORD-00588,2025-04-08,CUST-0107,Corporate,Central,Furniture,Desk,4,48000.00,0,17958.12
+ORD-00589,2024-10-07,CUST-0392,Corporate,West,Furniture,Bookcase,2,19000.00,0,6675.06
+ORD-00590,2024-02-05,CUST-0099,Consumer,West,Furniture,Sofa,3,96000.00,0,30159.27
+ORD-00591,2024-04-17,CUST-0050,Consumer,North,Office Supplies,Notebook,2,192.00,0.2,39.50
+ORD-00592,2025-03-25,CUST-0071,Corporate,East,Furniture,Lamp,4,7920.00,0.1,1146.74
+ORD-00593,2024-08-07,CUST-0036,Consumer,North,Technology,Headphones,4,10880.00,0.15,2998.53
+ORD-00594,2025-10-26,CUST-0081,Corporate,West,Office Supplies,Stapler,3,1200.00,0,362.78
+ORD-00595,2025-02-17,CUST-0218,Corporate,South,Office Supplies,Pen Set,4,850.00,0.15,266.95
+ORD-00596,2025-04-29,CUST-0396,Consumer,South,Furniture,Sofa,1,27200.00,0.15,3747.60
+ORD-00597,2024-01-16,CUST-0258,Consumer,West,Office Supplies,Notebook,3,342.00,0.05,43.57
+ORD-00598,2025-01-20,CUST-0311,Corporate,South,Furniture,Bookcase,3,25650.00,0.1,6805.33
+ORD-00599,2025-04-30,CUST-0270,Consumer,Central,Office Supplies,Notebook,3,288.00,0.2,78.62
+ORD-00600,2024-02-10,CUST-0114,Corporate,West,Furniture,Lamp,2,4180.00,0.05,1362.76
+ORD-00601,2024-12-29,CUST-0203,Consumer,West,Furniture,Bookcase,2,19000.00,0,7172.22
+ORD-00602,2024-04-13,CUST-0394,Consumer,South,Office Supplies,Folder,3,270.00,0,91.78
+ORD-00603,2025-08-05,CUST-0071,Consumer,East,Technology,Laptop,5,292500.00,0.1,124598.96
+ORD-00604,2025-11-29,CUST-0093,Small Business,West,Office Supplies,Stapler,1,400.00,0,153.00
+ORD-00605,2024-09-17,CUST-0053,Corporate,Central,Furniture,Sofa,5,152000.00,0.05,42283.65
+ORD-00606,2025-04-12,CUST-0030,Consumer,Central,Office Supplies,Stapler,3,960.00,0.2,151.29
+ORD-00607,2024-07-22,CUST-0030,Consumer,Central,Technology,Headphones,1,3040.00,0.05,535.27
+ORD-00608,2025-06-01,CUST-0047,Consumer,Central,Furniture,Sofa,4,121600.00,0.05,38087.00
+ORD-00609,2024-02-09,CUST-0217,Consumer,South,Office Supplies,Stapler,2,680.00,0.15,267.93
+ORD-00610,2025-09-23,CUST-0374,Small Business,North,Office Supplies,Notebook,5,480.00,0.2,62.81
+ORD-00611,2025-05-18,CUST-0169,Small Business,Central,Technology,Headphones,5,14400.00,0.1,5827.45
+ORD-00612,2025-07-08,CUST-0316,Consumer,South,Technology,Keyboard,2,3600.00,0,438.66
+ORD-00613,2024-04-04,CUST-0034,Consumer,Central,Technology,Laptop,5,325000.00,0,120297.06
+ORD-00614,2025-05-31,CUST-0226,Small Business,Central,Office Supplies,Pen Set,2,450.00,0.1,155.49
+ORD-00615,2025-04-28,CUST-0288,Corporate,East,Furniture,Chair,5,36125.00,0.15,11985.47
+ORD-00616,2025-04-11,CUST-0061,Consumer,North,Furniture,Sofa,3,76800.00,0.2,13156.84
+ORD-00617,2024-04-06,CUST-0198,Small Business,East,Technology,Laptop,3,156000.00,0.2,35062.01
+ORD-00618,2024-02-07,CUST-0337,Consumer,South,Furniture,Bookcase,1,7600.00,0.2,2532.49
+ORD-00619,2025-09-09,CUST-0095,Corporate,West,Office Supplies,Notebook,1,102.00,0.15,20.11
+ORD-00620,2025-03-19,CUST-0399,Consumer,West,Office Supplies,Stapler,3,1140.00,0.05,222.83
+ORD-00621,2024-02-17,CUST-0007,Corporate,Central,Furniture,Chair,3,22950.00,0.1,3880.82
+ORD-00622,2025-08-06,CUST-0398,Corporate,South,Technology,Monitor,1,15000.00,0,4131.21
+ORD-00623,2024-01-14,CUST-0253,Consumer,South,Technology,Headphones,1,2560.00,0.2,691.00
+ORD-00624,2025-10-04,CUST-0301,Corporate,West,Furniture,Sofa,2,64000.00,0,28242.68
+ORD-00625,2024-10-12,CUST-0240,Small Business,West,Technology,Headphones,1,3040.00,0.05,444.20
+ORD-00626,2025-01-11,CUST-0217,Consumer,North,Office Supplies,Stapler,4,1440.00,0.1,214.23
+ORD-00627,2025-01-24,CUST-0198,Consumer,North,Office Supplies,Notebook,5,570.00,0.05,80.80
+ORD-00628,2025-02-18,CUST-0004,Small Business,West,Technology,Keyboard,1,1530.00,0.15,641.84
+ORD-00629,2025-12-11,CUST-0182,Small Business,West,Technology,Phone,1,26600.00,0.05,5223.67
+ORD-00630,2024-11-16,CUST-0237,Consumer,South,Office Supplies,Stapler,5,1800.00,0.1,302.69
+ORD-00631,2025-02-14,CUST-0281,Small Business,South,Furniture,Desk,2,21600.00,0.1,4215.16
+ORD-00632,2025-06-02,CUST-0343,Corporate,East,Furniture,Chair,5,34000.00,0.2,7790.89
+ORD-00633,2024-12-19,CUST-0180,Consumer,Central,Furniture,Lamp,3,5610.00,0.15,2060.65
+ORD-00634,2025-10-17,CUST-0299,Corporate,West,Technology,Headphones,2,5440.00,0.15,1042.36
+ORD-00635,2025-08-28,CUST-0301,Corporate,North,Technology,Phone,5,126000.00,0.1,16065.06
+ORD-00636,2024-02-15,CUST-0157,Consumer,North,Technology,Phone,4,95200.00,0.15,40845.79
+ORD-00637,2024-04-16,CUST-0058,Consumer,West,Technology,Monitor,5,60000.00,0.2,26967.32
+ORD-00638,2024-09-26,CUST-0020,Corporate,West,Technology,Phone,2,56000.00,0,16186.91
+ORD-00639,2025-08-13,CUST-0179,Consumer,Central,Office Supplies,Pen Set,2,450.00,0.1,98.09
+ORD-00640,2025-01-04,CUST-0390,Small Business,South,Technology,Laptop,2,130000.00,0,39872.57
+ORD-00641,2025-09-20,CUST-0190,Small Business,Central,Technology,Keyboard,4,6480.00,0.1,2596.15
+ORD-00642,2025-06-10,CUST-0270,Corporate,North,Office Supplies,Notebook,2,204.00,0.15,62.00
+ORD-00643,2025-02-13,CUST-0222,Consumer,West,Technology,Monitor,5,60000.00,0.2,22914.74
+ORD-00644,2024-06-24,CUST-0010,Consumer,West,Furniture,Sofa,2,57600.00,0.1,14540.75
+ORD-00645,2024-02-18,CUST-0128,Consumer,Central,Furniture,Lamp,4,7040.00,0.2,1808.71
+ORD-00646,2024-10-08,CUST-0128,Corporate,North,Office Supplies,Folder,5,427.50,0.05,189.97
+ORD-00647,2025-05-12,CUST-0151,Consumer,South,Technology,Laptop,1,55250.00,0.15,12445.78
+ORD-00648,2024-04-13,CUST-0198,Consumer,North,Technology,Laptop,2,130000.00,0,43472.78
+ORD-00649,2025-10-10,CUST-0204,Small Business,Central,Office Supplies,Paper,1,297.50,0.15,67.27
+ORD-00650,2024-12-26,CUST-0200,Consumer,East,Furniture,Chair,2,16150.00,0.05,3851.69
+ORD-00651,2024-02-17,CUST-0127,Small Business,East,Technology,Phone,1,23800.00,0.15,6161.55
+ORD-00652,2025-10-31,CUST-0119,Consumer,South,Technology,Phone,1,28000.00,0,8046.61
+ORD-00653,2024-11-13,CUST-0011,Consumer,East,Office Supplies,Pen Set,1,250.00,0,64.46
+ORD-00654,2024-06-13,CUST-0082,Consumer,South,Furniture,Sofa,3,96000.00,0,35029.77
+ORD-00655,2024-11-04,CUST-0357,Small Business,Central,Furniture,Sofa,4,128000.00,0,49920.42
+ORD-00656,2025-12-07,CUST-0119,Consumer,Central,Technology,Monitor,2,25500.00,0.15,11112.67
+ORD-00657,2024-07-26,CUST-0156,Corporate,East,Office Supplies,Paper,5,1750.00,0,491.08
+ORD-00658,2025-10-12,CUST-0243,Corporate,East,Office Supplies,Pen Set,5,1187.50,0.05,282.91
+ORD-00659,2025-07-13,CUST-0306,Corporate,Central,Furniture,Chair,5,38250.00,0.1,11691.17
+ORD-00660,2024-02-27,CUST-0263,Small Business,East,Technology,Phone,4,95200.00,0.15,33221.57
+ORD-00661,2025-01-10,CUST-0211,Consumer,Central,Furniture,Bookcase,4,30400.00,0.2,7157.89
+ORD-00662,2025-01-18,CUST-0315,Small Business,West,Office Supplies,Folder,4,324.00,0.1,102.46
+ORD-00663,2024-08-23,CUST-0303,Consumer,Central,Office Supplies,Pen Set,5,1125.00,0.1,383.12
+ORD-00664,2024-09-06,CUST-0276,Consumer,East,Furniture,Chair,5,38250.00,0.1,7422.57
+ORD-00665,2025-09-16,CUST-0251,Corporate,East,Furniture,Sofa,2,60800.00,0.05,16485.07
+ORD-00666,2025-12-19,CUST-0270,Small Business,South,Office Supplies,Paper,5,1400.00,0.2,269.35
+ORD-00667,2025-02-08,CUST-0371,Small Business,Central,Technology,Headphones,4,11520.00,0.1,4022.07
+ORD-00668,2025-11-20,CUST-0173,Corporate,West,Furniture,Bookcase,5,40375.00,0.15,17345.83
+ORD-00669,2025-07-16,CUST-0296,Corporate,West,Technology,Headphones,3,8640.00,0.1,3416.01
+ORD-00670,2025-09-02,CUST-0261,Corporate,Central,Furniture,Sofa,3,96000.00,0,27470.29
+ORD-00671,2024-07-12,CUST-0053,Small Business,West,Office Supplies,Folder,3,229.50,0.15,66.37
+ORD-00672,2025-06-10,CUST-0261,Consumer,South,Technology,Laptop,1,61750.00,0.05,21633.63
+ORD-00673,2025-02-15,CUST-0059,Consumer,West,Technology,Keyboard,3,4590.00,0.15,2032.15
+ORD-00674,2025-02-01,CUST-0218,Corporate,West,Furniture,Sofa,4,102400.00,0.2,34792.72
+ORD-00675,2025-12-19,CUST-0285,Consumer,South,Furniture,Bookcase,1,7600.00,0.2,1533.40
+ORD-00676,2025-03-11,CUST-0395,Corporate,West,Furniture,Desk,4,48000.00,0,9639.96
+ORD-00677,2025-09-05,CUST-0308,Consumer,North,Furniture,Bookcase,1,9025.00,0.05,1335.16
+ORD-00678,2025-06-01,CUST-0370,Consumer,South,Technology,Keyboard,2,3060.00,0.15,1189.07
+ORD-00679,2024-02-25,CUST-0070,Corporate,South,Technology,Laptop,2,130000.00,0,20805.63
+ORD-00680,2024-08-26,CUST-0158,Corporate,East,Furniture,Chair,5,38250.00,0.1,10479.68
+ORD-00681,2025-10-09,CUST-0040,Consumer,East,Technology,Laptop,2,130000.00,0,45580.87
+ORD-00682,2024-10-20,CUST-0375,Small Business,North,Office Supplies,Notebook,5,540.00,0.1,118.15
+ORD-00683,2024-07-31,CUST-0013,Consumer,West,Furniture,Bookcase,4,36100.00,0.05,12510.79
+ORD-00684,2024-04-30,CUST-0073,Corporate,South,Furniture,Bookcase,4,30400.00,0.2,6896.03
+ORD-00685,2025-08-12,CUST-0193,Consumer,Central,Technology,Monitor,3,40500.00,0.1,13574.37
+ORD-00686,2025-08-29,CUST-0052,Consumer,North,Furniture,Desk,4,45600.00,0.05,7967.71
+ORD-00687,2025-05-22,CUST-0075,Consumer,South,Office Supplies,Notebook,2,192.00,0.2,66.53
+ORD-00688,2024-09-16,CUST-0088,Small Business,East,Furniture,Chair,4,32300.00,0.05,14359.01
+ORD-00689,2024-12-31,CUST-0278,Consumer,East,Furniture,Chair,5,34000.00,0.2,14168.67
+ORD-00690,2025-09-28,CUST-0377,Small Business,East,Office Supplies,Stapler,5,2000.00,0,308.92
+ORD-00691,2024-05-27,CUST-0194,Consumer,Central,Technology,Headphones,5,13600.00,0.15,3966.86
+ORD-00692,2025-03-01,CUST-0062,Consumer,South,Technology,Monitor,4,48000.00,0.2,12967.05
+ORD-00693,2025-07-28,CUST-0058,Consumer,South,Office Supplies,Notebook,1,108.00,0.1,34.77
+ORD-00694,2024-06-17,CUST-0342,Consumer,Central,Furniture,Lamp,2,3520.00,0.2,531.07
+ORD-00695,2024-04-15,CUST-0139,Corporate,South,Furniture,Desk,2,21600.00,0.1,2975.84
+ORD-00696,2025-07-19,CUST-0284,Small Business,South,Office Supplies,Pen Set,5,1062.50,0.15,399.37
+ORD-00697,2024-07-24,CUST-0062,Small Business,Central,Technology,Phone,1,23800.00,0.15,7868.32
+ORD-00698,2024-06-22,CUST-0143,Small Business,Central,Furniture,Bookcase,2,16150.00,0.15,5363.11
+ORD-00699,2025-03-01,CUST-0246,Consumer,Central,Furniture,Desk,1,10800.00,0.1,2206.42
+ORD-00700,2025-10-19,CUST-0160,Consumer,North,Office Supplies,Notebook,2,240.00,0,71.74
+ORD-00701,2025-08-29,CUST-0057,Small Business,North,Office Supplies,Stapler,4,1520.00,0.05,276.08
+ORD-00702,2025-02-08,CUST-0093,Small Business,West,Technology,Monitor,3,36000.00,0.2,8032.55
+ORD-00703,2024-08-30,CUST-0396,Consumer,East,Furniture,Sofa,3,81600.00,0.15,33872.23
+ORD-00704,2025-04-23,CUST-0090,Corporate,East,Furniture,Bookcase,4,32300.00,0.15,7488.87
+ORD-00705,2025-03-15,CUST-0272,Small Business,East,Technology,Laptop,5,292500.00,0.1,68658.86
+ORD-00706,2024-08-08,CUST-0325,Small Business,West,Technology,Monitor,5,75000.00,0,32103.02
+ORD-00707,2025-09-30,CUST-0289,Consumer,North,Technology,Laptop,3,185250.00,0.05,39616.87
+ORD-00708,2024-04-28,CUST-0073,Consumer,Central,Furniture,Bookcase,4,38000.00,0,8976.71
+ORD-00709,2024-04-08,CUST-0291,Consumer,Central,Technology,Monitor,1,15000.00,0,5790.87
+ORD-00710,2024-10-06,CUST-0088,Consumer,South,Office Supplies,Paper,2,665.00,0.05,232.14
+ORD-00711,2025-04-16,CUST-0177,Corporate,South,Technology,Laptop,2,117000.00,0.1,45293.42
+ORD-00712,2024-03-08,CUST-0278,Corporate,North,Furniture,Bookcase,2,17100.00,0.1,3319.89
+ORD-00713,2025-11-29,CUST-0204,Corporate,South,Office Supplies,Folder,2,153.00,0.15,61.84
+ORD-00714,2025-12-29,CUST-0289,Small Business,Central,Furniture,Bookcase,1,7600.00,0.2,967.60
+ORD-00715,2024-09-20,CUST-0097,Corporate,South,Technology,Laptop,4,221000.00,0.15,78390.96
+ORD-00716,2025-09-08,CUST-0094,Consumer,West,Technology,Keyboard,4,7200.00,0,3105.48
+ORD-00717,2025-02-19,CUST-0345,Consumer,Central,Furniture,Sofa,2,57600.00,0.1,18424.18
+ORD-00718,2025-04-09,CUST-0289,Consumer,East,Office Supplies,Notebook,5,480.00,0.2,204.61
+ORD-00719,2024-09-28,CUST-0179,Consumer,North,Office Supplies,Stapler,4,1440.00,0.1,352.40
+ORD-00720,2025-04-30,CUST-0304,Consumer,North,Technology,Keyboard,1,1710.00,0.05,379.29
+ORD-00721,2025-10-14,CUST-0008,Consumer,West,Office Supplies,Stapler,2,760.00,0.05,312.12
+ORD-00722,2024-02-13,CUST-0017,Corporate,North,Technology,Laptop,2,123500.00,0.05,24442.86
+ORD-00723,2024-06-19,CUST-0273,Corporate,South,Furniture,Lamp,1,2200.00,0,347.91
+ORD-00724,2025-09-18,CUST-0316,Consumer,South,Office Supplies,Paper,2,560.00,0.2,119.00
+ORD-00725,2025-01-08,CUST-0046,Consumer,East,Furniture,Desk,2,21600.00,0.1,5167.63
+ORD-00726,2024-01-16,CUST-0195,Consumer,West,Furniture,Sofa,3,96000.00,0,39127.93
+ORD-00727,2025-11-09,CUST-0051,Consumer,East,Furniture,Bookcase,1,9025.00,0.05,1491.24
+ORD-00728,2024-12-13,CUST-0071,Consumer,East,Office Supplies,Paper,4,1330.00,0.05,269.62
+ORD-00729,2024-07-05,CUST-0367,Consumer,North,Office Supplies,Paper,2,560.00,0.2,230.14
+ORD-00730,2025-07-12,CUST-0339,Corporate,Central,Office Supplies,Folder,5,427.50,0.05,69.34
+ORD-00731,2024-12-20,CUST-0052,Consumer,North,Technology,Monitor,4,60000.00,0,12223.98
+ORD-00732,2024-03-26,CUST-0369,Consumer,West,Furniture,Sofa,5,144000.00,0.1,19023.50
+ORD-00733,2024-01-03,CUST-0239,Corporate,Central,Office Supplies,Pen Set,4,950.00,0.05,384.78
+ORD-00734,2025-02-06,CUST-0339,Consumer,Central,Furniture,Desk,1,12000.00,0,3761.35
+ORD-00735,2025-10-18,CUST-0206,Consumer,North,Technology,Laptop,2,123500.00,0.05,35321.49
+ORD-00736,2025-06-29,CUST-0237,Corporate,West,Furniture,Lamp,1,2200.00,0,367.32
+ORD-00737,2025-06-23,CUST-0184,Consumer,East,Office Supplies,Notebook,5,600.00,0,161.79
+ORD-00738,2025-06-16,CUST-0281,Small Business,South,Furniture,Desk,4,48000.00,0,7442.24
+ORD-00739,2025-03-14,CUST-0122,Corporate,Central,Office Supplies,Notebook,4,408.00,0.15,142.86
+ORD-00740,2025-04-26,CUST-0078,Corporate,East,Technology,Headphones,3,9120.00,0.05,2857.43
+ORD-00741,2024-05-31,CUST-0001,Consumer,North,Furniture,Desk,2,24000.00,0,8645.23
+ORD-00742,2024-04-02,CUST-0102,Consumer,South,Office Supplies,Folder,3,243.00,0.1,34.26
+ORD-00743,2025-10-12,CUST-0260,Consumer,West,Furniture,Sofa,3,86400.00,0.1,28283.14
+ORD-00744,2025-12-13,CUST-0228,Small Business,East,Technology,Laptop,4,221000.00,0.15,51269.97
+ORD-00745,2025-07-08,CUST-0302,Consumer,Central,Furniture,Bookcase,5,38000.00,0.2,5562.28
+ORD-00746,2025-07-14,CUST-0353,Consumer,East,Technology,Keyboard,3,4860.00,0.1,1792.94
+ORD-00747,2024-02-20,CUST-0081,Consumer,South,Office Supplies,Folder,2,162.00,0.1,41.35
+ORD-00748,2024-09-03,CUST-0249,Consumer,East,Technology,Laptop,2,110500.00,0.15,19748.76
+ORD-00749,2024-05-15,CUST-0270,Corporate,Central,Office Supplies,Notebook,2,204.00,0.15,67.68
+ORD-00750,2024-05-10,CUST-0258,Corporate,Central,Furniture,Lamp,5,8800.00,0.2,2904.89
+ORD-00751,2024-05-23,CUST-0097,Consumer,South,Office Supplies,Notebook,2,204.00,0.15,37.72
+ORD-00752,2025-04-22,CUST-0393,Consumer,North,Technology,Keyboard,4,6480.00,0.1,1812.80
+ORD-00753,2025-04-13,CUST-0054,Corporate,West,Furniture,Lamp,2,3740.00,0.15,887.49
+ORD-00754,2025-08-20,CUST-0144,Consumer,Central,Technology,Headphones,1,3200.00,0,1266.56
+ORD-00755,2025-05-28,CUST-0108,Small Business,South,Furniture,Lamp,4,7040.00,0.2,1447.85
+ORD-00756,2024-02-23,CUST-0376,Small Business,North,Furniture,Sofa,1,32000.00,0,7069.38
+ORD-00757,2025-12-21,CUST-0299,Consumer,West,Office Supplies,Notebook,1,120.00,0,16.42
+ORD-00758,2024-09-28,CUST-0232,Consumer,Central,Technology,Laptop,3,175500.00,0.1,25644.94
+ORD-00759,2024-07-23,CUST-0355,Consumer,North,Technology,Phone,1,23800.00,0.15,4074.84
+ORD-00760,2025-02-08,CUST-0272,Small Business,West,Furniture,Lamp,1,1870.00,0.15,665.06
+ORD-00761,2024-03-16,CUST-0225,Corporate,South,Technology,Headphones,3,8160.00,0.15,2701.59
+ORD-00762,2025-11-13,CUST-0256,Consumer,South,Office Supplies,Stapler,5,2000.00,0,892.00
+ORD-00763,2025-07-23,CUST-0066,Consumer,West,Office Supplies,Notebook,2,228.00,0.05,62.82
+ORD-00764,2025-05-06,CUST-0082,Corporate,East,Office Supplies,Paper,5,1662.50,0.05,340.61
+ORD-00765,2024-02-02,CUST-0145,Small Business,Central,Technology,Monitor,2,27000.00,0.1,5763.58
+ORD-00766,2024-09-27,CUST-0103,Consumer,Central,Furniture,Sofa,5,128000.00,0.2,31972.57
+ORD-00767,2024-02-14,CUST-0340,Consumer,Central,Furniture,Sofa,3,96000.00,0,23711.53
+ORD-00768,2025-02-25,CUST-0195,Corporate,West,Furniture,Chair,1,8500.00,0,1184.51
+ORD-00769,2024-02-20,CUST-0054,Corporate,Central,Technology,Headphones,5,15200.00,0.05,2570.86
+ORD-00770,2024-08-24,CUST-0157,Consumer,West,Office Supplies,Pen Set,2,425.00,0.15,65.38
+ORD-00771,2025-12-18,CUST-0027,Consumer,East,Furniture,Lamp,4,7040.00,0.2,879.69
+ORD-00772,2024-05-26,CUST-0275,Consumer,West,Technology,Headphones,5,16000.00,0,6435.84
+ORD-00773,2025-10-17,CUST-0369,Corporate,East,Office Supplies,Stapler,4,1520.00,0.05,236.29
+ORD-00774,2025-05-08,CUST-0111,Consumer,West,Furniture,Bookcase,1,8075.00,0.15,1725.79
+ORD-00775,2024-01-14,CUST-0165,Corporate,Central,Office Supplies,Folder,2,162.00,0.1,35.87
+ORD-00776,2024-04-22,CUST-0207,Consumer,South,Furniture,Desk,1,9600.00,0.2,1224.64
+ORD-00777,2025-07-26,CUST-0248,Consumer,West,Office Supplies,Pen Set,5,1062.50,0.15,297.85
+ORD-00778,2024-12-05,CUST-0357,Consumer,West,Furniture,Bookcase,1,7600.00,0.2,1901.64
+ORD-00779,2024-04-28,CUST-0223,Corporate,North,Furniture,Sofa,2,60800.00,0.05,25991.29
+ORD-00780,2025-10-31,CUST-0035,Corporate,South,Technology,Laptop,3,165750.00,0.15,41015.25
+ORD-00781,2024-05-28,CUST-0173,Consumer,East,Furniture,Sofa,5,128000.00,0.2,46308.53
+ORD-00782,2025-01-07,CUST-0102,Corporate,South,Technology,Phone,2,56000.00,0,12655.63
+ORD-00783,2024-03-22,CUST-0313,Consumer,North,Office Supplies,Notebook,2,228.00,0.05,59.74
+ORD-00784,2024-06-11,CUST-0313,Corporate,South,Office Supplies,Stapler,5,1700.00,0.15,405.56
+ORD-00785,2024-07-03,CUST-0028,Small Business,South,Furniture,Chair,4,30600.00,0.1,9791.96
+ORD-00786,2024-07-25,CUST-0118,Corporate,East,Office Supplies,Paper,4,1260.00,0.1,216.74
+ORD-00787,2025-10-26,CUST-0021,Consumer,West,Technology,Keyboard,1,1620.00,0.1,513.90
+ORD-00788,2025-07-28,CUST-0021,Corporate,North,Furniture,Sofa,5,136000.00,0.15,48390.06
+ORD-00789,2024-03-05,CUST-0353,Consumer,Central,Technology,Headphones,4,12160.00,0.05,2435.84
+ORD-00790,2025-07-20,CUST-0095,Corporate,Central,Technology,Laptop,4,247000.00,0.05,93975.20
+ORD-00791,2025-01-04,CUST-0223,Consumer,South,Furniture,Chair,4,32300.00,0.05,12720.29
+ORD-00792,2025-07-06,CUST-0050,Consumer,East,Office Supplies,Pen Set,5,1000.00,0.2,128.69
+ORD-00793,2025-12-13,CUST-0200,Corporate,East,Furniture,Chair,5,34000.00,0.2,6574.67
+ORD-00794,2024-10-06,CUST-0277,Corporate,West,Technology,Phone,2,47600.00,0.15,8969.78
+ORD-00795,2025-11-18,CUST-0326,Small Business,West,Office Supplies,Paper,4,1330.00,0.05,565.44
+ORD-00796,2025-01-27,CUST-0011,Consumer,Central,Technology,Keyboard,1,1440.00,0.2,451.22
+ORD-00797,2025-07-29,CUST-0286,Consumer,North,Technology,Laptop,1,58500.00,0.1,16140.75
+ORD-00798,2024-02-23,CUST-0372,Corporate,North,Technology,Headphones,3,9120.00,0.05,1769.69
+ORD-00799,2024-03-21,CUST-0309,Corporate,East,Technology,Monitor,3,36000.00,0.2,11088.87
+ORD-00800,2025-09-23,CUST-0187,Corporate,South,Office Supplies,Stapler,4,1440.00,0.1,332.18
+ORD-00801,2024-01-10,CUST-0250,Corporate,South,Technology,Keyboard,5,7200.00,0.2,2400.31
+ORD-00802,2024-09-12,CUST-0003,Consumer,North,Furniture,Lamp,5,8800.00,0.2,1092.93
+ORD-00803,2024-08-03,CUST-0205,Consumer,North,Office Supplies,Stapler,2,720.00,0.1,205.14
+ORD-00804,2024-07-31,CUST-0159,Corporate,West,Technology,Phone,1,28000.00,0,4441.44
+ORD-00805,2025-03-27,CUST-0131,Corporate,South,Furniture,Chair,1,8500.00,0,1894.71
+ORD-00806,2025-07-24,CUST-0296,Consumer,North,Technology,Monitor,4,54000.00,0.1,17863.16
+ORD-00807,2025-11-15,CUST-0191,Consumer,Central,Technology,Keyboard,5,7650.00,0.15,1069.96
+ORD-00808,2024-11-22,CUST-0147,Consumer,West,Technology,Headphones,5,15200.00,0.05,3251.20
+ORD-00809,2024-09-08,CUST-0258,Small Business,North,Office Supplies,Pen Set,3,637.50,0.15,91.03
+ORD-00810,2024-03-20,CUST-0274,Consumer,South,Furniture,Desk,5,54000.00,0.1,15634.77
+ORD-00811,2024-09-06,CUST-0137,Corporate,West,Office Supplies,Pen Set,1,250.00,0,84.50
+ORD-00812,2025-06-30,CUST-0381,Consumer,South,Technology,Monitor,5,67500.00,0.1,18654.92
+ORD-00813,2024-06-27,CUST-0267,Small Business,North,Furniture,Sofa,3,86400.00,0.1,23498.89
+ORD-00814,2024-05-23,CUST-0249,Corporate,West,Technology,Headphones,4,12800.00,0,3365.90
+ORD-00815,2024-07-12,CUST-0365,Consumer,Central,Furniture,Lamp,5,9350.00,0.15,2206.19
+ORD-00816,2024-10-29,CUST-0353,Consumer,North,Technology,Monitor,2,25500.00,0.15,3732.69
+ORD-00817,2025-02-13,CUST-0051,Corporate,Central,Technology,Monitor,3,38250.00,0.15,8062.83
+ORD-00818,2024-09-11,CUST-0083,Corporate,North,Office Supplies,Folder,2,144.00,0.2,47.12
+ORD-00819,2025-03-16,CUST-0290,Consumer,Central,Furniture,Desk,1,11400.00,0.05,3284.84
+ORD-00820,2025-11-22,CUST-0264,Consumer,Central,Office Supplies,Paper,5,1487.50,0.15,539.99
+ORD-00821,2024-07-16,CUST-0346,Small Business,West,Technology,Headphones,4,10880.00,0.15,3496.36
+ORD-00822,2025-06-26,CUST-0304,Corporate,South,Technology,Phone,5,126000.00,0.1,56548.06
+ORD-00823,2025-03-25,CUST-0085,Consumer,East,Technology,Monitor,3,42750.00,0.05,10303.07
+ORD-00824,2024-12-11,CUST-0304,Consumer,South,Furniture,Bookcase,2,18050.00,0.05,7199.46
+ORD-00825,2025-09-15,CUST-0365,Consumer,South,Office Supplies,Paper,2,630.00,0.1,241.85
+ORD-00826,2024-01-09,CUST-0165,Consumer,North,Technology,Headphones,4,10880.00,0.15,2896.34
+ORD-00827,2024-10-15,CUST-0224,Small Business,South,Furniture,Chair,1,7225.00,0.15,2928.61
+ORD-00828,2025-02-19,CUST-0302,Corporate,South,Furniture,Bookcase,3,22800.00,0.2,9897.64
+ORD-00829,2024-04-16,CUST-0377,Corporate,East,Technology,Phone,1,25200.00,0.1,3589.60
+ORD-00830,2024-06-20,CUST-0011,Consumer,Central,Technology,Keyboard,1,1620.00,0.1,724.69
+ORD-00831,2025-02-03,CUST-0281,Consumer,West,Furniture,Desk,2,21600.00,0.1,3107.92
+ORD-00832,2024-12-12,CUST-0368,Consumer,North,Technology,Phone,1,28000.00,0,8136.04
+ORD-00833,2024-08-22,CUST-0045,Consumer,East,Office Supplies,Stapler,5,2000.00,0,582.37
+ORD-00834,2025-09-04,CUST-0254,Consumer,West,Office Supplies,Paper,4,1120.00,0.2,170.91
+ORD-00835,2024-07-12,CUST-0012,Consumer,West,Furniture,Chair,2,16150.00,0.05,2729.81
+ORD-00836,2025-08-25,CUST-0058,Corporate,South,Furniture,Chair,1,8500.00,0,2070.19
+ORD-00837,2024-09-23,CUST-0230,Corporate,East,Furniture,Bookcase,1,9025.00,0.05,3517.89
+ORD-00838,2024-06-02,CUST-0117,Corporate,East,Office Supplies,Notebook,4,408.00,0.15,93.86
+ORD-00839,2024-07-08,CUST-0297,Consumer,North,Furniture,Desk,3,32400.00,0.1,10143.25
+ORD-00840,2024-08-16,CUST-0109,Consumer,West,Technology,Laptop,5,260000.00,0.2,111010.84
+ORD-00841,2025-03-03,CUST-0059,Small Business,West,Technology,Laptop,4,247000.00,0.05,84988.09
+ORD-00842,2025-12-18,CUST-0256,Consumer,South,Office Supplies,Notebook,1,114.00,0.05,27.01
+ORD-00843,2024-07-07,CUST-0393,Consumer,North,Technology,Monitor,1,12000.00,0.2,2288.75
+ORD-00844,2025-10-09,CUST-0047,Small Business,South,Office Supplies,Stapler,1,360.00,0.1,149.33
+ORD-00845,2024-01-07,CUST-0373,Consumer,East,Office Supplies,Pen Set,4,900.00,0.1,112.91
+ORD-00846,2024-08-23,CUST-0205,Consumer,East,Technology,Laptop,3,195000.00,0,77849.91
+ORD-00847,2024-01-04,CUST-0050,Consumer,East,Furniture,Sofa,4,128000.00,0,24505.58
+ORD-00848,2024-10-25,CUST-0333,Corporate,West,Office Supplies,Notebook,4,480.00,0,71.67
+ORD-00849,2025-06-18,CUST-0350,Corporate,North,Office Supplies,Paper,2,595.00,0.15,142.97
+ORD-00850,2025-05-11,CUST-0161,Consumer,West,Office Supplies,Paper,3,892.50,0.15,355.82
+ORD-00851,2025-12-22,CUST-0350,Consumer,North,Office Supplies,Pen Set,3,750.00,0,117.07
+ORD-00852,2025-10-15,CUST-0146,Consumer,Central,Technology,Keyboard,3,4590.00,0.15,1532.45
+ORD-00853,2025-02-19,CUST-0225,Consumer,South,Technology,Phone,2,44800.00,0.2,19162.34
+ORD-00854,2025-08-05,CUST-0262,Consumer,North,Office Supplies,Notebook,4,480.00,0,155.29
+ORD-00855,2024-08-23,CUST-0025,Consumer,North,Technology,Phone,4,106400.00,0.05,28790.24
+ORD-00856,2025-06-18,CUST-0060,Consumer,West,Technology,Headphones,1,2560.00,0.2,834.90
+ORD-00857,2025-02-02,CUST-0297,Consumer,West,Office Supplies,Paper,5,1400.00,0.2,353.15
+ORD-00858,2025-12-22,CUST-0263,Corporate,South,Technology,Monitor,1,12000.00,0.2,1532.42
+ORD-00859,2025-01-14,CUST-0108,Corporate,South,Furniture,Chair,4,32300.00,0.05,12153.10
+ORD-00860,2025-01-14,CUST-0130,Consumer,North,Office Supplies,Notebook,1,114.00,0.05,44.94
+ORD-00861,2024-03-18,CUST-0140,Consumer,West,Furniture,Lamp,5,8800.00,0.2,1973.31
+ORD-00862,2025-11-20,CUST-0169,Corporate,Central,Furniture,Desk,3,36000.00,0,4680.25
+ORD-00863,2024-02-23,CUST-0281,Corporate,West,Office Supplies,Notebook,4,480.00,0,198.82
+ORD-00864,2024-10-22,CUST-0022,Consumer,West,Furniture,Chair,1,6800.00,0.2,1812.97
+ORD-00865,2024-02-21,CUST-0017,Consumer,South,Office Supplies,Notebook,3,288.00,0.2,100.79
+ORD-00866,2025-03-05,CUST-0123,Consumer,South,Office Supplies,Paper,1,297.50,0.15,113.72
+ORD-00867,2024-02-22,CUST-0360,Consumer,Central,Technology,Phone,1,23800.00,0.15,8297.32
+ORD-00868,2024-03-05,CUST-0331,Consumer,South,Office Supplies,Notebook,4,456.00,0.05,156.67
+ORD-00869,2025-06-02,CUST-0213,Consumer,South,Office Supplies,Paper,5,1662.50,0.05,314.94
+ORD-00870,2025-06-27,CUST-0320,Corporate,East,Technology,Laptop,3,175500.00,0.1,49746.87
+ORD-00871,2024-08-06,CUST-0094,Small Business,South,Technology,Phone,1,23800.00,0.15,3361.56
+ORD-00872,2025-09-13,CUST-0287,Consumer,East,Technology,Monitor,5,67500.00,0.1,20637.14
+ORD-00873,2024-12-16,CUST-0081,Consumer,North,Office Supplies,Folder,3,229.50,0.15,29.41
+ORD-00874,2025-04-10,CUST-0239,Small Business,West,Furniture,Chair,1,6800.00,0.2,2679.98
+ORD-00875,2025-01-13,CUST-0118,Consumer,North,Furniture,Sofa,1,28800.00,0.1,7689.53
+ORD-00876,2024-07-21,CUST-0025,Corporate,East,Technology,Laptop,4,208000.00,0.2,69170.13
+ORD-00877,2024-07-20,CUST-0314,Small Business,East,Technology,Phone,2,47600.00,0.15,8874.83
+ORD-00878,2024-12-21,CUST-0160,Consumer,East,Office Supplies,Pen Set,5,1187.50,0.05,477.67
+ORD-00879,2025-10-09,CUST-0221,Corporate,North,Office Supplies,Paper,5,1575.00,0.1,327.68
+ORD-00880,2025-01-21,CUST-0004,Corporate,East,Technology,Monitor,3,45000.00,0,7263.61
+ORD-00881,2024-07-06,CUST-0056,Consumer,South,Office Supplies,Folder,4,360.00,0,71.16
+ORD-00882,2025-05-29,CUST-0057,Consumer,West,Office Supplies,Pen Set,1,200.00,0.2,62.11
+ORD-00883,2025-06-09,CUST-0391,Corporate,South,Technology,Laptop,1,55250.00,0.15,11109.32
+ORD-00884,2024-09-20,CUST-0343,Consumer,Central,Furniture,Sofa,4,115200.00,0.1,43217.15
+ORD-00885,2025-03-07,CUST-0140,Consumer,East,Office Supplies,Pen Set,1,225.00,0.1,34.49
+ORD-00886,2024-12-15,CUST-0253,Corporate,East,Office Supplies,Folder,5,360.00,0.2,101.25
+ORD-00887,2024-02-02,CUST-0185,Corporate,South,Furniture,Sofa,5,160000.00,0,33631.14
+ORD-00888,2024-05-29,CUST-0079,Corporate,Central,Office Supplies,Stapler,4,1600.00,0,517.52
+ORD-00889,2025-05-16,CUST-0280,Consumer,North,Furniture,Desk,4,40800.00,0.15,17204.68
+ORD-00890,2025-06-27,CUST-0297,Corporate,West,Technology,Laptop,2,104000.00,0.2,45036.74
+ORD-00891,2025-04-19,CUST-0083,Small Business,South,Technology,Monitor,1,12750.00,0.15,3128.26
+ORD-00892,2024-01-20,CUST-0101,Corporate,West,Furniture,Bookcase,3,24225.00,0.15,4874.81
+ORD-00893,2025-06-22,CUST-0104,Consumer,North,Technology,Monitor,5,60000.00,0.2,8613.53
+ORD-00894,2025-08-14,CUST-0275,Consumer,South,Furniture,Desk,5,48000.00,0.2,7276.81
+ORD-00895,2025-03-09,CUST-0188,Consumer,Central,Office Supplies,Folder,3,229.50,0.15,28.34
+ORD-00896,2025-08-07,CUST-0369,Corporate,East,Office Supplies,Paper,2,665.00,0.05,135.90
+ORD-00897,2025-05-02,CUST-0054,Small Business,North,Office Supplies,Folder,3,216.00,0.2,59.56
+ORD-00898,2024-04-24,CUST-0006,Corporate,North,Technology,Monitor,2,24000.00,0.2,8473.99
+ORD-00899,2024-09-12,CUST-0118,Corporate,South,Office Supplies,Stapler,5,1600.00,0.2,507.83
+ORD-00900,2025-07-05,CUST-0166,Small Business,West,Office Supplies,Paper,5,1400.00,0.2,225.04
+ORD-00901,2025-08-08,CUST-0238,Corporate,North,Technology,Laptop,4,208000.00,0.2,37698.99
+ORD-00902,2024-05-12,CUST-0128,Small Business,West,Office Supplies,Pen Set,3,712.50,0.05,126.32
+ORD-00903,2024-02-25,CUST-0054,Small Business,East,Office Supplies,Stapler,4,1360.00,0.15,237.28
+ORD-00904,2025-08-09,CUST-0207,Consumer,South,Technology,Headphones,1,3200.00,0,998.83
+ORD-00905,2025-08-27,CUST-0260,Corporate,North,Office Supplies,Folder,5,405.00,0.1,138.70
+ORD-00906,2025-10-11,CUST-0338,Consumer,East,Office Supplies,Folder,3,229.50,0.15,67.62
+ORD-00907,2025-05-13,CUST-0195,Small Business,South,Technology,Phone,2,47600.00,0.15,12634.87
+ORD-00908,2025-07-04,CUST-0337,Corporate,West,Technology,Phone,1,25200.00,0.1,5288.91
+ORD-00909,2025-10-20,CUST-0323,Consumer,South,Furniture,Chair,5,38250.00,0.1,9954.58
+ORD-00910,2025-08-09,CUST-0181,Corporate,Central,Office Supplies,Folder,3,256.50,0.05,45.83
+ORD-00911,2025-05-01,CUST-0387,Small Business,West,Office Supplies,Notebook,5,540.00,0.1,194.48
+ORD-00912,2024-06-23,CUST-0250,Small Business,West,Office Supplies,Pen Set,3,600.00,0.2,116.85
+ORD-00913,2025-11-27,CUST-0008,Consumer,West,Technology,Phone,1,25200.00,0.1,8082.78
+ORD-00914,2025-03-27,CUST-0259,Consumer,North,Office Supplies,Stapler,2,760.00,0.05,283.91
+ORD-00915,2025-10-25,CUST-0161,Consumer,Central,Technology,Keyboard,5,7200.00,0.2,2055.18
+ORD-00916,2024-12-05,CUST-0359,Consumer,South,Furniture,Chair,3,20400.00,0.2,5694.05
+ORD-00917,2025-01-20,CUST-0051,Small Business,West,Furniture,Chair,5,42500.00,0,6716.69
+ORD-00918,2024-09-08,CUST-0241,Consumer,North,Technology,Monitor,3,36000.00,0.2,8742.56
+ORD-00919,2025-10-18,CUST-0363,Consumer,North,Furniture,Lamp,5,11000.00,0,3050.58
+ORD-00920,2024-05-26,CUST-0051,Small Business,South,Technology,Phone,1,28000.00,0,11388.10
+ORD-00921,2025-06-25,CUST-0104,Consumer,North,Technology,Laptop,4,208000.00,0.2,30991.84
+ORD-00922,2025-12-16,CUST-0173,Corporate,Central,Furniture,Bookcase,2,18050.00,0.05,7474.10
+ORD-00923,2024-02-21,CUST-0009,Consumer,North,Technology,Phone,2,56000.00,0,18337.07
+ORD-00924,2025-04-01,CUST-0254,Small Business,Central,Technology,Monitor,5,71250.00,0.05,26585.37
+ORD-00925,2024-05-16,CUST-0005,Consumer,North,Furniture,Desk,5,48000.00,0.2,18420.56
+ORD-00926,2025-11-27,CUST-0038,Corporate,Central,Technology,Keyboard,3,4320.00,0.2,1040.66
+ORD-00927,2024-06-06,CUST-0140,Consumer,Central,Furniture,Desk,3,34200.00,0.05,8585.94
+ORD-00928,2025-11-19,CUST-0154,Small Business,East,Office Supplies,Pen Set,4,900.00,0.1,222.62
+ORD-00929,2025-09-10,CUST-0146,Consumer,East,Furniture,Sofa,2,57600.00,0.1,16302.39
+ORD-00930,2025-09-29,CUST-0280,Corporate,Central,Furniture,Chair,5,42500.00,0,13673.90
+ORD-00931,2024-05-15,CUST-0112,Consumer,West,Technology,Keyboard,5,9000.00,0,1272.16
+ORD-00932,2025-10-14,CUST-0384,Consumer,West,Office Supplies,Notebook,1,102.00,0.15,41.06
+ORD-00933,2024-09-26,CUST-0264,Corporate,West,Furniture,Chair,3,24225.00,0.05,7285.18
+ORD-00934,2024-09-02,CUST-0046,Consumer,North,Furniture,Sofa,4,121600.00,0.05,28208.94
+ORD-00935,2024-08-14,CUST-0301,Corporate,North,Office Supplies,Pen Set,1,237.50,0.05,31.50
+ORD-00936,2025-02-05,CUST-0323,Consumer,East,Technology,Keyboard,2,2880.00,0.2,521.45
+ORD-00937,2024-07-07,CUST-0041,Consumer,Central,Furniture,Sofa,1,28800.00,0.1,3979.56
+ORD-00938,2025-08-20,CUST-0050,Corporate,Central,Technology,Monitor,1,14250.00,0.05,5039.24
+ORD-00939,2024-07-10,CUST-0063,Small Business,North,Office Supplies,Stapler,5,1700.00,0.15,496.46
+ORD-00940,2024-02-04,CUST-0036,Consumer,East,Technology,Monitor,5,60000.00,0.2,24451.45
+ORD-00941,2025-08-25,CUST-0237,Consumer,North,Furniture,Desk,4,45600.00,0.05,16109.44
+ORD-00942,2025-10-20,CUST-0222,Small Business,South,Office Supplies,Pen Set,3,675.00,0.1,293.21
+ORD-00943,2024-08-09,CUST-0311,Small Business,Central,Office Supplies,Paper,4,1330.00,0.05,514.73
+ORD-00944,2024-04-13,CUST-0283,Consumer,Central,Technology,Headphones,3,7680.00,0.2,2759.71
+ORD-00945,2025-12-12,CUST-0352,Corporate,South,Office Supplies,Folder,4,342.00,0.05,104.61
+ORD-00946,2024-10-04,CUST-0032,Consumer,West,Technology,Monitor,5,63750.00,0.15,18822.67
+ORD-00947,2024-03-28,CUST-0161,Corporate,Central,Technology,Headphones,5,15200.00,0.05,2795.18
+ORD-00948,2025-06-10,CUST-0131,Small Business,Central,Furniture,Lamp,3,5940.00,0.1,1090.05
+ORD-00949,2024-04-17,CUST-0122,Consumer,North,Technology,Keyboard,3,4320.00,0.2,639.30
+ORD-00950,2025-12-05,CUST-0274,Corporate,North,Technology,Monitor,3,42750.00,0.05,18526.54
+ORD-00951,2025-06-04,CUST-0012,Consumer,Central,Technology,Keyboard,5,8550.00,0.05,1618.60
+ORD-00952,2025-05-04,CUST-0197,Consumer,South,Office Supplies,Pen Set,4,950.00,0.05,185.08
+ORD-00953,2024-01-04,CUST-0267,Corporate,East,Technology,Keyboard,4,6840.00,0.05,2015.12
+ORD-00954,2025-04-25,CUST-0379,Consumer,East,Technology,Headphones,5,12800.00,0.2,2359.76
+ORD-00955,2024-01-15,CUST-0305,Consumer,Central,Office Supplies,Pen Set,3,675.00,0.1,239.42
+ORD-00956,2025-06-20,CUST-0058,Consumer,West,Furniture,Bookcase,2,15200.00,0.2,4383.49
+ORD-00957,2025-05-10,CUST-0382,Corporate,South,Furniture,Bookcase,2,16150.00,0.15,4995.19
+ORD-00958,2024-01-10,CUST-0252,Consumer,West,Technology,Monitor,5,71250.00,0.05,18943.70
+ORD-00959,2024-07-02,CUST-0130,Corporate,West,Technology,Headphones,5,16000.00,0,1936.81
+ORD-00960,2024-07-08,CUST-0059,Small Business,West,Technology,Laptop,5,260000.00,0.2,79843.51
+ORD-00961,2025-05-04,CUST-0392,Consumer,East,Technology,Headphones,2,5120.00,0.2,1920.37
+ORD-00962,2025-08-29,CUST-0103,Small Business,North,Office Supplies,Notebook,5,480.00,0.2,130.36
+ORD-00963,2024-03-27,CUST-0322,Corporate,West,Furniture,Lamp,2,3520.00,0.2,453.62
+ORD-00964,2025-12-02,CUST-0239,Consumer,Central,Office Supplies,Folder,5,382.50,0.15,54.27
+ORD-00965,2025-06-09,CUST-0059,Consumer,East,Office Supplies,Pen Set,4,900.00,0.1,170.54
+ORD-00966,2024-01-28,CUST-0262,Consumer,North,Furniture,Bookcase,4,36100.00,0.05,14880.83
+ORD-00967,2024-11-07,CUST-0218,Small Business,West,Office Supplies,Paper,1,332.50,0.05,74.99
+ORD-00968,2024-03-22,CUST-0025,Corporate,West,Furniture,Bookcase,3,24225.00,0.15,5822.97
+ORD-00969,2024-06-14,CUST-0373,Small Business,Central,Technology,Keyboard,4,6120.00,0.15,1652.35
+ORD-00970,2025-07-16,CUST-0254,Consumer,North,Office Supplies,Pen Set,1,237.50,0.05,51.79
+ORD-00971,2025-06-12,CUST-0118,Consumer,North,Technology,Laptop,4,260000.00,0,52031.72
+ORD-00972,2025-07-16,CUST-0008,Consumer,South,Technology,Laptop,3,165750.00,0.15,24314.45
+ORD-00973,2024-02-10,CUST-0302,Consumer,West,Technology,Keyboard,5,8100.00,0.1,2778.50
+ORD-00974,2025-11-09,CUST-0114,Consumer,Central,Technology,Keyboard,2,3600.00,0,1312.22
+ORD-00975,2025-12-01,CUST-0016,Consumer,East,Furniture,Bookcase,2,17100.00,0.1,6031.50
+ORD-00976,2025-12-17,CUST-0050,Corporate,Central,Office Supplies,Paper,4,1260.00,0.1,255.96
+ORD-00977,2025-08-01,CUST-0138,Consumer,North,Office Supplies,Paper,3,945.00,0.1,281.69
+ORD-00978,2025-06-06,CUST-0227,Small Business,South,Furniture,Bookcase,4,34200.00,0.1,5808.34
+ORD-00979,2024-09-25,CUST-0053,Consumer,West,Office Supplies,Pen Set,5,1000.00,0.2,243.47
+ORD-00980,2024-01-23,CUST-0027,Corporate,South,Office Supplies,Folder,3,243.00,0.1,58.69
+ORD-00981,2025-08-01,CUST-0323,Consumer,East,Furniture,Bookcase,2,16150.00,0.15,3154.02
+ORD-00982,2025-11-07,CUST-0078,Corporate,West,Furniture,Chair,2,17000.00,0,6665.59
+ORD-00983,2024-01-07,CUST-0243,Consumer,East,Technology,Headphones,3,9120.00,0.05,1398.33
+ORD-00984,2024-05-31,CUST-0070,Consumer,North,Technology,Headphones,5,13600.00,0.15,3122.75
+ORD-00985,2025-03-09,CUST-0370,Consumer,Central,Technology,Phone,2,56000.00,0,19740.69
+ORD-00986,2024-01-06,CUST-0384,Small Business,West,Technology,Keyboard,2,3420.00,0.05,1399.32
+ORD-00987,2025-05-19,CUST-0343,Corporate,Central,Furniture,Desk,1,12000.00,0,1639.18
+ORD-00988,2025-05-03,CUST-0015,Corporate,North,Furniture,Sofa,3,86400.00,0.1,14337.88
+ORD-00989,2025-01-10,CUST-0184,Small Business,North,Furniture,Bookcase,2,17100.00,0.1,2491.78
+ORD-00990,2024-04-13,CUST-0387,Consumer,East,Office Supplies,Stapler,2,680.00,0.15,158.96
+ORD-00991,2024-06-05,CUST-0007,Consumer,East,Office Supplies,Stapler,4,1520.00,0.05,566.21
+ORD-00992,2024-08-15,CUST-0294,Consumer,Central,Technology,Laptop,2,110500.00,0.15,43429.52
+ORD-00993,2025-01-20,CUST-0196,Consumer,West,Technology,Monitor,3,45000.00,0,15463.33
+ORD-00994,2025-10-09,CUST-0214,Consumer,East,Office Supplies,Notebook,1,96.00,0.2,23.30
+ORD-00995,2024-04-13,CUST-0286,Consumer,South,Technology,Headphones,2,6080.00,0.05,1037.59
+ORD-00996,2025-08-10,CUST-0213,Consumer,West,Office Supplies,Stapler,1,340.00,0.15,152.07
+ORD-00997,2025-06-21,CUST-0398,Consumer,West,Furniture,Lamp,5,11000.00,0,2037.40
+ORD-00998,2024-04-05,CUST-0245,Corporate,South,Furniture,Bookcase,2,15200.00,0.2,4968.39
+ORD-00999,2025-02-08,CUST-0042,Small Business,Central,Office Supplies,Notebook,1,102.00,0.15,16.60
+ORD-01000,2024-04-20,CUST-0029,Consumer,West,Furniture,Lamp,5,9900.00,0.1,4166.97
+ORD-01001,2024-01-14,CUST-0112,Consumer,West,Office Supplies,Notebook,2,228.00,0.05,28.77
+ORD-01002,2024-09-20,CUST-0010,Consumer,East,Furniture,Desk,4,38400.00,0.2,15995.42
+ORD-01003,2024-12-19,CUST-0110,Corporate,North,Furniture,Sofa,5,136000.00,0.15,34049.79
+ORD-01004,2024-11-13,CUST-0169,Consumer,Central,Furniture,Chair,2,14450.00,0.15,2153.90
+ORD-01005,2025-05-15,CUST-0367,Corporate,North,Technology,Keyboard,5,7650.00,0.15,2356.86
+ORD-01006,2025-02-02,CUST-0370,Consumer,South,Furniture,Lamp,1,2200.00,0,645.33
+ORD-01007,2024-01-02,CUST-0179,Small Business,West,Office Supplies,Notebook,4,432.00,0.1,136.60
+ORD-01008,2025-04-13,CUST-0226,Consumer,South,Technology,Laptop,4,260000.00,0,94154.27
+ORD-01009,2024-06-03,CUST-0125,Consumer,North,Furniture,Desk,3,34200.00,0.05,7897.21
+ORD-01010,2024-03-27,CUST-0072,Consumer,North,Technology,Laptop,1,61750.00,0.05,9153.82
+ORD-01011,2024-03-29,CUST-0251,Small Business,East,Furniture,Sofa,1,32000.00,0,12593.50
+ORD-01012,2025-05-15,CUST-0045,Consumer,East,Office Supplies,Paper,3,1050.00,0,306.39
+ORD-01013,2024-10-11,CUST-0032,Consumer,East,Office Supplies,Paper,4,1260.00,0.1,514.34
+ORD-01014,2025-08-31,CUST-0263,Consumer,South,Technology,Laptop,1,58500.00,0.1,17112.52
+ORD-01015,2024-01-13,CUST-0223,Corporate,East,Technology,Monitor,5,60000.00,0.2,12383.50
+ORD-01016,2024-02-02,CUST-0155,Consumer,Central,Technology,Keyboard,1,1440.00,0.2,469.31
+ORD-01017,2024-12-02,CUST-0322,Corporate,North,Furniture,Lamp,1,2200.00,0,946.68
+ORD-01018,2025-01-18,CUST-0237,Corporate,West,Office Supplies,Paper,1,280.00,0.2,91.13
+ORD-01019,2024-06-15,CUST-0054,Corporate,South,Technology,Monitor,2,27000.00,0.1,5940.01
+ORD-01020,2025-04-05,CUST-0055,Small Business,West,Technology,Laptop,2,110500.00,0.15,44776.45
+ORD-01021,2024-02-24,CUST-0364,Consumer,North,Furniture,Bookcase,3,24225.00,0.15,7743.68
+ORD-01022,2024-01-06,CUST-0200,Corporate,East,Technology,Headphones,3,8640.00,0.1,2514.06
+ORD-01023,2025-08-23,CUST-0276,Corporate,West,Furniture,Lamp,4,7920.00,0.1,2528.66
+ORD-01024,2025-08-11,CUST-0201,Consumer,North,Technology,Monitor,3,38250.00,0.15,10809.63
+ORD-01025,2024-04-09,CUST-0268,Consumer,Central,Furniture,Chair,2,17000.00,0,7294.21
+ORD-01026,2025-05-02,CUST-0134,Corporate,North,Furniture,Desk,5,54000.00,0.1,17920.93
+ORD-01027,2025-05-26,CUST-0298,Corporate,North,Technology,Keyboard,5,7200.00,0.2,2878.36
+ORD-01028,2025-04-28,CUST-0022,Small Business,Central,Office Supplies,Stapler,3,1020.00,0.15,431.01
+ORD-01029,2025-10-05,CUST-0261,Small Business,Central,Office Supplies,Stapler,5,2000.00,0,663.41
+ORD-01030,2024-12-12,CUST-0342,Consumer,Central,Office Supplies,Folder,5,427.50,0.05,93.65
+ORD-01031,2025-01-14,CUST-0070,Consumer,North,Technology,Monitor,4,60000.00,0,8622.26
+ORD-01032,2025-12-09,CUST-0386,Corporate,Central,Technology,Keyboard,1,1530.00,0.15,392.40
+ORD-01033,2025-06-29,CUST-0020,Corporate,Central,Technology,Laptop,3,175500.00,0.1,64705.94
+ORD-01034,2024-12-04,CUST-0157,Corporate,East,Furniture,Bookcase,3,22800.00,0.2,8651.38
+ORD-01035,2025-10-31,CUST-0348,Consumer,East,Technology,Phone,4,89600.00,0.2,10822.40
+ORD-01036,2024-11-14,CUST-0267,Corporate,North,Furniture,Lamp,1,1980.00,0.1,646.99
+ORD-01037,2025-10-07,CUST-0289,Small Business,West,Office Supplies,Paper,3,945.00,0.1,187.25
+ORD-01038,2025-11-08,CUST-0185,Consumer,West,Office Supplies,Pen Set,5,1000.00,0.2,354.41
+ORD-01039,2025-12-30,CUST-0132,Corporate,Central,Office Supplies,Pen Set,3,712.50,0.05,236.01
+ORD-01040,2024-04-19,CUST-0220,Consumer,West,Furniture,Desk,5,48000.00,0.2,12010.28
+ORD-01041,2024-09-24,CUST-0375,Corporate,South,Furniture,Chair,4,28900.00,0.15,4523.63
+ORD-01042,2025-09-06,CUST-0379,Corporate,North,Office Supplies,Stapler,1,340.00,0.15,148.97
+ORD-01043,2024-08-10,CUST-0327,Corporate,West,Technology,Headphones,5,16000.00,0,2333.76
+ORD-01044,2024-09-28,CUST-0217,Small Business,West,Furniture,Sofa,1,25600.00,0.2,4825.81
+ORD-01045,2024-11-15,CUST-0032,Small Business,West,Furniture,Desk,5,60000.00,0,16263.02
+ORD-01046,2024-08-09,CUST-0319,Consumer,North,Technology,Keyboard,2,2880.00,0.2,813.23
+ORD-01047,2025-05-03,CUST-0373,Small Business,West,Office Supplies,Pen Set,4,900.00,0.1,193.84
+ORD-01048,2024-02-08,CUST-0268,Consumer,Central,Furniture,Lamp,4,7040.00,0.2,1629.71
+ORD-01049,2024-10-04,CUST-0340,Consumer,West,Office Supplies,Paper,3,945.00,0.1,244.93
+ORD-01050,2025-12-09,CUST-0172,Small Business,Central,Office Supplies,Pen Set,1,237.50,0.05,90.73
+ORD-01051,2025-06-17,CUST-0323,Consumer,East,Office Supplies,Notebook,1,102.00,0.15,24.39
+ORD-01052,2025-06-05,CUST-0342,Consumer,West,Technology,Keyboard,5,7650.00,0.15,2035.45
+ORD-01053,2025-08-20,CUST-0281,Corporate,East,Furniture,Desk,5,48000.00,0.2,6664.71
+ORD-01054,2025-08-05,CUST-0125,Corporate,South,Furniture,Chair,2,14450.00,0.15,5681.40
+ORD-01055,2025-12-28,CUST-0099,Corporate,North,Furniture,Lamp,3,6600.00,0,1716.37
+ORD-01056,2025-03-05,CUST-0253,Small Business,North,Furniture,Sofa,5,136000.00,0.15,24646.81
+ORD-01057,2025-02-01,CUST-0226,Consumer,North,Furniture,Chair,1,7650.00,0.1,2527.26
+ORD-01058,2025-02-12,CUST-0164,Small Business,East,Office Supplies,Pen Set,2,450.00,0.1,163.19
+ORD-01059,2025-05-22,CUST-0208,Consumer,West,Technology,Phone,1,28000.00,0,5645.15
+ORD-01060,2024-04-29,CUST-0210,Small Business,West,Technology,Phone,1,22400.00,0.2,3967.75
+ORD-01061,2024-05-22,CUST-0033,Consumer,South,Office Supplies,Stapler,2,680.00,0.15,257.60
+ORD-01062,2025-11-21,CUST-0186,Consumer,South,Technology,Phone,3,67200.00,0.2,20570.89
+ORD-01063,2025-09-20,CUST-0251,Corporate,South,Office Supplies,Stapler,2,680.00,0.15,134.44
+ORD-01064,2025-01-11,CUST-0078,Small Business,South,Office Supplies,Pen Set,5,1250.00,0,254.78
+ORD-01065,2024-09-14,CUST-0365,Consumer,Central,Furniture,Chair,5,34000.00,0.2,9960.82
+ORD-01066,2024-06-14,CUST-0120,Consumer,South,Office Supplies,Pen Set,4,800.00,0.2,335.07
+ORD-01067,2024-09-08,CUST-0096,Consumer,Central,Technology,Laptop,4,260000.00,0,58952.64
+ORD-01068,2024-02-18,CUST-0280,Corporate,North,Technology,Phone,2,56000.00,0,24775.37
+ORD-01069,2025-10-19,CUST-0330,Consumer,North,Office Supplies,Stapler,5,1600.00,0.2,262.38
+ORD-01070,2025-07-14,CUST-0236,Corporate,Central,Furniture,Lamp,1,1760.00,0.2,282.49
+ORD-01071,2025-06-12,CUST-0268,Corporate,South,Technology,Keyboard,3,5130.00,0.05,2290.36
+ORD-01072,2025-05-05,CUST-0169,Consumer,West,Technology,Laptop,2,123500.00,0.05,45606.24
+ORD-01073,2025-06-06,CUST-0259,Consumer,Central,Technology,Monitor,2,30000.00,0,7370.80
+ORD-01074,2025-10-27,CUST-0341,Consumer,East,Furniture,Lamp,3,6600.00,0,2071.70
+ORD-01075,2024-07-31,CUST-0210,Consumer,South,Technology,Monitor,2,30000.00,0,7334.32
+ORD-01076,2024-04-28,CUST-0204,Consumer,South,Office Supplies,Folder,1,76.50,0.15,10.04
+ORD-01077,2024-01-13,CUST-0113,Consumer,South,Furniture,Bookcase,2,18050.00,0.05,5311.40
+ORD-01078,2025-12-08,CUST-0217,Small Business,North,Office Supplies,Pen Set,2,475.00,0.05,72.95
+ORD-01079,2025-03-14,CUST-0374,Consumer,North,Office Supplies,Paper,2,595.00,0.15,123.15
+ORD-01080,2025-06-30,CUST-0354,Corporate,North,Office Supplies,Pen Set,3,712.50,0.05,204.58
+ORD-01081,2025-11-30,CUST-0145,Consumer,Central,Technology,Headphones,2,6400.00,0,1177.17
+ORD-01082,2024-09-27,CUST-0200,Consumer,South,Office Supplies,Notebook,3,342.00,0.05,88.67
+ORD-01083,2024-06-30,CUST-0192,Corporate,South,Furniture,Bookcase,3,25650.00,0.1,6037.99
+ORD-01084,2025-10-21,CUST-0070,Consumer,North,Furniture,Bookcase,1,8075.00,0.15,1444.27
+ORD-01085,2024-07-25,CUST-0102,Corporate,East,Office Supplies,Stapler,5,1900.00,0.05,821.03
+ORD-01086,2024-06-02,CUST-0078,Consumer,Central,Technology,Headphones,2,5440.00,0.15,1660.40
+ORD-01087,2025-09-18,CUST-0095,Corporate,East,Furniture,Bookcase,1,9025.00,0.05,1429.51
+ORD-01088,2025-04-15,CUST-0055,Consumer,West,Technology,Laptop,2,110500.00,0.15,43345.37
+ORD-01089,2024-04-02,CUST-0192,Small Business,East,Technology,Laptop,1,52000.00,0.2,10142.88
+ORD-01090,2025-06-10,CUST-0188,Corporate,Central,Office Supplies,Notebook,3,342.00,0.05,73.61
+ORD-01091,2024-12-14,CUST-0223,Corporate,North,Furniture,Lamp,2,3520.00,0.2,682.61
+ORD-01092,2024-08-28,CUST-0156,Consumer,East,Technology,Headphones,2,5440.00,0.15,902.12
+ORD-01093,2024-08-06,CUST-0308,Corporate,South,Technology,Phone,1,22400.00,0.2,9913.52
+ORD-01094,2024-11-15,CUST-0289,Consumer,Central,Furniture,Lamp,1,1870.00,0.15,840.71
+ORD-01095,2025-08-16,CUST-0192,Corporate,South,Technology,Phone,2,47600.00,0.15,8751.80
+ORD-01096,2024-09-26,CUST-0216,Consumer,South,Technology,Keyboard,1,1440.00,0.2,464.72
+ORD-01097,2025-03-17,CUST-0123,Corporate,East,Furniture,Desk,2,22800.00,0.05,3148.48
+ORD-01098,2024-02-11,CUST-0299,Small Business,Central,Technology,Headphones,4,10240.00,0.2,4182.99
+ORD-01099,2024-02-04,CUST-0374,Consumer,South,Office Supplies,Pen Set,5,1187.50,0.05,476.11
+ORD-01100,2025-01-02,CUST-0017,Corporate,East,Technology,Keyboard,1,1530.00,0.15,671.82
+ORD-01101,2024-02-13,CUST-0361,Corporate,North,Furniture,Sofa,2,57600.00,0.1,13103.08
+ORD-01102,2024-07-20,CUST-0279,Consumer,North,Office Supplies,Folder,3,256.50,0.05,31.70
+ORD-01103,2024-04-19,CUST-0030,Corporate,South,Furniture,Sofa,2,57600.00,0.1,21618.91
+ORD-01104,2025-01-09,CUST-0145,Small Business,Central,Technology,Keyboard,1,1440.00,0.2,474.03
+ORD-01105,2024-02-05,CUST-0052,Consumer,Central,Office Supplies,Folder,1,72.00,0.2,9.20
+ORD-01106,2024-03-24,CUST-0331,Small Business,West,Office Supplies,Folder,4,360.00,0,153.58
+ORD-01107,2025-10-27,CUST-0184,Corporate,West,Office Supplies,Pen Set,1,237.50,0.05,84.51
+ORD-01108,2025-01-16,CUST-0099,Consumer,Central,Office Supplies,Paper,4,1120.00,0.2,375.25
+ORD-01109,2025-07-28,CUST-0269,Corporate,North,Furniture,Lamp,5,8800.00,0.2,3206.35
+ORD-01110,2024-12-17,CUST-0009,Consumer,South,Office Supplies,Paper,2,700.00,0,232.61
+ORD-01111,2024-04-20,CUST-0360,Consumer,West,Furniture,Sofa,2,51200.00,0.2,18828.97
+ORD-01112,2024-07-26,CUST-0092,Small Business,Central,Office Supplies,Stapler,2,720.00,0.1,314.30
+ORD-01113,2025-04-03,CUST-0163,Consumer,West,Furniture,Chair,1,6800.00,0.2,1175.86
+ORD-01114,2024-01-13,CUST-0115,Consumer,West,Technology,Phone,5,112000.00,0.2,21202.29
+ORD-01115,2025-07-28,CUST-0061,Corporate,South,Furniture,Desk,1,9600.00,0.2,3146.92
+ORD-01116,2024-02-24,CUST-0265,Small Business,Central,Furniture,Bookcase,3,25650.00,0.1,10885.55
+ORD-01117,2024-02-29,CUST-0399,Small Business,Central,Technology,Headphones,4,10880.00,0.15,2713.39
+ORD-01118,2024-12-03,CUST-0259,Consumer,South,Technology,Monitor,4,57000.00,0.05,14888.18
+ORD-01119,2025-06-21,CUST-0337,Consumer,East,Technology,Laptop,3,195000.00,0,59021.70
+ORD-01120,2024-03-15,CUST-0343,Consumer,East,Office Supplies,Stapler,3,1080.00,0.1,353.23
+ORD-01121,2025-03-03,CUST-0397,Consumer,East,Office Supplies,Pen Set,3,675.00,0.1,195.28
+ORD-01122,2024-02-23,CUST-0070,Corporate,South,Furniture,Chair,5,42500.00,0,6655.58
+ORD-01123,2025-09-12,CUST-0104,Corporate,North,Technology,Monitor,1,12750.00,0.15,3146.54
+ORD-01124,2025-02-17,CUST-0067,Consumer,South,Furniture,Chair,2,13600.00,0.2,2705.85
+ORD-01125,2024-10-09,CUST-0284,Small Business,South,Technology,Keyboard,1,1800.00,0,620.98
+ORD-01126,2025-09-16,CUST-0042,Small Business,Central,Technology,Monitor,4,48000.00,0.2,7450.57
+ORD-01127,2024-08-18,CUST-0358,Small Business,Central,Technology,Monitor,4,60000.00,0,7269.90
+ORD-01128,2025-07-05,CUST-0044,Corporate,East,Office Supplies,Stapler,4,1280.00,0.2,353.10
+ORD-01129,2024-03-15,CUST-0174,Consumer,East,Furniture,Desk,1,9600.00,0.2,4096.78
+ORD-01130,2025-04-04,CUST-0081,Consumer,East,Office Supplies,Stapler,1,360.00,0.1,159.82
+ORD-01131,2024-07-05,CUST-0359,Consumer,West,Furniture,Desk,4,43200.00,0.1,9651.62
+ORD-01132,2025-08-20,CUST-0322,Consumer,West,Furniture,Sofa,3,81600.00,0.15,35933.58
+ORD-01133,2025-07-12,CUST-0257,Consumer,North,Furniture,Sofa,3,76800.00,0.2,21626.90
+ORD-01134,2024-05-06,CUST-0354,Corporate,East,Office Supplies,Paper,2,560.00,0.2,75.51
+ORD-01135,2024-11-29,CUST-0322,Small Business,West,Technology,Monitor,1,13500.00,0.1,2107.98
+ORD-01136,2024-03-30,CUST-0149,Consumer,East,Technology,Headphones,4,10240.00,0.2,1717.94
+ORD-01137,2024-12-18,CUST-0139,Consumer,West,Technology,Keyboard,3,5400.00,0,1137.74
+ORD-01138,2024-01-03,CUST-0304,Corporate,Central,Office Supplies,Notebook,5,600.00,0,98.48
+ORD-01139,2024-11-22,CUST-0090,Corporate,South,Technology,Phone,2,44800.00,0.2,17410.52
+ORD-01140,2024-08-12,CUST-0025,Consumer,South,Technology,Phone,2,53200.00,0.05,19710.27
+ORD-01141,2025-12-17,CUST-0304,Corporate,East,Technology,Keyboard,5,8100.00,0.1,3272.05
+ORD-01142,2025-01-03,CUST-0230,Small Business,North,Technology,Keyboard,4,5760.00,0.2,1318.58
+ORD-01143,2024-09-21,CUST-0122,Corporate,South,Office Supplies,Folder,1,90.00,0,34.57
+ORD-01144,2024-11-28,CUST-0091,Corporate,Central,Furniture,Sofa,3,86400.00,0.1,19559.82
+ORD-01145,2025-04-20,CUST-0330,Consumer,West,Office Supplies,Folder,3,229.50,0.15,33.99
+ORD-01146,2024-12-08,CUST-0293,Consumer,East,Office Supplies,Stapler,4,1280.00,0.2,378.93
+ORD-01147,2024-08-09,CUST-0083,Consumer,East,Furniture,Bookcase,2,17100.00,0.1,6541.14
+ORD-01148,2025-12-25,CUST-0184,Corporate,Central,Furniture,Sofa,2,54400.00,0.15,7830.73
+ORD-01149,2025-10-25,CUST-0151,Corporate,Central,Office Supplies,Paper,1,280.00,0.2,45.27
+ORD-01150,2024-07-26,CUST-0345,Small Business,East,Furniture,Sofa,3,91200.00,0.05,27762.09
+ORD-01151,2024-04-27,CUST-0356,Corporate,North,Office Supplies,Notebook,3,288.00,0.2,91.05
+ORD-01152,2024-06-16,CUST-0183,Consumer,West,Furniture,Lamp,2,3520.00,0.2,545.36
+ORD-01153,2025-11-24,CUST-0374,Consumer,Central,Technology,Headphones,4,10240.00,0.2,3459.66
+ORD-01154,2024-08-06,CUST-0056,Consumer,West,Office Supplies,Stapler,5,1800.00,0.1,324.78
+ORD-01155,2024-02-25,CUST-0371,Small Business,East,Office Supplies,Pen Set,4,800.00,0.2,114.11
+ORD-01156,2025-05-11,CUST-0184,Consumer,North,Technology,Phone,4,106400.00,0.05,45995.74
+ORD-01157,2024-06-21,CUST-0167,Consumer,West,Technology,Headphones,3,8160.00,0.15,2237.94
+ORD-01158,2024-03-31,CUST-0122,Consumer,East,Technology,Monitor,2,28500.00,0.05,6356.08
+ORD-01159,2024-01-11,CUST-0067,Consumer,South,Office Supplies,Pen Set,4,1000.00,0,188.43
+ORD-01160,2025-01-29,CUST-0137,Consumer,East,Office Supplies,Folder,5,382.50,0.15,121.99
+ORD-01161,2024-07-14,CUST-0105,Small Business,East,Furniture,Desk,1,10800.00,0.1,3404.19
+ORD-01162,2025-10-07,CUST-0232,Corporate,North,Office Supplies,Stapler,3,1140.00,0.05,207.96
+ORD-01163,2024-04-21,CUST-0183,Corporate,South,Furniture,Bookcase,2,18050.00,0.05,6165.47
+ORD-01164,2025-12-10,CUST-0265,Consumer,North,Furniture,Desk,3,28800.00,0.2,12102.32
+ORD-01165,2024-12-31,CUST-0299,Consumer,West,Furniture,Bookcase,1,7600.00,0.2,3195.03
+ORD-01166,2025-05-27,CUST-0379,Consumer,West,Office Supplies,Notebook,3,288.00,0.2,64.71
+ORD-01167,2024-01-19,CUST-0303,Small Business,Central,Furniture,Sofa,4,108800.00,0.15,16545.45
+ORD-01168,2024-03-04,CUST-0113,Small Business,South,Office Supplies,Notebook,3,288.00,0.2,101.03
+ORD-01169,2024-12-04,CUST-0206,Consumer,East,Furniture,Bookcase,1,9025.00,0.05,3258.17
+ORD-01170,2025-10-19,CUST-0196,Corporate,East,Technology,Phone,1,26600.00,0.05,7739.16
+ORD-01171,2025-04-07,CUST-0124,Consumer,South,Office Supplies,Notebook,2,228.00,0.05,37.40
+ORD-01172,2025-07-12,CUST-0138,Corporate,East,Furniture,Bookcase,3,27075.00,0.05,4158.26
+ORD-01173,2024-10-31,CUST-0225,Corporate,Central,Furniture,Bookcase,2,16150.00,0.15,6004.08
+ORD-01174,2025-06-10,CUST-0295,Consumer,North,Office Supplies,Folder,2,180.00,0,39.24
+ORD-01175,2025-12-14,CUST-0309,Corporate,East,Technology,Keyboard,1,1800.00,0,778.06
+ORD-01176,2025-05-25,CUST-0292,Small Business,East,Office Supplies,Paper,1,280.00,0.2,35.39
+ORD-01177,2024-03-26,CUST-0086,Corporate,East,Furniture,Chair,1,6800.00,0.2,2142.74
+ORD-01178,2025-02-04,CUST-0090,Consumer,Central,Furniture,Chair,3,20400.00,0.2,5407.14
+ORD-01179,2025-06-01,CUST-0170,Consumer,South,Technology,Laptop,5,276250.00,0.15,94786.95
+ORD-01180,2024-08-16,CUST-0115,Corporate,Central,Technology,Phone,2,44800.00,0.2,13856.03
+ORD-01181,2025-01-25,CUST-0342,Corporate,South,Technology,Monitor,1,12000.00,0.2,3373.10
+ORD-01182,2025-11-06,CUST-0297,Small Business,Central,Office Supplies,Paper,1,280.00,0.2,80.47
+ORD-01183,2025-09-22,CUST-0340,Corporate,East,Technology,Monitor,5,67500.00,0.1,9911.55
+ORD-01184,2024-11-11,CUST-0174,Corporate,South,Furniture,Chair,3,24225.00,0.05,3467.73
+ORD-01185,2025-03-01,CUST-0168,Consumer,South,Technology,Laptop,2,117000.00,0.1,21533.61
+ORD-01186,2025-09-16,CUST-0371,Consumer,South,Technology,Keyboard,2,3420.00,0.05,1152.95
+ORD-01187,2025-09-21,CUST-0298,Consumer,Central,Office Supplies,Stapler,2,680.00,0.15,160.65
+ORD-01188,2025-09-18,CUST-0377,Consumer,West,Office Supplies,Folder,2,153.00,0.15,57.69
+ORD-01189,2024-05-25,CUST-0368,Small Business,South,Furniture,Sofa,3,91200.00,0.05,11366.04
+ORD-01190,2024-05-11,CUST-0083,Consumer,West,Furniture,Desk,4,40800.00,0.15,17837.06
+ORD-01191,2024-07-02,CUST-0295,Small Business,Central,Office Supplies,Paper,1,315.00,0.1,124.21
+ORD-01192,2024-06-16,CUST-0001,Consumer,East,Furniture,Bookcase,3,28500.00,0,8850.97
+ORD-01193,2024-09-17,CUST-0209,Consumer,East,Furniture,Chair,4,28900.00,0.15,6742.91
+ORD-01194,2024-01-22,CUST-0097,Consumer,South,Office Supplies,Pen Set,2,500.00,0,81.43
+ORD-01195,2025-10-02,CUST-0137,Small Business,North,Furniture,Desk,1,10200.00,0.15,1633.54
+ORD-01196,2025-08-18,CUST-0351,Corporate,South,Technology,Keyboard,3,4590.00,0.15,932.50
+ORD-01197,2025-08-24,CUST-0375,Corporate,West,Technology,Headphones,2,5120.00,0.2,1428.66
+ORD-01198,2025-03-24,CUST-0156,Small Business,South,Technology,Laptop,2,104000.00,0.2,24210.16
+ORD-01199,2024-11-17,CUST-0187,Corporate,West,Office Supplies,Stapler,5,1700.00,0.15,664.87
+ORD-01200,2024-04-09,CUST-0301,Consumer,South,Furniture,Bookcase,4,38000.00,0,4638.77
+ORD-01201,2025-07-10,CUST-0050,Consumer,East,Furniture,Bookcase,4,30400.00,0.2,7109.65
+ORD-01202,2025-10-10,CUST-0325,Consumer,Central,Furniture,Chair,4,30600.00,0.1,9435.09
+ORD-01203,2025-04-24,CUST-0040,Consumer,South,Furniture,Chair,5,38250.00,0.1,15508.14
+ORD-01204,2025-01-21,CUST-0224,Corporate,West,Office Supplies,Notebook,4,384.00,0.2,105.90
+ORD-01205,2024-12-18,CUST-0247,Consumer,West,Technology,Laptop,5,308750.00,0.05,81077.03
+ORD-01206,2025-08-25,CUST-0099,Consumer,West,Furniture,Lamp,3,6600.00,0,2101.53
+ORD-01207,2024-11-20,CUST-0024,Corporate,South,Technology,Headphones,1,2880.00,0.1,542.31
+ORD-01208,2024-03-06,CUST-0366,Consumer,North,Office Supplies,Pen Set,1,250.00,0,52.28
+ORD-01209,2025-11-19,CUST-0377,Consumer,West,Furniture,Sofa,5,152000.00,0.05,26300.96
+ORD-01210,2024-09-09,CUST-0244,Corporate,South,Furniture,Lamp,5,9350.00,0.15,3119.71
+ORD-01211,2025-09-25,CUST-0388,Consumer,North,Office Supplies,Folder,2,153.00,0.15,35.27
+ORD-01212,2025-03-02,CUST-0178,Consumer,South,Office Supplies,Stapler,2,800.00,0,338.10
+ORD-01213,2025-08-13,CUST-0364,Corporate,Central,Technology,Keyboard,5,8100.00,0.1,2112.70
+ORD-01214,2024-04-16,CUST-0357,Consumer,North,Office Supplies,Pen Set,4,900.00,0.1,181.67
+ORD-01215,2025-07-25,CUST-0329,Consumer,West,Technology,Keyboard,4,5760.00,0.2,2290.82
+ORD-01216,2024-07-10,CUST-0046,Corporate,East,Furniture,Chair,3,25500.00,0,8337.43
+ORD-01217,2024-05-02,CUST-0324,Consumer,North,Technology,Laptop,2,130000.00,0,58475.39
+ORD-01218,2025-11-29,CUST-0026,Consumer,East,Furniture,Sofa,4,128000.00,0,51682.61
+ORD-01219,2024-10-02,CUST-0317,Consumer,West,Technology,Laptop,3,175500.00,0.1,23646.59
+ORD-01220,2025-05-15,CUST-0149,Consumer,Central,Technology,Keyboard,3,4320.00,0.2,950.44
+ORD-01221,2024-05-30,CUST-0304,Consumer,Central,Technology,Headphones,3,8640.00,0.1,1351.73
+ORD-01222,2025-12-15,CUST-0362,Corporate,North,Technology,Keyboard,5,9000.00,0,2035.16
+ORD-01223,2024-02-28,CUST-0075,Consumer,East,Furniture,Chair,5,42500.00,0,10510.81
+ORD-01224,2025-12-08,CUST-0073,Consumer,North,Technology,Phone,1,25200.00,0.1,9383.93
+ORD-01225,2024-11-24,CUST-0287,Corporate,East,Office Supplies,Pen Set,1,237.50,0.05,55.71
+ORD-01226,2025-01-25,CUST-0007,Consumer,North,Furniture,Desk,1,10200.00,0.15,1590.70
+ORD-01227,2025-01-13,CUST-0264,Corporate,Central,Office Supplies,Notebook,4,408.00,0.15,61.70
+ORD-01228,2024-03-08,CUST-0115,Consumer,North,Furniture,Chair,3,21675.00,0.15,2690.59
+ORD-01229,2024-09-30,CUST-0379,Consumer,North,Office Supplies,Paper,3,997.50,0.05,352.87
+ORD-01230,2024-05-13,CUST-0168,Consumer,North,Technology,Phone,5,126000.00,0.1,17382.42
+ORD-01231,2024-12-23,CUST-0045,Small Business,North,Office Supplies,Folder,1,72.00,0.2,17.00
+ORD-01232,2024-04-10,CUST-0109,Consumer,North,Technology,Laptop,1,61750.00,0.05,8848.59
+ORD-01233,2024-12-17,CUST-0370,Consumer,North,Technology,Laptop,5,276250.00,0.15,72649.67
+ORD-01234,2025-08-20,CUST-0190,Consumer,Central,Technology,Phone,1,28000.00,0,12159.50
+ORD-01235,2024-04-27,CUST-0347,Corporate,South,Furniture,Bookcase,1,8075.00,0.15,3461.57
+ORD-01236,2025-04-05,CUST-0102,Corporate,South,Office Supplies,Pen Set,2,500.00,0,177.03
+ORD-01237,2024-04-20,CUST-0391,Corporate,East,Furniture,Lamp,5,9900.00,0.1,4329.66
+ORD-01238,2025-01-21,CUST-0021,Consumer,North,Office Supplies,Stapler,2,720.00,0.1,139.06
+ORD-01239,2025-10-30,CUST-0028,Corporate,South,Technology,Laptop,2,117000.00,0.1,17335.25
+ORD-01240,2024-09-09,CUST-0116,Corporate,North,Office Supplies,Stapler,3,1080.00,0.1,162.24
+ORD-01241,2025-09-30,CUST-0056,Consumer,West,Technology,Headphones,1,2560.00,0.2,421.50
+ORD-01242,2024-06-04,CUST-0074,Consumer,Central,Office Supplies,Pen Set,2,475.00,0.05,142.92
+ORD-01243,2025-03-11,CUST-0163,Corporate,North,Office Supplies,Stapler,4,1360.00,0.15,194.37
+ORD-01244,2024-06-27,CUST-0322,Consumer,East,Office Supplies,Folder,3,256.50,0.05,42.75
+ORD-01245,2025-04-26,CUST-0014,Consumer,North,Technology,Laptop,2,123500.00,0.05,35220.35
+ORD-01246,2024-06-14,CUST-0248,Consumer,South,Office Supplies,Pen Set,4,900.00,0.1,160.91
+ORD-01247,2024-02-09,CUST-0226,Corporate,Central,Office Supplies,Paper,1,280.00,0.2,97.03
+ORD-01248,2024-10-25,CUST-0259,Corporate,South,Furniture,Chair,5,36125.00,0.15,6487.41
+ORD-01249,2025-06-10,CUST-0299,Corporate,West,Office Supplies,Folder,2,144.00,0.2,32.50
+ORD-01250,2025-03-05,CUST-0007,Consumer,West,Furniture,Chair,5,42500.00,0,9104.28
+ORD-01251,2024-06-21,CUST-0016,Consumer,North,Technology,Monitor,3,40500.00,0.1,14076.46
+ORD-01252,2024-04-06,CUST-0233,Consumer,South,Office Supplies,Pen Set,1,225.00,0.1,36.74
+ORD-01253,2025-07-13,CUST-0400,Corporate,East,Office Supplies,Notebook,1,96.00,0.2,32.27
+ORD-01254,2024-12-24,CUST-0278,Small Business,North,Technology,Laptop,3,165750.00,0.15,51796.94
+ORD-01255,2024-07-02,CUST-0094,Consumer,Central,Office Supplies,Folder,5,382.50,0.15,155.21
+ORD-01256,2025-02-04,CUST-0123,Corporate,Central,Technology,Phone,5,119000.00,0.15,27246.75
+ORD-01257,2024-11-29,CUST-0044,Corporate,North,Office Supplies,Pen Set,3,675.00,0.1,220.02
+ORD-01258,2024-04-11,CUST-0069,Corporate,South,Technology,Phone,4,106400.00,0.05,16391.65
+ORD-01259,2024-03-28,CUST-0368,Small Business,Central,Office Supplies,Paper,5,1400.00,0.2,285.88
+ORD-01260,2024-11-13,CUST-0123,Consumer,North,Office Supplies,Pen Set,4,800.00,0.2,294.85
+ORD-01261,2025-09-26,CUST-0212,Corporate,West,Technology,Keyboard,3,4590.00,0.15,1615.27
+ORD-01262,2024-05-20,CUST-0377,Consumer,North,Furniture,Sofa,5,136000.00,0.15,52804.91
+ORD-01263,2024-04-30,CUST-0205,Consumer,Central,Furniture,Desk,2,22800.00,0.05,8314.63
+ORD-01264,2024-03-16,CUST-0063,Corporate,Central,Technology,Monitor,2,25500.00,0.15,4696.59
+ORD-01265,2024-02-05,CUST-0376,Consumer,South,Office Supplies,Notebook,1,96.00,0.2,32.71
+ORD-01266,2024-08-12,CUST-0069,Corporate,North,Furniture,Sofa,2,51200.00,0.2,14511.72
+ORD-01267,2024-06-22,CUST-0311,Corporate,Central,Technology,Laptop,1,61750.00,0.05,7525.00
+ORD-01268,2024-12-19,CUST-0020,Consumer,Central,Office Supplies,Stapler,4,1280.00,0.2,449.06
+ORD-01269,2025-12-09,CUST-0084,Small Business,North,Office Supplies,Stapler,5,1900.00,0.05,575.67
+ORD-01270,2025-02-15,CUST-0119,Consumer,North,Technology,Phone,4,112000.00,0,15616.50
+ORD-01271,2024-06-27,CUST-0336,Consumer,Central,Technology,Monitor,4,60000.00,0,18456.96
+ORD-01272,2025-08-23,CUST-0277,Consumer,North,Technology,Phone,2,50400.00,0.1,10999.43
+ORD-01273,2024-12-20,CUST-0282,Consumer,Central,Office Supplies,Folder,4,342.00,0.05,121.86
+ORD-01274,2025-07-18,CUST-0279,Corporate,South,Office Supplies,Folder,3,216.00,0.2,40.49
+ORD-01275,2025-04-30,CUST-0272,Consumer,South,Office Supplies,Folder,1,81.00,0.1,20.73
+ORD-01276,2025-03-28,CUST-0330,Corporate,South,Office Supplies,Notebook,3,288.00,0.2,113.62
+ORD-01277,2024-03-06,CUST-0295,Consumer,South,Office Supplies,Folder,4,288.00,0.2,117.95
+ORD-01278,2025-12-02,CUST-0375,Consumer,Central,Furniture,Desk,3,30600.00,0.15,4846.18
+ORD-01279,2024-01-18,CUST-0183,Corporate,West,Technology,Keyboard,4,6840.00,0.05,1750.09
+ORD-01280,2025-05-26,CUST-0005,Corporate,East,Technology,Laptop,2,104000.00,0.2,27269.24
+ORD-01281,2025-03-03,CUST-0051,Corporate,South,Furniture,Bookcase,4,38000.00,0,14088.51
+ORD-01282,2024-12-30,CUST-0088,Corporate,South,Office Supplies,Folder,3,270.00,0,86.13
+ORD-01283,2025-01-08,CUST-0138,Corporate,East,Furniture,Chair,1,8500.00,0,2605.59
+ORD-01284,2025-02-16,CUST-0194,Consumer,South,Furniture,Desk,4,38400.00,0.2,16303.09
+ORD-01285,2025-12-08,CUST-0085,Consumer,North,Furniture,Chair,4,27200.00,0.2,9148.05
+ORD-01286,2025-05-26,CUST-0031,Consumer,East,Furniture,Sofa,2,60800.00,0.05,24511.82
+ORD-01287,2024-06-10,CUST-0297,Consumer,South,Furniture,Bookcase,2,16150.00,0.15,5942.10
+ORD-01288,2024-10-13,CUST-0049,Consumer,East,Furniture,Desk,1,11400.00,0.05,2255.73
+ORD-01289,2024-03-26,CUST-0293,Corporate,South,Office Supplies,Pen Set,5,1250.00,0,172.70
+ORD-01290,2025-09-08,CUST-0176,Small Business,North,Furniture,Lamp,2,3520.00,0.2,1306.95
+ORD-01291,2025-05-11,CUST-0005,Consumer,North,Furniture,Desk,3,36000.00,0,10290.95
+ORD-01292,2024-09-25,CUST-0372,Consumer,East,Office Supplies,Stapler,2,800.00,0,249.88
+ORD-01293,2024-03-15,CUST-0181,Consumer,Central,Technology,Headphones,1,2880.00,0.1,523.95
+ORD-01294,2025-11-21,CUST-0229,Consumer,South,Technology,Keyboard,4,5760.00,0.2,1445.91
+ORD-01295,2025-04-25,CUST-0051,Consumer,North,Office Supplies,Folder,2,171.00,0.05,22.13
+ORD-01296,2024-05-14,CUST-0220,Corporate,North,Office Supplies,Stapler,5,2000.00,0,884.78
+ORD-01297,2024-06-12,CUST-0180,Consumer,Central,Technology,Laptop,1,55250.00,0.15,8170.57
+ORD-01298,2025-06-22,CUST-0225,Consumer,Central,Technology,Headphones,5,13600.00,0.15,2546.45
+ORD-01299,2024-11-14,CUST-0354,Corporate,East,Office Supplies,Pen Set,4,950.00,0.05,261.70
+ORD-01300,2025-10-19,CUST-0260,Corporate,South,Furniture,Sofa,3,96000.00,0,23419.52
+ORD-01301,2024-02-19,CUST-0158,Consumer,West,Furniture,Lamp,4,7480.00,0.15,2188.79
+ORD-01302,2025-05-02,CUST-0133,Consumer,West,Furniture,Chair,5,40375.00,0.05,17311.84
+ORD-01303,2025-12-22,CUST-0223,Small Business,West,Furniture,Bookcase,5,47500.00,0,7707.79
+ORD-01304,2025-01-15,CUST-0114,Small Business,Central,Furniture,Bookcase,4,34200.00,0.1,9737.62
+ORD-01305,2024-05-10,CUST-0120,Corporate,East,Office Supplies,Notebook,3,360.00,0,157.66
+ORD-01306,2025-10-27,CUST-0143,Consumer,North,Furniture,Sofa,3,81600.00,0.15,19246.67
+ORD-01307,2025-08-04,CUST-0053,Corporate,East,Technology,Monitor,4,48000.00,0.2,7804.06
+ORD-01308,2025-11-09,CUST-0216,Consumer,Central,Technology,Laptop,1,55250.00,0.15,8833.48
+ORD-01309,2024-05-16,CUST-0217,Corporate,East,Technology,Phone,2,53200.00,0.05,12257.99
+ORD-01310,2025-04-24,CUST-0221,Consumer,East,Office Supplies,Pen Set,3,712.50,0.05,156.74
+ORD-01311,2024-06-20,CUST-0214,Small Business,Central,Technology,Keyboard,1,1710.00,0.05,655.26
+ORD-01312,2024-03-20,CUST-0008,Consumer,East,Office Supplies,Pen Set,4,800.00,0.2,195.18
+ORD-01313,2024-11-13,CUST-0050,Small Business,North,Office Supplies,Paper,4,1190.00,0.15,253.18
+ORD-01314,2024-05-28,CUST-0018,Consumer,West,Furniture,Lamp,4,7920.00,0.1,2656.58
+ORD-01315,2025-06-14,CUST-0184,Corporate,South,Furniture,Chair,5,42500.00,0,14696.84
+ORD-01316,2025-06-20,CUST-0027,Consumer,South,Office Supplies,Folder,4,288.00,0.2,71.12
+ORD-01317,2024-12-16,CUST-0196,Corporate,Central,Office Supplies,Folder,3,216.00,0.2,42.24
+ORD-01318,2025-03-20,CUST-0300,Small Business,North,Office Supplies,Folder,1,90.00,0,16.13
+ORD-01319,2024-04-17,CUST-0286,Consumer,South,Office Supplies,Folder,1,90.00,0,10.96
+ORD-01320,2025-02-21,CUST-0283,Consumer,Central,Furniture,Chair,2,17000.00,0,3393.53
+ORD-01321,2025-12-26,CUST-0151,Corporate,Central,Technology,Headphones,4,11520.00,0.1,2827.14
+ORD-01322,2025-11-03,CUST-0399,Consumer,South,Furniture,Sofa,2,64000.00,0,16222.65
+ORD-01323,2024-04-17,CUST-0090,Consumer,West,Office Supplies,Folder,4,306.00,0.15,134.74
+ORD-01324,2024-08-08,CUST-0292,Corporate,South,Office Supplies,Stapler,1,380.00,0.05,65.31
+ORD-01325,2025-11-21,CUST-0198,Consumer,North,Furniture,Desk,3,28800.00,0.2,8160.15
+ORD-01326,2024-07-09,CUST-0249,Small Business,South,Office Supplies,Notebook,1,120.00,0,14.73
+ORD-01327,2024-09-25,CUST-0022,Small Business,North,Technology,Monitor,5,71250.00,0.05,14087.79
+ORD-01328,2025-05-02,CUST-0170,Small Business,East,Office Supplies,Paper,4,1190.00,0.15,266.05
+ORD-01329,2024-03-07,CUST-0003,Corporate,West,Office Supplies,Pen Set,4,900.00,0.1,129.68
+ORD-01330,2024-07-05,CUST-0100,Consumer,East,Office Supplies,Pen Set,2,425.00,0.15,86.62
+ORD-01331,2025-07-05,CUST-0053,Small Business,South,Office Supplies,Folder,5,382.50,0.15,104.17
+ORD-01332,2024-02-28,CUST-0331,Small Business,West,Technology,Headphones,4,10880.00,0.15,3881.99
+ORD-01333,2024-04-16,CUST-0054,Consumer,Central,Furniture,Desk,1,10800.00,0.1,2326.54
+ORD-01334,2025-03-16,CUST-0285,Consumer,East,Technology,Keyboard,3,5130.00,0.05,1625.45
+ORD-01335,2024-10-24,CUST-0215,Consumer,South,Office Supplies,Paper,5,1750.00,0,625.77
+ORD-01336,2024-02-26,CUST-0224,Consumer,North,Technology,Headphones,5,16000.00,0,2466.79
+ORD-01337,2024-05-14,CUST-0143,Corporate,East,Office Supplies,Notebook,1,96.00,0.2,36.78
+ORD-01338,2025-07-21,CUST-0326,Corporate,West,Technology,Laptop,2,130000.00,0,32536.71
+ORD-01339,2025-05-03,CUST-0197,Corporate,Central,Furniture,Bookcase,5,40375.00,0.15,7794.45
+ORD-01340,2024-07-27,CUST-0222,Consumer,East,Office Supplies,Stapler,2,680.00,0.15,235.83
+ORD-01341,2024-03-20,CUST-0397,Consumer,East,Furniture,Chair,3,21675.00,0.15,4450.85
+ORD-01342,2024-04-13,CUST-0354,Consumer,North,Furniture,Lamp,4,7920.00,0.1,1997.96
+ORD-01343,2024-11-14,CUST-0187,Consumer,Central,Office Supplies,Paper,1,350.00,0,112.28
+ORD-01344,2025-06-28,CUST-0123,Consumer,North,Office Supplies,Pen Set,2,475.00,0.05,105.46
+ORD-01345,2024-07-14,CUST-0066,Consumer,Central,Office Supplies,Stapler,1,400.00,0,75.20
+ORD-01346,2025-12-18,CUST-0331,Corporate,East,Technology,Laptop,4,221000.00,0.15,59105.28
+ORD-01347,2025-09-19,CUST-0009,Consumer,North,Technology,Monitor,2,27000.00,0.1,10310.30
+ORD-01348,2025-07-29,CUST-0160,Consumer,South,Technology,Phone,5,119000.00,0.15,24873.57
+ORD-01349,2025-01-29,CUST-0175,Corporate,East,Furniture,Sofa,5,144000.00,0.1,45872.58
+ORD-01350,2024-06-18,CUST-0248,Consumer,East,Furniture,Lamp,3,5940.00,0.1,1697.92
+ORD-01351,2025-10-14,CUST-0117,Corporate,East,Office Supplies,Pen Set,3,750.00,0,108.90
+ORD-01352,2025-08-03,CUST-0188,Consumer,Central,Office Supplies,Notebook,5,510.00,0.15,213.03
+ORD-01353,2024-12-19,CUST-0244,Corporate,North,Furniture,Desk,2,21600.00,0.1,4007.73
+ORD-01354,2025-10-20,CUST-0192,Consumer,East,Office Supplies,Pen Set,5,1250.00,0,160.20
+ORD-01355,2024-11-05,CUST-0093,Consumer,Central,Technology,Laptop,3,165750.00,0.15,21383.81
+ORD-01356,2025-02-02,CUST-0342,Consumer,East,Technology,Keyboard,2,2880.00,0.2,990.43
+ORD-01357,2024-09-12,CUST-0183,Consumer,West,Furniture,Bookcase,1,8550.00,0.1,2622.88
+ORD-01358,2024-12-08,CUST-0045,Consumer,South,Office Supplies,Stapler,5,1600.00,0.2,334.56
+ORD-01359,2025-10-14,CUST-0014,Consumer,Central,Furniture,Bookcase,5,40375.00,0.15,9760.86
+ORD-01360,2025-12-23,CUST-0232,Consumer,West,Furniture,Lamp,4,8360.00,0.05,2101.08
+ORD-01361,2024-02-16,CUST-0170,Corporate,South,Technology,Headphones,2,6400.00,0,1583.49
+ORD-01362,2025-07-19,CUST-0318,Consumer,West,Technology,Keyboard,3,5400.00,0,2419.28
+ORD-01363,2025-04-20,CUST-0144,Corporate,Central,Technology,Keyboard,4,6840.00,0.05,2719.62
+ORD-01364,2025-03-21,CUST-0178,Consumer,Central,Furniture,Desk,3,28800.00,0.2,10603.87
+ORD-01365,2024-12-22,CUST-0217,Consumer,South,Office Supplies,Paper,4,1190.00,0.15,293.53
+ORD-01366,2024-04-14,CUST-0078,Corporate,West,Technology,Headphones,3,8640.00,0.1,3054.81
+ORD-01367,2024-12-05,CUST-0100,Consumer,West,Furniture,Lamp,2,4400.00,0,1666.97
+ORD-01368,2025-07-18,CUST-0134,Corporate,West,Office Supplies,Folder,1,81.00,0.1,18.15
+ORD-01369,2025-02-12,CUST-0026,Consumer,Central,Office Supplies,Stapler,1,400.00,0,179.55
+ORD-01370,2025-07-31,CUST-0074,Consumer,North,Office Supplies,Paper,2,630.00,0.1,161.66
+ORD-01371,2025-10-25,CUST-0353,Corporate,West,Furniture,Lamp,1,1760.00,0.2,747.99
+ORD-01372,2025-05-15,CUST-0026,Consumer,South,Technology,Laptop,5,325000.00,0,120203.46
+ORD-01373,2024-03-12,CUST-0256,Small Business,South,Office Supplies,Pen Set,5,1062.50,0.15,353.83
+ORD-01374,2025-07-06,CUST-0023,Corporate,North,Furniture,Chair,3,21675.00,0.15,6134.82
+ORD-01375,2025-02-28,CUST-0225,Corporate,West,Technology,Monitor,1,12000.00,0.2,3789.99
+ORD-01376,2025-09-22,CUST-0134,Small Business,Central,Furniture,Chair,4,30600.00,0.1,11978.12
+ORD-01377,2024-10-26,CUST-0380,Small Business,West,Office Supplies,Paper,1,315.00,0.1,60.29
+ORD-01378,2025-10-05,CUST-0341,Consumer,East,Technology,Phone,5,140000.00,0,24608.43
+ORD-01379,2024-09-04,CUST-0226,Consumer,North,Office Supplies,Pen Set,5,1250.00,0,304.43
+ORD-01380,2024-07-08,CUST-0251,Corporate,East,Furniture,Sofa,5,136000.00,0.15,33300.43
+ORD-01381,2025-12-12,CUST-0072,Corporate,South,Furniture,Bookcase,1,7600.00,0.2,1186.99
+ORD-01382,2025-03-17,CUST-0318,Consumer,Central,Technology,Headphones,2,5760.00,0.1,2031.51
+ORD-01383,2024-01-18,CUST-0303,Corporate,Central,Office Supplies,Notebook,4,480.00,0,199.64
+ORD-01384,2024-10-27,CUST-0056,Consumer,Central,Technology,Laptop,3,195000.00,0,60171.18
+ORD-01385,2025-08-14,CUST-0303,Corporate,East,Technology,Phone,4,95200.00,0.15,41885.75
+ORD-01386,2025-03-04,CUST-0389,Small Business,East,Technology,Laptop,5,276250.00,0.15,59283.90
+ORD-01387,2024-09-25,CUST-0040,Corporate,East,Technology,Keyboard,1,1710.00,0.05,360.39
+ORD-01388,2024-08-02,CUST-0013,Small Business,South,Technology,Phone,3,71400.00,0.15,29687.09
+ORD-01389,2024-09-10,CUST-0061,Corporate,South,Technology,Monitor,4,54000.00,0.1,23432.58
+ORD-01390,2024-11-03,CUST-0306,Small Business,West,Furniture,Chair,4,30600.00,0.1,5969.79
+ORD-01391,2024-01-30,CUST-0180,Consumer,Central,Office Supplies,Paper,4,1120.00,0.2,289.62
+ORD-01392,2025-06-09,CUST-0259,Consumer,South,Office Supplies,Notebook,4,456.00,0.05,162.90
+ORD-01393,2025-10-07,CUST-0315,Consumer,West,Office Supplies,Paper,5,1750.00,0,287.98
+ORD-01394,2025-12-12,CUST-0283,Consumer,South,Office Supplies,Paper,4,1400.00,0,603.95
+ORD-01395,2024-01-23,CUST-0118,Consumer,West,Office Supplies,Notebook,5,510.00,0.15,96.29
+ORD-01396,2024-12-11,CUST-0174,Consumer,West,Office Supplies,Paper,4,1400.00,0,423.38
+ORD-01397,2025-11-30,CUST-0099,Small Business,North,Office Supplies,Pen Set,5,1000.00,0.2,267.71
+ORD-01398,2024-02-27,CUST-0294,Consumer,North,Furniture,Sofa,4,108800.00,0.15,43851.03
+ORD-01399,2025-08-27,CUST-0118,Consumer,Central,Technology,Laptop,2,110500.00,0.15,22236.68
+ORD-01400,2025-01-19,CUST-0304,Consumer,North,Office Supplies,Pen Set,5,1125.00,0.1,185.44
+ORD-01401,2024-05-19,CUST-0156,Corporate,West,Office Supplies,Notebook,4,456.00,0.05,84.82
+ORD-01402,2025-04-06,CUST-0012,Corporate,Central,Office Supplies,Paper,5,1400.00,0.2,241.46
+ORD-01403,2024-03-15,CUST-0326,Consumer,East,Furniture,Bookcase,5,47500.00,0,16785.69
+ORD-01404,2024-01-15,CUST-0333,Corporate,North,Office Supplies,Pen Set,4,900.00,0.1,138.67
+ORD-01405,2024-12-10,CUST-0023,Consumer,South,Office Supplies,Stapler,1,400.00,0,61.28
+ORD-01406,2024-09-16,CUST-0355,Consumer,South,Technology,Phone,5,126000.00,0.1,18818.50
+ORD-01407,2025-08-24,CUST-0309,Corporate,North,Technology,Phone,1,22400.00,0.2,6277.86
+ORD-01408,2025-09-15,CUST-0159,Consumer,North,Office Supplies,Pen Set,2,450.00,0.1,173.38
+ORD-01409,2025-01-14,CUST-0177,Corporate,South,Furniture,Lamp,1,1760.00,0.2,416.10
+ORD-01410,2025-06-03,CUST-0145,Consumer,East,Technology,Monitor,1,13500.00,0.1,2400.86
+ORD-01411,2024-02-06,CUST-0205,Small Business,West,Furniture,Lamp,2,4400.00,0,1460.91
+ORD-01412,2024-02-24,CUST-0391,Consumer,North,Technology,Monitor,1,14250.00,0.05,4331.57
+ORD-01413,2024-05-12,CUST-0142,Consumer,Central,Furniture,Bookcase,4,36100.00,0.05,6690.44
+ORD-01414,2025-07-18,CUST-0235,Small Business,West,Office Supplies,Notebook,4,432.00,0.1,135.41
+ORD-01415,2025-08-11,CUST-0215,Corporate,North,Technology,Headphones,1,3040.00,0.05,1251.01
+ORD-01416,2024-10-28,CUST-0313,Corporate,West,Office Supplies,Folder,5,405.00,0.1,101.92
+ORD-01417,2024-01-15,CUST-0363,Consumer,East,Furniture,Chair,1,6800.00,0.2,841.36
+ORD-01418,2024-01-31,CUST-0006,Corporate,Central,Technology,Phone,1,26600.00,0.05,7814.55
+ORD-01419,2025-07-28,CUST-0116,Consumer,Central,Technology,Keyboard,1,1530.00,0.15,461.57
+ORD-01420,2025-04-05,CUST-0229,Consumer,Central,Office Supplies,Notebook,1,96.00,0.2,14.91
+ORD-01421,2024-01-30,CUST-0164,Consumer,Central,Technology,Laptop,1,52000.00,0.2,20157.89
+ORD-01422,2024-12-17,CUST-0400,Consumer,West,Technology,Keyboard,1,1620.00,0.1,380.48
+ORD-01423,2025-08-15,CUST-0129,Small Business,East,Office Supplies,Notebook,5,570.00,0.05,136.88
+ORD-01424,2025-02-22,CUST-0032,Corporate,Central,Furniture,Bookcase,4,38000.00,0,5351.46
+ORD-01425,2025-03-30,CUST-0175,Corporate,Central,Technology,Laptop,1,58500.00,0.1,22276.93
+ORD-01426,2024-08-06,CUST-0181,Small Business,East,Technology,Keyboard,5,8100.00,0.1,3096.20
+ORD-01427,2024-07-02,CUST-0220,Consumer,North,Technology,Monitor,2,28500.00,0.05,11849.28
+ORD-01428,2024-01-29,CUST-0325,Corporate,East,Technology,Monitor,4,57000.00,0.05,11356.05
+ORD-01429,2025-12-24,CUST-0158,Small Business,West,Technology,Headphones,1,3040.00,0.05,595.90
+ORD-01430,2024-06-05,CUST-0200,Small Business,South,Technology,Laptop,1,61750.00,0.05,18748.93
+ORD-01431,2025-09-24,CUST-0167,Corporate,South,Furniture,Sofa,3,76800.00,0.2,22249.95
+ORD-01432,2025-10-19,CUST-0125,Corporate,North,Technology,Phone,4,100800.00,0.1,24182.16
+ORD-01433,2025-08-01,CUST-0021,Small Business,South,Technology,Phone,2,50400.00,0.1,21109.54
+ORD-01434,2024-07-03,CUST-0146,Consumer,South,Technology,Monitor,5,63750.00,0.15,8746.69
+ORD-01435,2025-07-25,CUST-0076,Small Business,East,Office Supplies,Folder,1,90.00,0,18.95
+ORD-01436,2024-02-22,CUST-0083,Small Business,West,Technology,Phone,5,126000.00,0.1,17005.95
+ORD-01437,2025-04-01,CUST-0333,Small Business,West,Office Supplies,Paper,3,1050.00,0,416.57
+ORD-01438,2024-08-17,CUST-0362,Consumer,West,Office Supplies,Pen Set,5,1250.00,0,196.86
+ORD-01439,2025-01-16,CUST-0276,Corporate,North,Office Supplies,Stapler,1,360.00,0.1,43.53
+ORD-01440,2024-07-02,CUST-0246,Consumer,North,Office Supplies,Pen Set,3,712.50,0.05,188.51
+ORD-01441,2025-02-28,CUST-0350,Consumer,South,Furniture,Chair,5,34000.00,0.2,4255.79
+ORD-01442,2024-02-07,CUST-0218,Consumer,Central,Technology,Keyboard,5,8100.00,0.1,3627.10
+ORD-01443,2024-08-27,CUST-0069,Consumer,West,Furniture,Chair,3,25500.00,0,7671.30
+ORD-01444,2025-02-06,CUST-0299,Consumer,East,Technology,Headphones,5,13600.00,0.15,4778.46
+ORD-01445,2024-04-12,CUST-0045,Consumer,North,Office Supplies,Folder,3,256.50,0.05,66.44
+ORD-01446,2025-08-08,CUST-0204,Consumer,Central,Technology,Laptop,3,195000.00,0,79182.26
+ORD-01447,2024-06-04,CUST-0077,Consumer,North,Furniture,Bookcase,4,36100.00,0.05,15501.11
+ORD-01448,2024-11-08,CUST-0315,Corporate,Central,Technology,Keyboard,5,9000.00,0,2064.26
+ORD-01449,2025-12-26,CUST-0370,Small Business,North,Furniture,Lamp,2,4400.00,0,1255.83
+ORD-01450,2025-03-12,CUST-0241,Small Business,North,Furniture,Lamp,5,10450.00,0.05,3849.72
+ORD-01451,2024-11-20,CUST-0258,Small Business,North,Technology,Laptop,1,65000.00,0,27642.93
+ORD-01452,2025-01-25,CUST-0142,Corporate,North,Technology,Phone,3,71400.00,0.15,12182.29
+ORD-01453,2025-03-26,CUST-0030,Consumer,Central,Office Supplies,Stapler,5,2000.00,0,843.64
+ORD-01454,2025-01-20,CUST-0380,Consumer,North,Furniture,Bookcase,5,40375.00,0.15,11781.45
+ORD-01455,2024-11-02,CUST-0126,Consumer,East,Technology,Headphones,5,16000.00,0,2770.03
+ORD-01456,2024-10-19,CUST-0066,Consumer,Central,Furniture,Sofa,4,115200.00,0.1,33365.98
+ORD-01457,2025-05-09,CUST-0397,Consumer,West,Furniture,Sofa,3,76800.00,0.2,13826.81
+ORD-01458,2025-11-30,CUST-0181,Small Business,South,Office Supplies,Notebook,4,432.00,0.1,110.41
+ORD-01459,2024-04-02,CUST-0254,Consumer,West,Furniture,Lamp,5,10450.00,0.05,4605.31
+ORD-01460,2024-02-21,CUST-0266,Consumer,South,Office Supplies,Notebook,1,120.00,0,53.26
+ORD-01461,2025-03-19,CUST-0260,Consumer,Central,Technology,Monitor,2,30000.00,0,9454.55
+ORD-01462,2024-09-29,CUST-0342,Consumer,West,Furniture,Sofa,2,51200.00,0.2,10131.40
+ORD-01463,2025-04-21,CUST-0201,Corporate,East,Office Supplies,Notebook,1,108.00,0.1,30.14
+ORD-01464,2024-03-10,CUST-0318,Small Business,North,Technology,Phone,5,119000.00,0.15,37561.77
+ORD-01465,2025-10-25,CUST-0219,Consumer,Central,Furniture,Bookcase,5,38000.00,0.2,10459.52
+ORD-01466,2025-09-21,CUST-0263,Small Business,West,Furniture,Sofa,3,96000.00,0,17459.10
+ORD-01467,2024-11-16,CUST-0121,Consumer,South,Furniture,Sofa,3,96000.00,0,29384.98
+ORD-01468,2025-01-09,CUST-0044,Corporate,West,Office Supplies,Notebook,5,570.00,0.05,153.04
+ORD-01469,2024-01-26,CUST-0228,Small Business,North,Furniture,Bookcase,2,19000.00,0,6566.26
+ORD-01470,2025-01-12,CUST-0135,Consumer,East,Office Supplies,Folder,5,450.00,0,190.32
+ORD-01471,2024-06-21,CUST-0220,Consumer,West,Office Supplies,Stapler,4,1520.00,0.05,607.18
+ORD-01472,2025-06-15,CUST-0375,Consumer,Central,Technology,Monitor,2,24000.00,0.2,4519.96
+ORD-01473,2025-10-22,CUST-0295,Consumer,East,Office Supplies,Folder,3,216.00,0.2,94.68
+ORD-01474,2024-06-26,CUST-0219,Consumer,North,Furniture,Sofa,3,96000.00,0,21742.50
+ORD-01475,2025-12-03,CUST-0301,Corporate,North,Office Supplies,Folder,2,180.00,0,67.65
+ORD-01476,2024-10-15,CUST-0129,Consumer,East,Technology,Keyboard,3,4320.00,0.2,1587.52
+ORD-01477,2024-10-23,CUST-0050,Corporate,North,Office Supplies,Paper,5,1575.00,0.1,419.45
+ORD-01478,2025-07-15,CUST-0112,Corporate,North,Office Supplies,Notebook,1,114.00,0.05,20.83
+ORD-01479,2025-10-31,CUST-0173,Corporate,South,Furniture,Lamp,2,3960.00,0.1,1056.55
+ORD-01480,2025-06-16,CUST-0349,Consumer,North,Furniture,Lamp,1,1980.00,0.1,310.95
+ORD-01481,2024-11-15,CUST-0172,Corporate,West,Office Supplies,Paper,1,315.00,0.1,87.33
+ORD-01482,2025-09-13,CUST-0071,Consumer,East,Technology,Phone,2,53200.00,0.05,17708.27
+ORD-01483,2024-02-10,CUST-0162,Consumer,South,Office Supplies,Stapler,5,1800.00,0.1,634.27
+ORD-01484,2025-09-28,CUST-0339,Consumer,West,Technology,Keyboard,5,8100.00,0.1,2110.13
+ORD-01485,2024-09-05,CUST-0002,Corporate,Central,Furniture,Chair,1,8500.00,0,2817.23
+ORD-01486,2025-11-30,CUST-0177,Consumer,West,Furniture,Sofa,1,30400.00,0.05,4210.48
+ORD-01487,2024-07-20,CUST-0291,Consumer,North,Technology,Phone,1,23800.00,0.15,8786.15
+ORD-01488,2024-05-25,CUST-0005,Consumer,Central,Technology,Keyboard,1,1800.00,0,484.44
+ORD-01489,2025-07-18,CUST-0130,Consumer,North,Office Supplies,Folder,1,81.00,0.1,23.06
+ORD-01490,2025-11-08,CUST-0031,Small Business,Central,Office Supplies,Paper,4,1120.00,0.2,440.26
+ORD-01491,2025-11-06,CUST-0380,Small Business,West,Office Supplies,Folder,4,288.00,0.2,57.07
+ORD-01492,2025-06-10,CUST-0067,Consumer,Central,Technology,Headphones,3,8640.00,0.1,3862.27
+ORD-01493,2024-10-19,CUST-0074,Corporate,South,Office Supplies,Paper,2,665.00,0.05,189.36
+ORD-01494,2024-10-12,CUST-0146,Corporate,West,Furniture,Desk,1,10800.00,0.1,2187.88
+ORD-01495,2025-12-04,CUST-0230,Consumer,East,Office Supplies,Folder,2,144.00,0.2,42.35
+ORD-01496,2025-11-25,CUST-0136,Consumer,Central,Technology,Keyboard,2,3600.00,0,689.09
+ORD-01497,2025-10-25,CUST-0052,Consumer,West,Office Supplies,Notebook,1,102.00,0.15,15.99
+ORD-01498,2025-11-20,CUST-0333,Small Business,West,Technology,Keyboard,3,5130.00,0.05,1175.98
+ORD-01499,2025-01-10,CUST-0335,Corporate,North,Technology,Monitor,2,27000.00,0.1,9910.98
+ORD-01500,2025-10-23,CUST-0017,Corporate,South,Office Supplies,Stapler,4,1600.00,0,577.77
+ORD-01501,2024-07-01,CUST-0353,Corporate,West,Furniture,Sofa,3,86400.00,0.1,12338.84
+ORD-01502,2024-09-27,CUST-0047,Consumer,East,Technology,Keyboard,4,6480.00,0.1,1363.47
+ORD-01503,2025-06-18,CUST-0088,Consumer,East,Furniture,Desk,4,40800.00,0.15,14378.51
+ORD-01504,2024-03-14,CUST-0057,Corporate,North,Technology,Monitor,5,67500.00,0.1,27911.41
+ORD-01505,2024-04-05,CUST-0318,Corporate,North,Office Supplies,Stapler,5,2000.00,0,450.32
+ORD-01506,2024-10-15,CUST-0187,Consumer,Central,Office Supplies,Stapler,2,760.00,0.05,99.94
+ORD-01507,2024-05-24,CUST-0137,Consumer,Central,Office Supplies,Notebook,5,600.00,0,219.15
+ORD-01508,2025-05-29,CUST-0063,Small Business,Central,Technology,Keyboard,5,9000.00,0,3134.45
+ORD-01509,2024-03-23,CUST-0230,Corporate,West,Office Supplies,Pen Set,5,1062.50,0.15,140.73
+ORD-01510,2025-07-15,CUST-0328,Consumer,East,Office Supplies,Folder,5,360.00,0.2,57.52
+ORD-01511,2024-08-04,CUST-0040,Corporate,North,Office Supplies,Folder,1,76.50,0.15,16.13
+ORD-01512,2024-06-16,CUST-0034,Consumer,South,Furniture,Sofa,3,81600.00,0.15,17384.05
+ORD-01513,2025-10-09,CUST-0326,Small Business,North,Technology,Laptop,1,61750.00,0.05,24391.28
+ORD-01514,2025-05-01,CUST-0256,Small Business,West,Furniture,Chair,5,34000.00,0.2,10312.91
+ORD-01515,2024-07-29,CUST-0080,Corporate,Central,Office Supplies,Notebook,1,120.00,0,31.34
+ORD-01516,2024-10-19,CUST-0034,Consumer,East,Technology,Keyboard,2,2880.00,0.2,1163.88
+ORD-01517,2025-02-05,CUST-0032,Small Business,East,Furniture,Bookcase,1,9500.00,0,4204.73
+ORD-01518,2025-05-13,CUST-0005,Corporate,South,Technology,Headphones,5,13600.00,0.15,4716.35
+ORD-01519,2025-12-28,CUST-0202,Corporate,East,Office Supplies,Stapler,1,340.00,0.15,49.19
+ORD-01520,2024-03-16,CUST-0227,Corporate,South,Furniture,Lamp,5,9900.00,0.1,2997.45
+ORD-01521,2025-12-06,CUST-0233,Consumer,South,Technology,Headphones,3,7680.00,0.2,1658.78
+ORD-01522,2025-11-24,CUST-0260,Consumer,West,Technology,Headphones,4,10240.00,0.2,2081.28
+ORD-01523,2024-09-23,CUST-0313,Small Business,Central,Furniture,Bookcase,5,38000.00,0.2,7409.31
+ORD-01524,2025-01-22,CUST-0226,Small Business,Central,Office Supplies,Paper,4,1330.00,0.05,392.17
+ORD-01525,2025-02-01,CUST-0278,Consumer,Central,Office Supplies,Notebook,2,216.00,0.1,28.20
+ORD-01526,2024-03-29,CUST-0323,Consumer,South,Technology,Monitor,5,67500.00,0.1,27589.54
+ORD-01527,2024-07-21,CUST-0321,Corporate,East,Office Supplies,Paper,1,350.00,0,101.24
+ORD-01528,2025-11-26,CUST-0163,Corporate,South,Technology,Phone,4,112000.00,0,29066.69
+ORD-01529,2025-12-25,CUST-0329,Corporate,South,Office Supplies,Notebook,1,108.00,0.1,45.19
+ORD-01530,2024-06-26,CUST-0107,Consumer,Central,Furniture,Bookcase,3,25650.00,0.1,10870.71
+ORD-01531,2024-10-21,CUST-0346,Consumer,South,Office Supplies,Stapler,4,1600.00,0,316.50
+ORD-01532,2025-05-27,CUST-0034,Consumer,North,Technology,Keyboard,1,1620.00,0.1,647.51
+ORD-01533,2025-10-21,CUST-0164,Consumer,Central,Technology,Phone,2,47600.00,0.15,6308.38
+ORD-01534,2025-07-31,CUST-0352,Consumer,East,Furniture,Desk,2,20400.00,0.15,4974.28
+ORD-01535,2025-12-13,CUST-0087,Corporate,North,Technology,Keyboard,4,6840.00,0.05,1375.72
+ORD-01536,2024-08-23,CUST-0333,Small Business,East,Office Supplies,Folder,4,342.00,0.05,104.32
+ORD-01537,2024-06-16,CUST-0030,Small Business,East,Technology,Keyboard,2,2880.00,0.2,874.21
+ORD-01538,2024-10-06,CUST-0143,Corporate,South,Office Supplies,Pen Set,3,637.50,0.15,112.93
+ORD-01539,2025-06-15,CUST-0372,Small Business,North,Furniture,Bookcase,4,38000.00,0,12146.19
+ORD-01540,2025-12-08,CUST-0316,Consumer,West,Technology,Keyboard,5,8100.00,0.1,2471.57
+ORD-01541,2025-12-13,CUST-0066,Corporate,South,Technology,Laptop,4,221000.00,0.15,32861.56
+ORD-01542,2025-10-29,CUST-0101,Consumer,North,Office Supplies,Pen Set,3,712.50,0.05,119.62
+ORD-01543,2024-11-12,CUST-0072,Corporate,East,Furniture,Bookcase,3,25650.00,0.1,9707.95
+ORD-01544,2024-12-17,CUST-0320,Consumer,West,Furniture,Chair,1,8075.00,0.05,1442.60
+ORD-01545,2025-05-29,CUST-0093,Consumer,South,Technology,Keyboard,2,3240.00,0.1,739.02
+ORD-01546,2024-05-03,CUST-0138,Small Business,East,Technology,Laptop,3,156000.00,0.2,44869.56
+ORD-01547,2025-07-11,CUST-0019,Corporate,West,Furniture,Desk,4,38400.00,0.2,15632.09
+ORD-01548,2025-07-16,CUST-0276,Corporate,West,Office Supplies,Pen Set,3,600.00,0.2,258.66
+ORD-01549,2025-05-02,CUST-0076,Small Business,West,Furniture,Desk,3,36000.00,0,10529.88
+ORD-01550,2024-04-03,CUST-0358,Corporate,Central,Office Supplies,Notebook,1,114.00,0.05,35.08
+ORD-01551,2024-10-19,CUST-0092,Corporate,South,Furniture,Chair,3,22950.00,0.1,3005.47
+ORD-01552,2024-10-09,CUST-0239,Corporate,East,Technology,Laptop,4,260000.00,0,99313.24
+ORD-01553,2025-04-10,CUST-0069,Consumer,South,Furniture,Chair,4,34000.00,0,9297.09
+ORD-01554,2025-01-22,CUST-0180,Consumer,Central,Technology,Phone,1,28000.00,0,3953.73
+ORD-01555,2025-03-26,CUST-0126,Corporate,West,Technology,Monitor,4,48000.00,0.2,9141.08
+ORD-01556,2024-11-14,CUST-0073,Consumer,East,Furniture,Desk,5,48000.00,0.2,20112.93
+ORD-01557,2025-07-30,CUST-0155,Consumer,West,Furniture,Sofa,1,30400.00,0.05,7429.68
+ORD-01558,2024-11-11,CUST-0062,Corporate,East,Furniture,Lamp,3,5610.00,0.15,1242.92
+ORD-01559,2025-07-20,CUST-0196,Corporate,South,Furniture,Sofa,3,91200.00,0.05,34554.07
+ORD-01560,2024-06-11,CUST-0315,Consumer,East,Office Supplies,Pen Set,3,750.00,0,138.95
+ORD-01561,2024-05-15,CUST-0166,Corporate,Central,Office Supplies,Folder,2,144.00,0.2,54.58
+ORD-01562,2025-07-14,CUST-0314,Small Business,West,Furniture,Chair,5,36125.00,0.15,5122.55
+ORD-01563,2024-11-27,CUST-0342,Consumer,West,Office Supplies,Pen Set,5,1250.00,0,425.01
+ORD-01564,2024-06-30,CUST-0358,Corporate,Central,Office Supplies,Pen Set,1,237.50,0.05,52.64
+ORD-01565,2025-05-28,CUST-0319,Corporate,Central,Technology,Headphones,4,10880.00,0.15,2175.79
+ORD-01566,2024-06-06,CUST-0386,Small Business,South,Office Supplies,Notebook,2,240.00,0,95.13
+ORD-01567,2024-04-11,CUST-0279,Corporate,West,Office Supplies,Paper,2,595.00,0.15,96.27
+ORD-01568,2024-12-24,CUST-0178,Corporate,South,Furniture,Desk,5,57000.00,0.05,18001.39
+ORD-01569,2024-12-27,CUST-0346,Consumer,North,Technology,Keyboard,2,3600.00,0,1043.82
+ORD-01570,2025-09-08,CUST-0089,Corporate,East,Furniture,Lamp,5,11000.00,0,4778.90
+ORD-01571,2025-05-28,CUST-0156,Consumer,West,Furniture,Bookcase,1,8550.00,0.1,1726.06
+ORD-01572,2024-02-18,CUST-0335,Consumer,East,Technology,Phone,5,119000.00,0.15,31526.32
+ORD-01573,2024-07-25,CUST-0044,Corporate,North,Furniture,Chair,3,22950.00,0.1,7170.37
+ORD-01574,2024-08-29,CUST-0361,Small Business,West,Technology,Monitor,4,60000.00,0,20510.60
+ORD-01575,2024-03-21,CUST-0322,Corporate,East,Technology,Keyboard,2,3240.00,0.1,1252.14
+ORD-01576,2025-05-10,CUST-0288,Consumer,Central,Furniture,Desk,1,11400.00,0.05,4880.89
+ORD-01577,2024-02-29,CUST-0243,Corporate,Central,Office Supplies,Folder,3,229.50,0.15,71.03
+ORD-01578,2025-07-04,CUST-0038,Consumer,North,Furniture,Desk,4,48000.00,0,8896.78
+ORD-01579,2024-02-12,CUST-0144,Corporate,North,Office Supplies,Stapler,2,720.00,0.1,95.82
+ORD-01580,2025-01-14,CUST-0343,Consumer,North,Technology,Phone,1,23800.00,0.15,8367.14
+ORD-01581,2024-05-18,CUST-0097,Consumer,South,Technology,Phone,4,89600.00,0.2,25034.33
+ORD-01582,2024-06-21,CUST-0014,Consumer,North,Technology,Keyboard,2,3420.00,0.05,723.32
+ORD-01583,2025-01-07,CUST-0052,Small Business,East,Technology,Monitor,5,63750.00,0.15,18749.47
+ORD-01584,2024-12-07,CUST-0280,Consumer,West,Technology,Laptop,3,165750.00,0.15,44110.15
+ORD-01585,2024-12-30,CUST-0309,Small Business,North,Office Supplies,Paper,1,350.00,0,75.38
+ORD-01586,2025-11-19,CUST-0284,Corporate,Central,Furniture,Bookcase,4,38000.00,0,14775.71
+ORD-01587,2024-08-13,CUST-0245,Consumer,West,Office Supplies,Folder,1,72.00,0.2,13.40
+ORD-01588,2025-07-09,CUST-0170,Corporate,North,Furniture,Desk,4,38400.00,0.2,10621.41
+ORD-01589,2024-12-08,CUST-0394,Consumer,North,Furniture,Bookcase,2,19000.00,0,7490.04
+ORD-01590,2024-05-30,CUST-0234,Small Business,Central,Technology,Keyboard,3,4860.00,0.1,1654.73
+ORD-01591,2024-09-09,CUST-0034,Corporate,North,Office Supplies,Pen Set,2,425.00,0.15,75.31
+ORD-01592,2025-01-17,CUST-0238,Corporate,South,Office Supplies,Folder,5,360.00,0.2,81.68
+ORD-01593,2024-09-07,CUST-0184,Consumer,Central,Technology,Monitor,1,15000.00,0,4510.68
+ORD-01594,2025-08-04,CUST-0270,Consumer,East,Office Supplies,Folder,3,216.00,0.2,65.05
+ORD-01595,2025-12-08,CUST-0264,Consumer,West,Furniture,Lamp,2,3740.00,0.15,1580.81
+ORD-01596,2025-07-20,CUST-0284,Consumer,West,Furniture,Lamp,1,1980.00,0.1,346.14
+ORD-01597,2024-11-14,CUST-0285,Corporate,South,Office Supplies,Paper,3,1050.00,0,453.07
+ORD-01598,2025-03-08,CUST-0165,Consumer,North,Furniture,Sofa,5,160000.00,0,56057.04
+ORD-01599,2025-03-10,CUST-0181,Consumer,North,Furniture,Desk,3,28800.00,0.2,12830.01
+ORD-01600,2025-09-06,CUST-0095,Corporate,South,Office Supplies,Notebook,5,510.00,0.15,171.73
+ORD-01601,2025-02-08,CUST-0290,Corporate,Central,Office Supplies,Pen Set,4,850.00,0.15,212.01
+ORD-01602,2024-05-15,CUST-0007,Consumer,West,Technology,Monitor,3,42750.00,0.05,15865.55
+ORD-01603,2025-06-13,CUST-0195,Corporate,Central,Office Supplies,Notebook,3,288.00,0.2,62.56
+ORD-01604,2024-07-12,CUST-0396,Corporate,South,Furniture,Desk,4,48000.00,0,12959.84
+ORD-01605,2025-10-21,CUST-0056,Consumer,West,Technology,Monitor,3,42750.00,0.05,13985.38
+ORD-01606,2024-04-25,CUST-0121,Corporate,Central,Technology,Phone,2,44800.00,0.2,5855.83
+ORD-01607,2025-08-17,CUST-0095,Consumer,East,Office Supplies,Folder,1,76.50,0.15,26.12
+ORD-01608,2025-04-23,CUST-0349,Small Business,North,Furniture,Chair,2,17000.00,0,4739.13
+ORD-01609,2024-01-27,CUST-0249,Corporate,West,Office Supplies,Paper,5,1750.00,0,237.67
+ORD-01610,2024-02-28,CUST-0059,Small Business,Central,Technology,Headphones,5,12800.00,0.2,5731.66
+ORD-01611,2025-05-25,CUST-0375,Consumer,East,Furniture,Sofa,3,96000.00,0,17216.14
+ORD-01612,2024-02-26,CUST-0146,Corporate,West,Furniture,Sofa,4,102400.00,0.2,36461.96
+ORD-01613,2025-05-21,CUST-0064,Consumer,East,Office Supplies,Folder,2,153.00,0.15,52.43
+ORD-01614,2024-12-07,CUST-0028,Corporate,Central,Furniture,Lamp,5,8800.00,0.2,3411.31
+ORD-01615,2025-02-05,CUST-0028,Consumer,Central,Office Supplies,Stapler,3,1080.00,0.1,286.31
+ORD-01616,2025-10-19,CUST-0119,Small Business,North,Furniture,Chair,2,17000.00,0,2423.90
+ORD-01617,2025-03-05,CUST-0128,Corporate,West,Furniture,Chair,5,40375.00,0.05,10038.05
+ORD-01618,2024-06-13,CUST-0245,Consumer,South,Furniture,Chair,2,17000.00,0,3310.54
+ORD-01619,2025-01-14,CUST-0257,Corporate,North,Furniture,Desk,1,10200.00,0.15,4343.59
+ORD-01620,2024-06-09,CUST-0310,Consumer,North,Office Supplies,Folder,4,342.00,0.05,112.92
+ORD-01621,2024-12-21,CUST-0292,Small Business,North,Office Supplies,Folder,1,81.00,0.1,31.11
+ORD-01622,2024-09-08,CUST-0192,Consumer,East,Furniture,Desk,3,34200.00,0.05,15361.54
+ORD-01623,2025-02-23,CUST-0071,Consumer,North,Furniture,Sofa,2,64000.00,0,28689.25
+ORD-01624,2024-07-09,CUST-0111,Consumer,South,Office Supplies,Paper,4,1120.00,0.2,275.10
+ORD-01625,2024-04-19,CUST-0111,Corporate,South,Office Supplies,Paper,5,1487.50,0.15,594.21
+ORD-01626,2025-09-27,CUST-0266,Corporate,East,Furniture,Chair,1,7650.00,0.1,2994.89
+ORD-01627,2024-05-26,CUST-0211,Consumer,East,Office Supplies,Paper,4,1400.00,0,213.09
+ORD-01628,2024-10-28,CUST-0136,Consumer,East,Technology,Laptop,3,165750.00,0.15,21133.97
+ORD-01629,2025-12-07,CUST-0335,Consumer,North,Furniture,Sofa,5,136000.00,0.15,16930.31
+ORD-01630,2024-10-11,CUST-0387,Consumer,North,Furniture,Lamp,5,11000.00,0,2831.44
+ORD-01631,2025-11-02,CUST-0368,Small Business,North,Technology,Keyboard,1,1620.00,0.1,434.26
+ORD-01632,2025-07-03,CUST-0120,Consumer,North,Technology,Headphones,3,8160.00,0.15,2910.04
+ORD-01633,2024-09-19,CUST-0192,Corporate,Central,Office Supplies,Stapler,4,1440.00,0.1,526.50
+ORD-01634,2025-02-25,CUST-0261,Consumer,North,Office Supplies,Folder,1,72.00,0.2,12.36
+ORD-01635,2025-09-12,CUST-0352,Corporate,East,Furniture,Bookcase,5,40375.00,0.15,6188.01
+ORD-01636,2024-06-15,CUST-0008,Corporate,South,Technology,Phone,3,84000.00,0,31764.36
+ORD-01637,2024-07-26,CUST-0202,Consumer,Central,Office Supplies,Notebook,1,96.00,0.2,25.19
+ORD-01638,2025-02-09,CUST-0073,Small Business,East,Technology,Phone,2,47600.00,0.15,13220.86
+ORD-01639,2025-06-20,CUST-0356,Consumer,South,Technology,Keyboard,2,3600.00,0,647.59
+ORD-01640,2025-10-07,CUST-0249,Consumer,West,Technology,Monitor,3,45000.00,0,13532.96
+ORD-01641,2024-10-31,CUST-0292,Consumer,North,Office Supplies,Pen Set,5,1062.50,0.15,156.39
+ORD-01642,2024-02-23,CUST-0087,Consumer,East,Technology,Keyboard,2,3420.00,0.05,1463.58
+ORD-01643,2024-05-03,CUST-0389,Small Business,Central,Furniture,Bookcase,2,19000.00,0,7094.29
+ORD-01644,2025-07-13,CUST-0225,Corporate,Central,Office Supplies,Pen Set,3,600.00,0.2,93.42
+ORD-01645,2025-08-29,CUST-0352,Corporate,West,Furniture,Sofa,2,57600.00,0.1,16867.00
+ORD-01646,2025-08-02,CUST-0140,Small Business,North,Furniture,Chair,2,14450.00,0.15,4549.64
+ORD-01647,2025-11-24,CUST-0221,Corporate,North,Technology,Monitor,3,45000.00,0,14838.92
+ORD-01648,2024-10-08,CUST-0259,Consumer,North,Technology,Phone,2,47600.00,0.15,14121.60
+ORD-01649,2024-07-17,CUST-0009,Consumer,East,Furniture,Chair,4,27200.00,0.2,10027.09
+ORD-01650,2024-05-11,CUST-0118,Consumer,Central,Furniture,Bookcase,2,18050.00,0.05,3325.34
+ORD-01651,2025-07-22,CUST-0101,Consumer,Central,Furniture,Sofa,4,128000.00,0,51962.93
+ORD-01652,2025-10-31,CUST-0316,Corporate,North,Furniture,Chair,4,34000.00,0,13524.56
+ORD-01653,2024-08-29,CUST-0149,Corporate,South,Office Supplies,Pen Set,5,1000.00,0.2,383.94
+ORD-01654,2025-07-10,CUST-0170,Corporate,North,Office Supplies,Stapler,3,1200.00,0,246.59
+ORD-01655,2025-07-05,CUST-0197,Corporate,East,Office Supplies,Notebook,1,114.00,0.05,15.50
+ORD-01656,2024-12-17,CUST-0243,Corporate,West,Office Supplies,Pen Set,5,1000.00,0.2,365.67
+ORD-01657,2024-03-26,CUST-0381,Corporate,Central,Office Supplies,Stapler,5,1700.00,0.15,314.04
+ORD-01658,2025-08-05,CUST-0379,Corporate,Central,Office Supplies,Notebook,2,204.00,0.15,25.34
+ORD-01659,2024-09-18,CUST-0037,Consumer,West,Technology,Headphones,4,12800.00,0,3869.55
+ORD-01660,2024-05-07,CUST-0073,Corporate,North,Technology,Headphones,4,11520.00,0.1,1480.29
+ORD-01661,2024-06-23,CUST-0345,Consumer,West,Office Supplies,Stapler,3,960.00,0.2,410.38
+ORD-01662,2025-03-04,CUST-0031,Corporate,East,Furniture,Bookcase,1,9025.00,0.05,3684.98
+ORD-01663,2025-10-15,CUST-0071,Corporate,East,Furniture,Bookcase,4,34200.00,0.1,5480.89
+ORD-01664,2025-06-23,CUST-0220,Corporate,Central,Technology,Phone,1,26600.00,0.05,3519.13
+ORD-01665,2024-05-18,CUST-0087,Small Business,South,Furniture,Sofa,1,30400.00,0.05,8536.12
+ORD-01666,2025-11-29,CUST-0398,Consumer,South,Technology,Laptop,2,110500.00,0.15,44993.32
+ORD-01667,2025-03-03,CUST-0045,Consumer,West,Furniture,Lamp,4,7040.00,0.2,2604.27
+ORD-01668,2024-01-04,CUST-0311,Consumer,North,Technology,Keyboard,1,1620.00,0.1,538.90
+ORD-01669,2024-11-25,CUST-0386,Consumer,South,Furniture,Sofa,4,121600.00,0.05,27218.93
+ORD-01670,2025-05-21,CUST-0193,Corporate,West,Office Supplies,Pen Set,1,250.00,0,45.11
+ORD-01671,2025-07-13,CUST-0123,Small Business,South,Office Supplies,Paper,1,297.50,0.15,97.61
+ORD-01672,2024-12-19,CUST-0261,Small Business,West,Technology,Keyboard,2,3060.00,0.15,1031.85
+ORD-01673,2025-10-17,CUST-0061,Consumer,Central,Office Supplies,Pen Set,4,1000.00,0,407.42
+ORD-01674,2025-11-04,CUST-0186,Corporate,Central,Office Supplies,Stapler,3,960.00,0.2,346.14
+ORD-01675,2025-10-18,CUST-0018,Corporate,West,Technology,Monitor,1,13500.00,0.1,3916.66
+ORD-01676,2025-08-03,CUST-0154,Corporate,North,Technology,Laptop,5,308750.00,0.05,93222.34
+ORD-01677,2024-09-02,CUST-0144,Small Business,West,Furniture,Lamp,4,7480.00,0.15,1057.55
+ORD-01678,2025-05-29,CUST-0370,Small Business,East,Technology,Phone,2,47600.00,0.15,12900.85
+ORD-01679,2024-09-04,CUST-0292,Corporate,Central,Technology,Keyboard,5,8100.00,0.1,3553.54
+ORD-01680,2025-07-08,CUST-0332,Small Business,West,Technology,Phone,1,25200.00,0.1,3066.59
+ORD-01681,2024-06-28,CUST-0141,Corporate,South,Office Supplies,Notebook,2,204.00,0.15,73.33
+ORD-01682,2024-10-03,CUST-0338,Corporate,Central,Office Supplies,Stapler,5,1800.00,0.1,682.82
+ORD-01683,2024-02-24,CUST-0074,Consumer,East,Furniture,Desk,1,10200.00,0.15,1989.47
+ORD-01684,2024-09-13,CUST-0045,Consumer,East,Technology,Monitor,4,54000.00,0.1,16898.41
+ORD-01685,2024-02-17,CUST-0076,Corporate,South,Technology,Headphones,1,2560.00,0.2,691.63
+ORD-01686,2024-10-11,CUST-0083,Corporate,West,Technology,Keyboard,3,4860.00,0.1,1125.31
+ORD-01687,2025-10-05,CUST-0362,Corporate,South,Office Supplies,Paper,1,315.00,0.1,102.08
+ORD-01688,2025-09-25,CUST-0274,Corporate,Central,Technology,Laptop,3,185250.00,0.05,58200.58
+ORD-01689,2025-03-01,CUST-0134,Corporate,Central,Office Supplies,Notebook,4,480.00,0,210.99
+ORD-01690,2025-04-21,CUST-0065,Corporate,West,Technology,Headphones,5,13600.00,0.15,5744.56
+ORD-01691,2025-03-15,CUST-0154,Consumer,Central,Furniture,Sofa,2,60800.00,0.05,24566.43
+ORD-01692,2025-12-05,CUST-0082,Small Business,Central,Furniture,Desk,3,32400.00,0.1,13188.35
+ORD-01693,2024-07-17,CUST-0203,Consumer,North,Furniture,Desk,4,40800.00,0.15,15506.87
+ORD-01694,2025-05-12,CUST-0358,Consumer,North,Furniture,Bookcase,5,42750.00,0.1,10392.26
+ORD-01695,2025-01-01,CUST-0375,Corporate,South,Furniture,Desk,4,48000.00,0,15247.57
+ORD-01696,2024-12-03,CUST-0294,Corporate,South,Office Supplies,Notebook,2,192.00,0.2,34.28
+ORD-01697,2025-04-23,CUST-0117,Small Business,East,Technology,Monitor,3,45000.00,0,18709.63
+ORD-01698,2024-01-19,CUST-0345,Consumer,West,Furniture,Desk,1,10200.00,0.15,3933.39
+ORD-01699,2025-10-13,CUST-0249,Consumer,East,Technology,Keyboard,2,3060.00,0.15,457.42
+ORD-01700,2024-01-27,CUST-0075,Consumer,West,Furniture,Desk,5,60000.00,0,13335.54
+ORD-01701,2024-01-06,CUST-0320,Consumer,Central,Office Supplies,Stapler,1,360.00,0.1,127.17
+ORD-01702,2025-07-12,CUST-0136,Consumer,East,Furniture,Bookcase,3,25650.00,0.1,5142.73
+ORD-01703,2025-01-03,CUST-0073,Consumer,South,Furniture,Chair,4,30600.00,0.1,11697.81
+ORD-01704,2024-05-31,CUST-0391,Consumer,West,Office Supplies,Folder,4,342.00,0.05,56.20
+ORD-01705,2025-12-19,CUST-0348,Consumer,North,Office Supplies,Folder,5,382.50,0.15,104.75
+ORD-01706,2024-03-03,CUST-0205,Consumer,North,Furniture,Bookcase,1,7600.00,0.2,2827.81
+ORD-01707,2024-07-22,CUST-0052,Consumer,Central,Technology,Keyboard,3,4590.00,0.15,1109.80
+ORD-01708,2024-07-12,CUST-0135,Consumer,North,Office Supplies,Folder,3,243.00,0.1,50.25
+ORD-01709,2024-01-13,CUST-0227,Consumer,Central,Furniture,Chair,4,30600.00,0.1,13188.74
+ORD-01710,2024-05-30,CUST-0217,Corporate,East,Office Supplies,Stapler,4,1360.00,0.15,466.89
+ORD-01711,2025-02-08,CUST-0154,Small Business,Central,Office Supplies,Pen Set,4,950.00,0.05,197.09
+ORD-01712,2025-12-30,CUST-0302,Corporate,South,Furniture,Desk,3,30600.00,0.15,13124.30
+ORD-01713,2025-01-23,CUST-0018,Corporate,East,Technology,Phone,4,95200.00,0.15,11782.52
+ORD-01714,2024-04-22,CUST-0125,Small Business,South,Technology,Laptop,5,292500.00,0.1,58160.58
+ORD-01715,2025-09-06,CUST-0030,Corporate,East,Office Supplies,Notebook,5,540.00,0.1,234.38
+ORD-01716,2024-10-24,CUST-0182,Consumer,West,Office Supplies,Pen Set,5,1125.00,0.1,286.43
+ORD-01717,2024-08-30,CUST-0385,Corporate,Central,Furniture,Chair,5,38250.00,0.1,10902.19
+ORD-01718,2024-05-06,CUST-0327,Consumer,West,Office Supplies,Paper,2,560.00,0.2,74.84
+ORD-01719,2025-04-19,CUST-0168,Corporate,East,Office Supplies,Stapler,5,1600.00,0.2,441.81
+ORD-01720,2025-06-29,CUST-0376,Consumer,West,Office Supplies,Notebook,5,480.00,0.2,197.41
+ORD-01721,2025-06-06,CUST-0017,Small Business,North,Furniture,Bookcase,3,22800.00,0.2,5714.52
+ORD-01722,2025-07-18,CUST-0161,Corporate,Central,Furniture,Lamp,5,10450.00,0.05,1262.88
+ORD-01723,2024-02-04,CUST-0329,Small Business,West,Furniture,Chair,2,16150.00,0.05,6392.89
+ORD-01724,2025-03-01,CUST-0382,Corporate,West,Technology,Phone,5,140000.00,0,53602.56
+ORD-01725,2024-05-02,CUST-0198,Corporate,East,Office Supplies,Folder,1,72.00,0.2,15.33
+ORD-01726,2025-05-17,CUST-0109,Consumer,West,Furniture,Sofa,2,54400.00,0.15,18006.54
+ORD-01727,2025-11-07,CUST-0225,Consumer,East,Technology,Monitor,5,75000.00,0,20300.51
+ORD-01728,2025-06-09,CUST-0172,Corporate,West,Office Supplies,Paper,5,1575.00,0.1,705.74
+ORD-01729,2025-05-22,CUST-0129,Consumer,South,Office Supplies,Paper,3,1050.00,0,335.98
+ORD-01730,2024-07-03,CUST-0008,Corporate,East,Office Supplies,Pen Set,4,850.00,0.15,111.86
+ORD-01731,2024-05-16,CUST-0296,Small Business,North,Office Supplies,Notebook,3,342.00,0.05,115.10
+ORD-01732,2024-04-23,CUST-0103,Corporate,Central,Technology,Keyboard,3,4590.00,0.15,693.90
+ORD-01733,2024-04-07,CUST-0322,Small Business,Central,Furniture,Chair,4,34000.00,0,5727.71
+ORD-01734,2025-12-09,CUST-0039,Consumer,North,Technology,Headphones,5,14400.00,0.1,4951.14
+ORD-01735,2024-06-30,CUST-0137,Small Business,South,Furniture,Bookcase,2,17100.00,0.1,7325.62
+ORD-01736,2024-11-27,CUST-0378,Corporate,East,Technology,Headphones,5,15200.00,0.05,2298.90
+ORD-01737,2024-01-05,CUST-0252,Small Business,North,Furniture,Chair,1,7225.00,0.15,2726.94
+ORD-01738,2024-07-25,CUST-0172,Consumer,South,Office Supplies,Paper,1,332.50,0.05,50.10
+ORD-01739,2025-04-17,CUST-0236,Small Business,South,Furniture,Desk,2,24000.00,0,6910.92
+ORD-01740,2024-05-05,CUST-0204,Corporate,Central,Technology,Phone,2,56000.00,0,6871.19
+ORD-01741,2025-07-11,CUST-0196,Corporate,South,Office Supplies,Notebook,1,114.00,0.05,29.12
+ORD-01742,2025-08-20,CUST-0265,Consumer,West,Technology,Monitor,1,14250.00,0.05,6099.30
+ORD-01743,2025-04-05,CUST-0378,Consumer,South,Furniture,Chair,5,38250.00,0.1,9041.09
+ORD-01744,2024-06-14,CUST-0064,Consumer,West,Technology,Headphones,3,8640.00,0.1,1274.66
+ORD-01745,2024-12-18,CUST-0042,Consumer,West,Office Supplies,Notebook,5,480.00,0.2,164.51
+ORD-01746,2025-03-20,CUST-0275,Corporate,North,Furniture,Bookcase,5,47500.00,0,20813.72
+ORD-01747,2025-12-11,CUST-0178,Consumer,East,Furniture,Sofa,4,121600.00,0.05,43319.27
+ORD-01748,2024-09-23,CUST-0246,Corporate,East,Office Supplies,Paper,1,297.50,0.15,124.13
+ORD-01749,2024-09-13,CUST-0398,Corporate,North,Technology,Phone,1,25200.00,0.1,9497.84
+ORD-01750,2024-02-24,CUST-0181,Corporate,South,Furniture,Lamp,4,7040.00,0.2,1072.25
+ORD-01751,2024-12-04,CUST-0075,Consumer,Central,Technology,Monitor,3,42750.00,0.05,17338.74
+ORD-01752,2024-03-04,CUST-0052,Consumer,East,Technology,Laptop,2,123500.00,0.05,30883.52
+ORD-01753,2025-01-07,CUST-0182,Corporate,Central,Technology,Keyboard,1,1530.00,0.15,471.53
+ORD-01754,2025-07-11,CUST-0088,Corporate,West,Office Supplies,Pen Set,1,237.50,0.05,60.83
+ORD-01755,2025-07-07,CUST-0084,Consumer,East,Furniture,Bookcase,1,8550.00,0.1,2508.85
+ORD-01756,2025-06-06,CUST-0224,Small Business,West,Office Supplies,Notebook,4,408.00,0.15,129.00
+ORD-01757,2024-03-14,CUST-0228,Small Business,South,Technology,Monitor,2,25500.00,0.15,9128.23
+ORD-01758,2024-04-07,CUST-0308,Small Business,West,Technology,Keyboard,4,6120.00,0.15,2389.83
+ORD-01759,2025-02-12,CUST-0019,Consumer,North,Office Supplies,Folder,2,153.00,0.15,31.30
+ORD-01760,2024-11-25,CUST-0013,Corporate,North,Technology,Keyboard,5,7650.00,0.15,2537.22
+ORD-01761,2025-02-20,CUST-0079,Consumer,East,Office Supplies,Paper,4,1120.00,0.2,360.04
+ORD-01762,2025-09-27,CUST-0079,Corporate,West,Furniture,Chair,4,34000.00,0,13138.44
+ORD-01763,2024-09-02,CUST-0274,Consumer,East,Office Supplies,Paper,5,1400.00,0.2,515.35
+ORD-01764,2025-03-03,CUST-0028,Consumer,West,Furniture,Desk,3,34200.00,0.05,8176.84
+ORD-01765,2025-03-05,CUST-0115,Consumer,North,Furniture,Desk,4,48000.00,0,10244.62
+ORD-01766,2025-01-22,CUST-0119,Small Business,North,Office Supplies,Paper,2,630.00,0.1,164.17
+ORD-01767,2024-01-02,CUST-0305,Consumer,South,Office Supplies,Folder,4,360.00,0,137.63
+ORD-01768,2024-07-08,CUST-0089,Corporate,East,Office Supplies,Folder,2,180.00,0,48.60
+ORD-01769,2024-03-31,CUST-0381,Corporate,Central,Technology,Monitor,3,36000.00,0.2,11258.19
+ORD-01770,2025-01-02,CUST-0296,Consumer,East,Office Supplies,Folder,3,243.00,0.1,64.69
+ORD-01771,2024-08-06,CUST-0071,Consumer,West,Technology,Monitor,4,51000.00,0.15,12013.06
+ORD-01772,2024-10-15,CUST-0228,Corporate,East,Office Supplies,Pen Set,5,1000.00,0.2,152.60
+ORD-01773,2025-01-30,CUST-0050,Corporate,Central,Furniture,Sofa,5,152000.00,0.05,34890.09
+ORD-01774,2025-02-25,CUST-0178,Consumer,South,Office Supplies,Folder,1,72.00,0.2,16.62
+ORD-01775,2025-08-15,CUST-0193,Corporate,Central,Technology,Monitor,3,38250.00,0.15,4995.37
+ORD-01776,2025-05-26,CUST-0245,Small Business,North,Technology,Headphones,4,11520.00,0.1,3280.73
+ORD-01777,2025-07-21,CUST-0321,Consumer,Central,Office Supplies,Paper,3,945.00,0.1,157.06
+ORD-01778,2025-03-20,CUST-0370,Corporate,West,Office Supplies,Folder,5,427.50,0.05,128.07
+ORD-01779,2025-08-17,CUST-0283,Consumer,North,Furniture,Desk,3,30600.00,0.15,13074.78
+ORD-01780,2025-10-11,CUST-0186,Consumer,West,Technology,Laptop,2,110500.00,0.15,38761.42
+ORD-01781,2025-11-03,CUST-0041,Corporate,West,Technology,Monitor,2,27000.00,0.1,5407.61
+ORD-01782,2024-02-22,CUST-0201,Small Business,South,Furniture,Chair,5,38250.00,0.1,6590.45
+ORD-01783,2024-11-07,CUST-0201,Consumer,South,Office Supplies,Folder,3,243.00,0.1,71.85
+ORD-01784,2024-12-27,CUST-0137,Corporate,South,Furniture,Lamp,5,10450.00,0.05,3622.26
+ORD-01785,2025-07-31,CUST-0289,Small Business,South,Technology,Phone,4,106400.00,0.05,28310.61
+ORD-01786,2024-12-27,CUST-0244,Small Business,South,Office Supplies,Folder,1,85.50,0.05,37.31
+ORD-01787,2025-07-06,CUST-0301,Consumer,Central,Furniture,Desk,1,9600.00,0.2,1823.17
+ORD-01788,2025-11-19,CUST-0290,Consumer,Central,Furniture,Chair,2,17000.00,0,5399.02
+ORD-01789,2024-08-27,CUST-0196,Corporate,East,Office Supplies,Stapler,2,800.00,0,102.37
+ORD-01790,2024-02-15,CUST-0258,Corporate,West,Office Supplies,Stapler,5,1900.00,0.05,530.58
+ORD-01791,2025-12-26,CUST-0013,Consumer,West,Office Supplies,Paper,3,997.50,0.05,298.70
+ORD-01792,2025-06-21,CUST-0310,Corporate,Central,Furniture,Desk,1,11400.00,0.05,3510.65
+ORD-01793,2025-10-03,CUST-0027,Consumer,South,Office Supplies,Folder,5,382.50,0.15,79.11
+ORD-01794,2025-10-03,CUST-0026,Consumer,Central,Technology,Phone,2,56000.00,0,16696.86
+ORD-01795,2025-04-27,CUST-0225,Consumer,Central,Furniture,Chair,4,28900.00,0.15,7324.29
+ORD-01796,2025-11-16,CUST-0314,Corporate,Central,Furniture,Lamp,3,6600.00,0,1921.55
+ORD-01797,2025-06-03,CUST-0030,Consumer,South,Office Supplies,Stapler,2,640.00,0.2,261.24
+ORD-01798,2025-05-12,CUST-0278,Consumer,East,Technology,Phone,3,71400.00,0.15,16787.29
+ORD-01799,2024-12-08,CUST-0220,Corporate,West,Technology,Laptop,1,52000.00,0.2,16625.22
+ORD-01800,2024-08-07,CUST-0325,Small Business,South,Technology,Laptop,4,260000.00,0,110677.39
