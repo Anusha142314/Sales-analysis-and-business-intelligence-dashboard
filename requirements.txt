@@ -1,0 +1,1 @@
+pandas>=2.0\nstreamlit>=1.35\nplotly>=5.20\nnumpy>=1.24\n
